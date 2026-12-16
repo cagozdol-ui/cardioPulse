@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T00:48:30.521567",
+  "generated_at": "2026-12-16T15:41:05.208931",
   "window_days": 7,
   "categories": {
     "genel": {
@@ -923,6 +923,22 @@
           "primary_type": "Review"
         },
         {
+          "pmid": "42442943",
+          "title": "Causes of congenital heart disease: an integrative narrative review.",
+          "journal": "Heart (British Cardiac Society)",
+          "pub_date": "2026-12-15",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "first_author": "Su H",
+          "doi": "10.1136/heartjnl-2026-327998",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42442943/",
+          "score": 23,
+          "tier": "diger",
+          "primary_type": "Review"
+        },
+        {
           "pmid": "43187242",
           "title": "Dynamic antithrombotic management in atrial fibrillation: balancing stroke, ischaemic and bleeding risk across different clinical scenarios.",
           "journal": "Heart (British Cardiac Society)",
@@ -953,6 +969,21 @@
           "score": 21,
           "tier": "diger",
           "primary_type": "Review"
+        },
+        {
+          "pmid": "43194382",
+          "title": "Dynamic kidney function changes and acute kidney injury as determinants of cardiovascular mortality: a population-based data-linkage study.",
+          "journal": "Cardiovascular research",
+          "pub_date": "2026-12-16",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Gallacher P",
+          "doi": "10.1093/cvr/cvag280",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43194382/",
+          "score": 20,
+          "tier": "diger",
+          "primary_type": "Journal Article"
         },
         {
           "pmid": "42849796",
@@ -1099,6 +1130,96 @@
           "score": 19,
           "tier": "diger",
           "primary_type": "Multicenter Study"
+        },
+        {
+          "pmid": "43193167",
+          "title": "Efficacy of Icosapent Ethyl Among Patients at Extreme Cardiovascular Risk: An Analysis of REDUCE-IT.",
+          "journal": "European journal of preventive cardiology",
+          "pub_date": "2026-12-15",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Aggarwal R",
+          "doi": "10.1093/eurjpc/zwag626",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43193167/",
+          "score": 18,
+          "tier": "diger",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "43193140",
+          "title": "Musculoskeletal events and risk of incident amyloidosis in the general population.",
+          "journal": "European journal of preventive cardiology",
+          "pub_date": "2026-12-15",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Rønborg S",
+          "doi": "10.1093/eurjpc/zwag612",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43193140/",
+          "score": 18,
+          "tier": "diger",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "43192881",
+          "title": "EnCompass Clamp and the AtriClip in Box Lesion and Left Atrial Appendage Exclusion Procedure for the Prevention of New Onset of Atrial Fibrillation (BoxX-NoAF) Trial: Rationale and Design.",
+          "journal": "American heart journal",
+          "pub_date": "2026-12-15",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Whitlock R",
+          "doi": "10.1016/j.ahj.2026.107694",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43192881/",
+          "score": 18,
+          "tier": "diger",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "43192880",
+          "title": "Design and Rationale for the Fourth Danish Study of Optimal Acute Treatment of Patients with ST-Elevation Myocardial Infarction - Ischemic Postconditioning (DANAMI-4-iPOST) Trial.",
+          "journal": "American heart journal",
+          "pub_date": "2026-12-15",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Marquard J",
+          "doi": "10.1016/j.ahj.2026.107689",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43192880/",
+          "score": 18,
+          "tier": "diger",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "43192818",
+          "title": "Reversing the Lens: A mismatch between cardiovascular risk and clinical events in adults with congenital heart disease and atherosclerosis.",
+          "journal": "International journal of cardiology",
+          "pub_date": "2026-12-15",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "von Scheidt F",
+          "doi": "10.1016/j.ijcard.2026.135148",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43192818/",
+          "score": 18,
+          "tier": "diger",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "43192817",
+          "title": "Does co-reporting reflect co-exposure? Temporal support for anthracycline-PD-1 inhibitor myocarditis/pericarditis signals in FDA spontaneous reports, 2014-2026.",
+          "journal": "International journal of cardiology",
+          "pub_date": "2026-12-15",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Bilal Y",
+          "doi": "10.1016/j.ijcard.2026.135144",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43192817/",
+          "score": 18,
+          "tier": "diger",
+          "primary_type": "Journal Article"
         },
         {
           "pmid": "43191551",
@@ -3893,7 +4014,7 @@
           "primary_type": "Editorial"
         }
       ],
-      "total_count": 255,
+      "total_count": 263,
       "tier1_count": 36
     },
     "girisimsel": {
@@ -4450,6 +4571,38 @@
       "label": "Derlemeler",
       "articles": [
         {
+          "pmid": "43192778",
+          "title": "Promoting effective interdisciplinary cardio-oncology care frameworks to prevent heart failure in breast cancer patients receiving cardiotoxic therapy.",
+          "journal": "Current problems in cardiology",
+          "pub_date": "2026-12-15",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "first_author": "Tun H",
+          "doi": "10.1016/j.cpcardiol.2026.103534",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43192778/",
+          "score": 23,
+          "tier": "diger",
+          "primary_type": "Review"
+        },
+        {
+          "pmid": "43192777",
+          "title": "Scholarly Output and Research Performance in African Cardiovascular Research: A Bibliometric Comparison With Asia Pacific, Europe, the Middle East, and South America.",
+          "journal": "Current problems in cardiology",
+          "pub_date": "2026-12-15",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "first_author": "Albasheer O",
+          "doi": "10.1016/j.cpcardiol.2026.103533",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43192777/",
+          "score": 23,
+          "tier": "diger",
+          "primary_type": "Review"
+        },
+        {
           "pmid": "43184862",
           "title": "Treatment of Ventricular Tachycardia in Structural Heart Disease: Is Ablation Now First Line?",
           "journal": "Current cardiology reports",
@@ -4610,7 +4763,7 @@
           "primary_type": "Review"
         }
       ],
-      "total_count": 10,
+      "total_count": 12,
       "tier1_count": 0
     }
   }
