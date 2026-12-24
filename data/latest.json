@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T11:54:12.598034",
+  "generated_at": "2026-12-24T11:59:09.100843",
   "window_days": 7,
   "categories": {
     "genel": {
@@ -18,7 +18,42 @@
           "first_author": "Donal E",
           "doi": "10.1161/CIRCULATIONAHA.126.080397",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43074159/",
-          "score": 81,
+          "score": 79,
+          "tier": "tier1",
+          "primary_type": "Randomized Controlled Trial"
+        },
+        {
+          "pmid": "43018511",
+          "title": "Left Atrial Appendage Closure in Patients Considered Unsuitable for Oral Anticoagulation: Randomized Outcomes Through 5 Years in ASAP-TOO.",
+          "journal": "Journal of the American College of Cardiology",
+          "pub_date": "2026-12-22",
+          "pub_types": [
+            "Journal Article",
+            "Randomized Controlled Trial",
+            "Multicenter Study"
+          ],
+          "first_author": "Reddy V",
+          "doi": "10.1016/j.jacc.2026.10.007",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43018511/",
+          "score": 79,
+          "tier": "tier1",
+          "primary_type": "Randomized Controlled Trial"
+        },
+        {
+          "pmid": "43018504",
+          "title": "Comparison of Outcomes Between Men and Women Treated With Left Atrial Appendage Closure or Oral Anticoagulation After Catheter Ablation for Atrial Fibrillation: An OPTION Subanalysis.",
+          "journal": "Journal of the American College of Cardiology",
+          "pub_date": "2026-12-22",
+          "pub_types": [
+            "Journal Article",
+            "Randomized Controlled Trial",
+            "Comparative Study",
+            "Multicenter Study"
+          ],
+          "first_author": "Mdaihly M",
+          "doi": "10.1016/j.jacc.2026.09.011",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43018504/",
+          "score": 79,
           "tier": "tier1",
           "primary_type": "Randomized Controlled Trial"
         },
@@ -35,7 +70,7 @@
           "first_author": "Garcia-Pavia P",
           "doi": "10.1161/CIRCULATIONAHA.126.080735",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42974684/",
-          "score": 81,
+          "score": 79,
           "tier": "tier1",
           "primary_type": "Randomized Controlled Trial"
         },
@@ -52,9 +87,25 @@
           "first_author": "Januzzi J",
           "doi": "10.1161/CIRCULATIONAHA.126.082763",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42668430/",
-          "score": 81,
+          "score": 79,
           "tier": "tier1",
           "primary_type": "Randomized Controlled Trial"
+        },
+        {
+          "pmid": "43018508",
+          "title": "Left Atrial Appendage Closure in Atrial Fibrillation Patients With High Risk of Stroke and Bleeding: An Individual Participant Data Meta-Analysis of Randomized Trials.",
+          "journal": "Journal of the American College of Cardiology",
+          "pub_date": "2026-12-22",
+          "pub_types": [
+            "Journal Article",
+            "Meta-Analysis"
+          ],
+          "first_author": "Skurk C",
+          "doi": "10.1016/j.jacc.2026.09.033",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43018508/",
+          "score": 73,
+          "tier": "tier1",
+          "primary_type": "Meta-Analysis"
         },
         {
           "pmid": "43222526",
@@ -68,7 +119,7 @@
           "first_author": "Fang Y",
           "doi": "10.1161/CIRCULATIONAHA.125.074772",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43222526/",
-          "score": 63,
+          "score": 61,
           "tier": "tier1",
           "primary_type": "Review"
         },
@@ -84,26 +135,87 @@
           "first_author": "Rymer J",
           "doi": "10.1161/CIR.0000000000001479",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43036895/",
-          "score": 63,
+          "score": 61,
           "tier": "tier1",
           "primary_type": "Review"
         },
         {
-          "pmid": "41207308",
-          "title": "Amylin and the renin-angiotensin system: risk or opportunity in amylin-based therapy?",
-          "journal": "Lancet (London, England)",
-          "pub_date": "2026-12-20",
+          "pmid": "43018506",
+          "title": "Left Atrial Appendage Closure or Anticoagulation for Atrial Fibrillation: Navigating Heterogeneity in Clinical Evidence: JACC Evidence Review.",
+          "journal": "Journal of the American College of Cardiology",
+          "pub_date": "2026-12-22",
           "pub_types": [
             "Journal Article",
-            "Review",
-            "Research Support, Non-U.S. Gov't"
+            "Review"
           ],
-          "first_author": "Muskiet M",
-          "doi": "10.1016/S0140-6736(25)01776-3",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/41207308/",
-          "score": 59,
+          "first_author": "Bikdeli B",
+          "doi": "10.1016/j.jacc.2026.09.018",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43018506/",
+          "score": 61,
           "tier": "tier1",
           "primary_type": "Review"
+        },
+        {
+          "pmid": "43018502",
+          "title": "Antithrombotic Therapy Management After Left Atrial Appendage Closure: Current Regimens, Evolving Evidence, and the Control Group Dilemma.",
+          "journal": "Journal of the American College of Cardiology",
+          "pub_date": "2026-12-22",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "first_author": "Raffo C",
+          "doi": "10.1016/j.jacc.2026.09.009",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43018502/",
+          "score": 61,
+          "tier": "tier1",
+          "primary_type": "Review"
+        },
+        {
+          "pmid": "43233291",
+          "title": "Expression of Concern: 2026 AHA/ACC/AMSSM/HRS/PACES/SCMR Guideline for the Management of Hypertrophic Cardiomyopathy: A Report of the American Heart Association/American College of Cardiology Joint Committee on Clinical Practice Guidelines.",
+          "journal": "Circulation",
+          "pub_date": "2026-12-23",
+          "pub_types": [
+            "Journal Article",
+            "Expression of Concern"
+          ],
+          "first_author": "",
+          "doi": "10.1161/CIR.0000000000001517",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43233291/",
+          "score": 58,
+          "tier": "tier1",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "43231104",
+          "title": "Genetic Risk and Progression From Coronary Artery Disease to Ischemic Cardiomyopathy.",
+          "journal": "Circulation",
+          "pub_date": "2026-12-23",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Supriami K",
+          "doi": "10.1161/CIRCULATIONAHA.126.081681",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43231104/",
+          "score": 58,
+          "tier": "tier1",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "43230678",
+          "title": "Smad1 Protects the Remodeling Infarcted Heart, Stimulating a Fibrosis-Restraining Myofibroblast Subpopulation.",
+          "journal": "Circulation",
+          "pub_date": "2026-12-23",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Hanna A",
+          "doi": "10.1161/CIRCULATIONAHA.125.078965",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43230678/",
+          "score": 58,
+          "tier": "tier1",
+          "primary_type": "Journal Article"
         },
         {
           "pmid": "43222531",
@@ -116,7 +228,7 @@
           "first_author": "Littmann L",
           "doi": "10.1161/CIRCULATIONAHA.126.079464",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43222531/",
-          "score": 58,
+          "score": 56,
           "tier": "tier1",
           "primary_type": "Letter"
         },
@@ -131,7 +243,7 @@
           "first_author": "Maron B",
           "doi": "10.1161/CIRCULATIONAHA.126.084650",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43222530/",
-          "score": 58,
+          "score": 56,
           "tier": "tier1",
           "primary_type": "News"
         },
@@ -146,7 +258,7 @@
           "first_author": "Yan J",
           "doi": "10.1161/CIRCULATIONAHA.126.078969",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43222529/",
-          "score": 58,
+          "score": 56,
           "tier": "tier1",
           "primary_type": "Letter"
         },
@@ -161,7 +273,7 @@
           "first_author": "Moore B",
           "doi": "10.1161/CIRCULATIONAHA.126.080971",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43222528/",
-          "score": 58,
+          "score": 56,
           "tier": "tier1",
           "primary_type": "Letter"
         },
@@ -176,7 +288,7 @@
           "first_author": "Holland J",
           "doi": "10.1161/CIRCULATIONAHA.126.082534",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43222527/",
-          "score": 58,
+          "score": 56,
           "tier": "tier1",
           "primary_type": "Journal Article"
         },
@@ -191,7 +303,7 @@
           "first_author": "Bode D",
           "doi": "10.1161/CIRCULATIONAHA.126.081702",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43222523/",
-          "score": 58,
+          "score": 56,
           "tier": "tier1",
           "primary_type": "Letter"
         },
@@ -206,7 +318,7 @@
           "first_author": "Hampton T",
           "doi": "10.1161/CIRCULATIONAHA.126.084602",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43152229/",
-          "score": 58,
+          "score": 56,
           "tier": "tier1",
           "primary_type": "News"
         },
@@ -221,7 +333,7 @@
           "first_author": "Khera A",
           "doi": "10.1161/CIRCULATIONAHA.126.083869",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43152225/",
-          "score": 58,
+          "score": 56,
           "tier": "tier1",
           "primary_type": "Letter"
         },
@@ -236,7 +348,202 @@
           "first_author": "Canac R",
           "doi": "10.1161/CIRCULATIONAHA.126.080498",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43043419/",
-          "score": 58,
+          "score": 56,
+          "tier": "tier1",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "43018513",
+          "title": "To Close or Not to Close, That Is the Question: A Neurological Perspective on Left Atrial Appendage Exclusion in High-Risk Atrial Fibrillation Patients.",
+          "journal": "Journal of the American College of Cardiology",
+          "pub_date": "2026-12-22",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Kozberg M",
+          "doi": "10.1016/j.jacc.2026.07.037",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43018513/",
+          "score": 56,
+          "tier": "tier1",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "43018507",
+          "title": "Left Atrial Appendage Occlusion in the United States, 2016-2025: Utilization, Patient Selection, and Acute Outcomes.",
+          "journal": "Journal of the American College of Cardiology",
+          "pub_date": "2026-12-22",
+          "pub_types": [
+            "Letter"
+          ],
+          "first_author": "Freeman J",
+          "doi": "10.1016/j.jacc.2026.09.022",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43018507/",
+          "score": 56,
+          "tier": "tier1",
+          "primary_type": "Letter"
+        },
+        {
+          "pmid": "43018503",
+          "title": "What Counts in a Stroke-Prevention Strategy?: A Patient-Centered Framework for Cardiovascular Care in Atrial Fibrillation.",
+          "journal": "Journal of the American College of Cardiology",
+          "pub_date": "2026-12-22",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Reddy V",
+          "doi": "10.1016/j.jacc.2026.09.010",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43018503/",
+          "score": 56,
+          "tier": "tier1",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "43018501",
+          "title": "The Regulatory History of the Watchman Left Atrial Appendage Closure Device: A Long and Winding Road.",
+          "journal": "Journal of the American College of Cardiology",
+          "pub_date": "2026-12-22",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Redberg R",
+          "doi": "10.1016/j.jacc.2026.08.044",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43018501/",
+          "score": 56,
+          "tier": "tier1",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "43018500",
+          "title": "Temporal Trends and Racial and Geographic Variation in Left Atrial Appendage Closure Among Patients With Atrial Fibrillation.",
+          "journal": "Journal of the American College of Cardiology",
+          "pub_date": "2026-12-22",
+          "pub_types": [
+            "Letter"
+          ],
+          "first_author": "Choi K",
+          "doi": "10.1016/j.jacc.2026.08.030",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43018500/",
+          "score": 56,
+          "tier": "tier1",
+          "primary_type": "Letter"
+        },
+        {
+          "pmid": "43018499",
+          "title": "The Appendage Is Closed, But the Question Remains Open: What to Do With CHAMPION-AF?",
+          "journal": "Journal of the American College of Cardiology",
+          "pub_date": "2026-12-22",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Tarabanis C",
+          "doi": "10.1016/j.jacc.2026.07.044",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43018499/",
+          "score": 56,
+          "tier": "tier1",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "43018498",
+          "title": "Who Should Really Get Left Atrial Appendage Closure?",
+          "journal": "Journal of the American College of Cardiology",
+          "pub_date": "2026-12-22",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Mehran R",
+          "doi": "10.1016/j.jacc.2026.07.043",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43018498/",
+          "score": 56,
+          "tier": "tier1",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "43018497",
+          "title": "When and How to Consider Left Atrial Appendage Closure as a Management Option for Patients With Atrial Fibrillation: A European Perspective.",
+          "journal": "Journal of the American College of Cardiology",
+          "pub_date": "2026-12-22",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Potpara T",
+          "doi": "10.1016/j.jacc.2026.07.041",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43018497/",
+          "score": 56,
+          "tier": "tier1",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "43018496",
+          "title": "Percutaneous Left Atrial Appendage Closure Device Utilization Among Medicare Beneficiaries.",
+          "journal": "Journal of the American College of Cardiology",
+          "pub_date": "2026-12-22",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Brodeur P",
+          "doi": "10.1016/j.jacc.2026.07.040",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43018496/",
+          "score": 56,
+          "tier": "tier1",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "43018495",
+          "title": "Insurer Coverage of Percutaneous Left Atrial Appendage Occlusion: Where Is the Alignment?",
+          "journal": "Journal of the American College of Cardiology",
+          "pub_date": "2026-12-22",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Dhruva S",
+          "doi": "10.1016/j.jacc.2026.07.038",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43018495/",
+          "score": 56,
+          "tier": "tier1",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "43018494",
+          "title": "Safer Stroke Prevention in Atrial Fibrillation: Factor XI/XIa Inhibitors, Left Atrial Appendage Closure, or Both?",
+          "journal": "Journal of the American College of Cardiology",
+          "pub_date": "2026-12-22",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Lam C",
+          "doi": "10.1016/j.jacc.2026.07.030",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43018494/",
+          "score": 56,
+          "tier": "tier1",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "43018493",
+          "title": "Statistical Perfection vs Clinical Pragmatism: The Case for Left Atrial Appendage Closure.",
+          "journal": "Journal of the American College of Cardiology",
+          "pub_date": "2026-12-22",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Mittal S",
+          "doi": "10.1016/j.jacc.2026.05.027",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43018493/",
+          "score": 56,
+          "tier": "tier1",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "43018491",
+          "title": "LAAC for Atrial Fibrillation: Overhyped Device or Reasonable Alternative to Oral Anticoagulants?",
+          "journal": "Journal of the American College of Cardiology",
+          "pub_date": "2026-12-22",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Kaul S",
+          "doi": "10.1016/j.jacc.2026.05.017",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43018491/",
+          "score": 56,
           "tier": "tier1",
           "primary_type": "Journal Article"
         },
@@ -251,9 +558,41 @@
           "first_author": "Tu C",
           "doi": "10.1161/CIRCULATIONAHA.126.080472",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43006183/",
-          "score": 58,
+          "score": 56,
           "tier": "tier1",
           "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "42967234",
+          "title": "Short-Term Anticoagulation vs Dual Antiplatelet Therapy Following Left Atrial Appendage Closure: 1-Year Results of the ANDES Trial.",
+          "journal": "Journal of the American College of Cardiology",
+          "pub_date": "2026-12-22",
+          "pub_types": [
+            "Letter"
+          ],
+          "first_author": "Rodés-Cabau J",
+          "doi": "10.1016/j.jacc.2026.10.049",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42967234/",
+          "score": 56,
+          "tier": "tier1",
+          "primary_type": "Letter"
+        },
+        {
+          "pmid": "41207308",
+          "title": "Amylin and the renin-angiotensin system: risk or opportunity in amylin-based therapy?",
+          "journal": "Lancet (London, England)",
+          "pub_date": "2026-12-20",
+          "pub_types": [
+            "Journal Article",
+            "Review",
+            "Research Support, Non-U.S. Gov't"
+          ],
+          "first_author": "Muskiet M",
+          "doi": "10.1016/S0140-6736(25)01776-3",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41207308/",
+          "score": 56,
+          "tier": "tier1",
+          "primary_type": "Review"
         },
         {
           "pmid": "43218230",
@@ -267,7 +606,7 @@
           "first_author": "Wang N",
           "doi": "10.1161/JAHA.126.050533",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43218230/",
-          "score": 57,
+          "score": 55,
           "tier": "tier2",
           "primary_type": "Randomized Controlled Trial"
         },
@@ -284,7 +623,7 @@
           "first_author": "Tong X",
           "doi": "10.1161/JAHA.126.052397",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43158146/",
-          "score": 57,
+          "score": 55,
           "tier": "tier2",
           "primary_type": "Randomized Controlled Trial"
         },
@@ -301,7 +640,7 @@
           "first_author": "Harris C",
           "doi": "10.1161/JAHA.126.049420",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43158107/",
-          "score": 57,
+          "score": 55,
           "tier": "tier2",
           "primary_type": "Randomized Controlled Trial"
         },
@@ -317,7 +656,7 @@
           "first_author": "Ganter J",
           "doi": "10.1161/JAHA.126.051900",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42998307/",
-          "score": 57,
+          "score": 55,
           "tier": "tier2",
           "primary_type": "Randomized Controlled Trial"
         },
@@ -332,7 +671,82 @@
           "first_author": "Torres M",
           "doi": "10.1161/CIRCULATIONAHA.126.083414",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43222525/",
-          "score": 56,
+          "score": 54,
+          "tier": "tier1",
+          "primary_type": "Editorial"
+        },
+        {
+          "pmid": "43018512",
+          "title": "ASAP-TOO Stopped Too Soon: Right Question, Enormous Effort, and an Incomplete Answer.",
+          "journal": "Journal of the American College of Cardiology",
+          "pub_date": "2026-12-22",
+          "pub_types": [
+            "Editorial"
+          ],
+          "first_author": "Capodanno D",
+          "doi": "10.1016/j.jacc.2026.10.008",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43018512/",
+          "score": 54,
+          "tier": "tier1",
+          "primary_type": "Editorial"
+        },
+        {
+          "pmid": "43018510",
+          "title": "Individual Participant Data Meta-Analyses of Left Atrial Appendage Closure Trials: The Needed Next Step to Inform Clinical Decision-Making.",
+          "journal": "Journal of the American College of Cardiology",
+          "pub_date": "2026-12-22",
+          "pub_types": [
+            "Editorial"
+          ],
+          "first_author": "Dhruva S",
+          "doi": "10.1016/j.jacc.2026.09.038",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43018510/",
+          "score": 54,
+          "tier": "tier1",
+          "primary_type": "Editorial"
+        },
+        {
+          "pmid": "43018509",
+          "title": "Percutaneous Left Atrial Appendage Closure vs Anticoagulation: More Shared Decision-Making or More Randomized Data?",
+          "journal": "Journal of the American College of Cardiology",
+          "pub_date": "2026-12-22",
+          "pub_types": [
+            "Editorial"
+          ],
+          "first_author": "Bhatt D",
+          "doi": "10.1016/j.jacc.2026.09.036",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43018509/",
+          "score": 54,
+          "tier": "tier1",
+          "primary_type": "Editorial"
+        },
+        {
+          "pmid": "43018505",
+          "title": "One Size Does Not Fit All: Sex-Based Differences in Left Atrial Appendage Closure Outcomes.",
+          "journal": "Journal of the American College of Cardiology",
+          "pub_date": "2026-12-22",
+          "pub_types": [
+            "Editorial"
+          ],
+          "first_author": "Doma M",
+          "doi": "10.1016/j.jacc.2026.09.017",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43018505/",
+          "score": 54,
+          "tier": "tier1",
+          "primary_type": "Editorial"
+        },
+        {
+          "pmid": "43018492",
+          "title": "Left Atrial Appendage Closure for Stroke Prevention in Atrial Fibrillation: Where Does It Fit?",
+          "journal": "Journal of the American College of Cardiology",
+          "pub_date": "2026-12-22",
+          "pub_types": [
+            "Editorial"
+          ],
+          "first_author": "Bikdeli B",
+          "doi": "10.1016/j.jacc.2026.10.009",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43018492/",
+          "score": 54,
           "tier": "tier1",
           "primary_type": "Editorial"
         },
@@ -347,7 +761,7 @@
           "first_author": "Ambrosy A",
           "doi": "10.1161/CIRCULATIONAHA.126.083132",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42668431/",
-          "score": 56,
+          "score": 54,
           "tier": "tier1",
           "primary_type": "Editorial"
         },
@@ -363,7 +777,7 @@
           "first_author": "Kontos M",
           "doi": "10.1016/j.jacc.2026.11.127",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43203162/",
-          "score": 52,
+          "score": 50,
           "tier": "tier1",
           "primary_type": "Review"
         },
@@ -380,7 +794,7 @@
           "first_author": "Obi O",
           "doi": "10.1161/JAHA.126.050417",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43218222/",
-          "score": 51,
+          "score": 49,
           "tier": "tier2",
           "primary_type": "Meta-Analysis"
         },
@@ -396,7 +810,7 @@
           "first_author": "Santos K",
           "doi": "10.1161/JAHA.126.050585",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43218218/",
-          "score": 51,
+          "score": 49,
           "tier": "tier2",
           "primary_type": "Meta-Analysis"
         },
@@ -412,7 +826,7 @@
           "first_author": "Consoli L",
           "doi": "10.1161/JAHA.126.050504",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43218215/",
-          "score": 51,
+          "score": 49,
           "tier": "tier2",
           "primary_type": "Meta-Analysis"
         },
@@ -429,25 +843,9 @@
           "first_author": "Bastan M",
           "doi": "10.1161/JAHA.125.048377",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42960744/",
-          "score": 51,
+          "score": 49,
           "tier": "tier2",
           "primary_type": "Meta-Analysis"
-        },
-        {
-          "pmid": "43196876",
-          "title": "2026 ACC Advanced Training Statement on Cardio-Oncology: A Report of the ACC Competency Management Committee.",
-          "journal": "Journal of the American College of Cardiology",
-          "pub_date": "2026-12-16",
-          "pub_types": [
-            "Journal Article",
-            "Review"
-          ],
-          "first_author": "Sadler D",
-          "doi": "10.1016/j.jacc.2026.10.071",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43196876/",
-          "score": 50,
-          "tier": "tier1",
-          "primary_type": "Review"
         },
         {
           "pmid": "43202359",
@@ -460,36 +858,6 @@
           "first_author": "Ko N",
           "doi": "10.1161/CIRCULATIONAHA.126.084245",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43202359/",
-          "score": 47,
-          "tier": "tier1",
-          "primary_type": "Journal Article"
-        },
-        {
-          "pmid": "43198584",
-          "title": "Atlas for Health-learning from the nation's health on the eve of the COVID-19 pandemic in England: the nation as a cohort study.",
-          "journal": "Lancet (London, England)",
-          "pub_date": "2026-12-16",
-          "pub_types": [
-            "Journal Article"
-          ],
-          "first_author": "Denaxas S",
-          "doi": "10.1016/S0140-6736(26)01478-9",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43198584/",
-          "score": 45,
-          "tier": "tier1",
-          "primary_type": "Journal Article"
-        },
-        {
-          "pmid": "43198583",
-          "title": "Oseltamivir for critically ill patients with influenza (REMAP-CAP): an open-label, randomised, controlled, adaptive platform trial.",
-          "journal": "Lancet (London, England)",
-          "pub_date": "2026-12-16",
-          "pub_types": [
-            "Journal Article"
-          ],
-          "first_author": "",
-          "doi": "10.1016/S0140-6736(26)02249-X",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43198583/",
           "score": 45,
           "tier": "tier1",
           "primary_type": "Journal Article"
@@ -508,7 +876,7 @@
           "first_author": "Ou Y",
           "doi": "10.1093/eurjpc/zwag297",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42284153/",
-          "score": 43,
+          "score": 41,
           "tier": "diger",
           "primary_type": "Randomized Controlled Trial"
         },
@@ -525,7 +893,7 @@
           "first_author": "Gómez-Pérez A",
           "doi": "10.1093/eurjpc/zwaf567",
           "url": "https://pubmed.ncbi.nlm.nih.gov/40911525/",
-          "score": 43,
+          "score": 41,
           "tier": "diger",
           "primary_type": "Randomized Controlled Trial"
         },
@@ -541,7 +909,7 @@
           "first_author": "Lu H",
           "doi": "10.1093/ejhf/xuag245",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42669134/",
-          "score": 41,
+          "score": 39,
           "tier": "diger",
           "primary_type": "Randomized Controlled Trial"
         },
@@ -558,7 +926,7 @@
           "first_author": "Raposeiras Roubín S",
           "doi": "10.1093/ejhf/xuag242",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42655906/",
-          "score": 41,
+          "score": 39,
           "tier": "diger",
           "primary_type": "Randomized Controlled Trial"
         },
@@ -574,7 +942,7 @@
           "first_author": "Fegers-Wustrow I",
           "doi": "10.1093/ejhf/xuag240",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42522564/",
-          "score": 41,
+          "score": 39,
           "tier": "diger",
           "primary_type": "Randomized Controlled Trial"
         },
@@ -590,7 +958,7 @@
           "first_author": "Horvath C",
           "doi": "10.1093/ejhf/xuag110",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42206383/",
-          "score": 41,
+          "score": 39,
           "tier": "diger",
           "primary_type": "Randomized Controlled Trial"
         },
@@ -607,7 +975,7 @@
           "first_author": "Boulet J",
           "doi": "10.1093/ejhf/xuag176",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42175583/",
-          "score": 41,
+          "score": 39,
           "tier": "diger",
           "primary_type": "Randomized Controlled Trial"
         },
@@ -623,7 +991,7 @@
           "first_author": "Schmid-Ellinger V",
           "doi": "10.1093/ejhf/xuag133",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42013313/",
-          "score": 41,
+          "score": 39,
           "tier": "diger",
           "primary_type": "Randomized Controlled Trial"
         },
@@ -640,7 +1008,7 @@
           "first_author": "Frausing M",
           "doi": "10.1093/ejhf/xuag022",
           "url": "https://pubmed.ncbi.nlm.nih.gov/41973801/",
-          "score": 41,
+          "score": 39,
           "tier": "diger",
           "primary_type": "Randomized Controlled Trial"
         },
@@ -656,7 +1024,7 @@
           "first_author": "Damman K",
           "doi": "10.1093/ejhf/xuag080",
           "url": "https://pubmed.ncbi.nlm.nih.gov/41841702/",
-          "score": 41,
+          "score": 39,
           "tier": "diger",
           "primary_type": "Randomized Controlled Trial"
         },
@@ -673,7 +1041,7 @@
           "first_author": "van der Meer P",
           "doi": "10.1093/ejhf/xuag073",
           "url": "https://pubmed.ncbi.nlm.nih.gov/41823368/",
-          "score": 41,
+          "score": 39,
           "tier": "diger",
           "primary_type": "Randomized Controlled Trial"
         },
@@ -691,7 +1059,7 @@
           "first_author": "Taddei S",
           "doi": "10.1093/eurheartj/ehag022",
           "url": "https://pubmed.ncbi.nlm.nih.gov/41667119/",
-          "score": 41,
+          "score": 39,
           "tier": "diger",
           "primary_type": "Randomized Controlled Trial"
         },
@@ -707,7 +1075,7 @@
           "first_author": "Williams O",
           "doi": "10.1161/JAHA.125.047296",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43218241/",
-          "score": 39,
+          "score": 37,
           "tier": "tier2",
           "primary_type": "Review"
         },
@@ -723,7 +1091,7 @@
           "first_author": "Edelson J",
           "doi": "10.1161/JAHA.126.050040",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43218236/",
-          "score": 39,
+          "score": 37,
           "tier": "tier2",
           "primary_type": "Review"
         },
@@ -739,7 +1107,7 @@
           "first_author": "Howard V",
           "doi": "10.1161/JAHA.125.047968",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43218233/",
-          "score": 39,
+          "score": 37,
           "tier": "tier2",
           "primary_type": "Review"
         },
@@ -755,7 +1123,7 @@
           "first_author": "Ibanhes F",
           "doi": "10.1161/JAHA.125.048890",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43218228/",
-          "score": 39,
+          "score": 37,
           "tier": "tier2",
           "primary_type": "Review"
         },
@@ -771,7 +1139,7 @@
           "first_author": "Guimbretiere G",
           "doi": "10.1161/JAHA.126.052845",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43218219/",
-          "score": 39,
+          "score": 37,
           "tier": "tier2",
           "primary_type": "Review"
         },
@@ -787,7 +1155,7 @@
           "first_author": "Hage A",
           "doi": "10.1161/JAHA.126.051519",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43218213/",
-          "score": 39,
+          "score": 37,
           "tier": "tier2",
           "primary_type": "Review"
         },
@@ -803,7 +1171,7 @@
           "first_author": "Wagner M",
           "doi": "10.1161/JAHA.126.051163",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43218204/",
-          "score": 39,
+          "score": 37,
           "tier": "tier2",
           "primary_type": "Review"
         },
@@ -819,7 +1187,7 @@
           "first_author": "Beveridge E",
           "doi": "10.1161/JAHA.125.047038",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43196499/",
-          "score": 39,
+          "score": 37,
           "tier": "tier2",
           "primary_type": "Review"
         },
@@ -836,9 +1204,26 @@
           "first_author": "Lau E",
           "doi": "10.1161/JAHA.126.055294",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42929293/",
-          "score": 39,
+          "score": 37,
           "tier": "tier2",
           "primary_type": "Review"
+        },
+        {
+          "pmid": "41249039",
+          "title": "Clinical outcomes in blood culture-negative versus blood culture-positive infective endocarditis: a systematic review and meta-analysis.",
+          "journal": "Heart (British Cardiac Society)",
+          "pub_date": "2026-12-23",
+          "pub_types": [
+            "Journal Article",
+            "Systematic Review",
+            "Meta-Analysis"
+          ],
+          "first_author": "Meena D",
+          "doi": "10.1136/heartjnl-2025-326633",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41249039/",
+          "score": 35,
+          "tier": "diger",
+          "primary_type": "Meta-Analysis"
         },
         {
           "pmid": "43218239",
@@ -853,7 +1238,7 @@
           "first_author": "Perry L",
           "doi": "10.1161/JAHA.126.051571",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43218239/",
-          "score": 35,
+          "score": 33,
           "tier": "tier2",
           "primary_type": "Multicenter Study"
         },
@@ -869,7 +1254,7 @@
           "first_author": "Lipshultz S",
           "doi": "10.1161/JAHA.126.049149",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43218231/",
-          "score": 35,
+          "score": 33,
           "tier": "tier2",
           "primary_type": "Multicenter Study"
         },
@@ -885,7 +1270,7 @@
           "first_author": "Kahrovic A",
           "doi": "10.1161/JAHA.126.050130",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43218226/",
-          "score": 35,
+          "score": 33,
           "tier": "tier2",
           "primary_type": "Observational Study"
         },
@@ -901,7 +1286,7 @@
           "first_author": "Mokshagundam D",
           "doi": "10.1161/JAHA.126.050658",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43218223/",
-          "score": 35,
+          "score": 33,
           "tier": "tier2",
           "primary_type": "Multicenter Study"
         },
@@ -918,7 +1303,7 @@
           "first_author": "Thielmann M",
           "doi": "10.1161/JAHA.126.051515",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43218220/",
-          "score": 35,
+          "score": 33,
           "tier": "tier2",
           "primary_type": "Multicenter Study"
         },
@@ -934,7 +1319,7 @@
           "first_author": "Swinnen B",
           "doi": "10.1161/JAHA.126.050476",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43218209/",
-          "score": 35,
+          "score": 33,
           "tier": "tier2",
           "primary_type": "Observational Study"
         },
@@ -951,7 +1336,7 @@
           "first_author": "Hirono K",
           "doi": "10.1161/JAHA.126.050598",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43218206/",
-          "score": 35,
+          "score": 33,
           "tier": "tier2",
           "primary_type": "Multicenter Study"
         },
@@ -967,7 +1352,7 @@
           "first_author": "Zhu D",
           "doi": "10.1161/JAHA.125.045824",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43196521/",
-          "score": 35,
+          "score": 33,
           "tier": "tier2",
           "primary_type": "Multicenter Study"
         },
@@ -983,7 +1368,7 @@
           "first_author": "Oostema J",
           "doi": "10.1161/JAHA.126.053959",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43158144/",
-          "score": 35,
+          "score": 33,
           "tier": "tier2",
           "primary_type": "Multicenter Study"
         },
@@ -1000,7 +1385,7 @@
           "first_author": "Kuno T",
           "doi": "10.1161/JAHA.126.052355",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43009455/",
-          "score": 35,
+          "score": 33,
           "tier": "tier2",
           "primary_type": "Multicenter Study"
         },
@@ -1016,7 +1401,7 @@
           "first_author": "Ghazzal B",
           "doi": "10.1161/JAHA.126.054269",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42969207/",
-          "score": 35,
+          "score": 33,
           "tier": "tier2",
           "primary_type": "Multicenter Study"
         },
@@ -1033,7 +1418,7 @@
           "first_author": "Iaconelli A",
           "doi": "10.1093/ejhf/xuag232",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42462161/",
-          "score": 35,
+          "score": 33,
           "tier": "diger",
           "primary_type": "Meta-Analysis"
         },
@@ -1050,7 +1435,7 @@
           "first_author": "Yilmaz M",
           "doi": "10.1093/ejhf/xuag186",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42262179/",
-          "score": 35,
+          "score": 33,
           "tier": "diger",
           "primary_type": "Meta-Analysis"
         },
@@ -1067,7 +1452,7 @@
           "first_author": "Tomasoni D",
           "doi": "10.1093/ejhf/xuag192",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42250245/",
-          "score": 35,
+          "score": 33,
           "tier": "diger",
           "primary_type": "Meta-Analysis"
         },
@@ -1083,7 +1468,7 @@
           "first_author": "Fox S",
           "doi": "10.1093/ejhf/xuag017",
           "url": "https://pubmed.ncbi.nlm.nih.gov/41771150/",
-          "score": 35,
+          "score": 33,
           "tier": "diger",
           "primary_type": "Meta-Analysis"
         },
@@ -1098,7 +1483,7 @@
           "first_author": "Ceneri N",
           "doi": "10.1161/JAHA.125.046601",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43218249/",
-          "score": 34,
+          "score": 32,
           "tier": "tier2",
           "primary_type": "Journal Article"
         },
@@ -1113,7 +1498,7 @@
           "first_author": "Vegulla R",
           "doi": "10.1161/JAHA.125.048508",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43218248/",
-          "score": 34,
+          "score": 32,
           "tier": "tier2",
           "primary_type": "Journal Article"
         },
@@ -1128,7 +1513,7 @@
           "first_author": "Liu Z",
           "doi": "10.1161/JAHA.126.050319",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43218247/",
-          "score": 34,
+          "score": 32,
           "tier": "tier2",
           "primary_type": "Journal Article"
         },
@@ -1143,7 +1528,7 @@
           "first_author": "Mokshagundam D",
           "doi": "10.1161/JAHA.126.051216",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43218246/",
-          "score": 34,
+          "score": 32,
           "tier": "tier2",
           "primary_type": "Journal Article"
         },
@@ -1159,7 +1544,7 @@
           "first_author": "Catalano M",
           "doi": "10.1161/JAHA.126.050842",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43218245/",
-          "score": 34,
+          "score": 32,
           "tier": "tier2",
           "primary_type": "Comparative Study"
         },
@@ -1175,7 +1560,7 @@
           "first_author": "Chauvette V",
           "doi": "10.1161/JAHA.125.047294",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43218244/",
-          "score": 34,
+          "score": 32,
           "tier": "tier2",
           "primary_type": "Comparative Study"
         },
@@ -1190,7 +1575,7 @@
           "first_author": "Ogami T",
           "doi": "10.1161/JAHA.126.051731",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43218243/",
-          "score": 34,
+          "score": 32,
           "tier": "tier2",
           "primary_type": "Journal Article"
         },
@@ -1205,7 +1590,7 @@
           "first_author": "Wang J",
           "doi": "10.1161/JAHA.126.051577",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43218242/",
-          "score": 34,
+          "score": 32,
           "tier": "tier2",
           "primary_type": "Journal Article"
         },
@@ -1220,7 +1605,7 @@
           "first_author": "Agnino A",
           "doi": "10.1161/JAHA.126.050087",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43218238/",
-          "score": 34,
+          "score": 32,
           "tier": "tier2",
           "primary_type": "Journal Article"
         },
@@ -1235,7 +1620,7 @@
           "first_author": "Toubat O",
           "doi": "10.1161/JAHA.126.051172",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43218237/",
-          "score": 34,
+          "score": 32,
           "tier": "tier2",
           "primary_type": "Journal Article"
         },
@@ -1251,7 +1636,7 @@
           "first_author": "Fleury M",
           "doi": "10.1161/JAHA.125.049424",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43218234/",
-          "score": 34,
+          "score": 32,
           "tier": "tier2",
           "primary_type": "Comparative Study"
         },
@@ -1266,7 +1651,7 @@
           "first_author": "El-Dalati S",
           "doi": "10.1161/JAHA.126.051623",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43218229/",
-          "score": 34,
+          "score": 32,
           "tier": "tier2",
           "primary_type": "Journal Article"
         },
@@ -1281,7 +1666,7 @@
           "first_author": "Esmel-Vilomara R",
           "doi": "10.1161/JAHA.126.050334",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43218227/",
-          "score": 34,
+          "score": 32,
           "tier": "tier2",
           "primary_type": "Journal Article"
         },
@@ -1296,7 +1681,7 @@
           "first_author": "Dalal N",
           "doi": "10.1161/JAHA.126.052638",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43218225/",
-          "score": 34,
+          "score": 32,
           "tier": "tier2",
           "primary_type": "Journal Article"
         },
@@ -1311,7 +1696,7 @@
           "first_author": "Berger J",
           "doi": "10.1161/JAHA.125.047399",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43218224/",
-          "score": 34,
+          "score": 32,
           "tier": "tier2",
           "primary_type": "Journal Article"
         },
@@ -1326,7 +1711,7 @@
           "first_author": "Vicentino A",
           "doi": "10.1161/JAHA.126.050820",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43218221/",
-          "score": 34,
+          "score": 32,
           "tier": "tier2",
           "primary_type": "Journal Article"
         },
@@ -1342,7 +1727,7 @@
           "first_author": "Danial P",
           "doi": "10.1161/JAHA.126.050383",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43218217/",
-          "score": 34,
+          "score": 32,
           "tier": "tier2",
           "primary_type": "Comparative Study"
         },
@@ -1357,7 +1742,7 @@
           "first_author": "Spinner J",
           "doi": "10.1161/JAHA.125.045520",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43218214/",
-          "score": 34,
+          "score": 32,
           "tier": "tier2",
           "primary_type": "Journal Article"
         },
@@ -1372,7 +1757,7 @@
           "first_author": "Zhang H",
           "doi": "10.1161/JAHA.126.051689",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43218212/",
-          "score": 34,
+          "score": 32,
           "tier": "tier2",
           "primary_type": "Journal Article"
         },
@@ -1387,7 +1772,7 @@
           "first_author": "Stanley H",
           "doi": "10.1161/JAHA.126.050633",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43218211/",
-          "score": 34,
+          "score": 32,
           "tier": "tier2",
           "primary_type": "Journal Article"
         },
@@ -1402,7 +1787,7 @@
           "first_author": "Gupta A",
           "doi": "10.1161/JAHA.126.051047",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43218210/",
-          "score": 34,
+          "score": 32,
           "tier": "tier2",
           "primary_type": "Journal Article"
         },
@@ -1418,7 +1803,7 @@
           "first_author": "Hinkov H",
           "doi": "10.1161/JAHA.126.052733",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43218208/",
-          "score": 34,
+          "score": 32,
           "tier": "tier2",
           "primary_type": "Comparative Study"
         },
@@ -1434,7 +1819,7 @@
           "first_author": "Dalal N",
           "doi": "10.1161/JAHA.126.052612",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43218207/",
-          "score": 34,
+          "score": 32,
           "tier": "tier2",
           "primary_type": "Comparative Study"
         },
@@ -1449,7 +1834,7 @@
           "first_author": "Amabile A",
           "doi": "10.1161/JAHA.126.050510",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43218205/",
-          "score": 34,
+          "score": 32,
           "tier": "tier2",
           "primary_type": "Journal Article"
         },
@@ -1465,7 +1850,7 @@
           "first_author": "Sultan A",
           "doi": "10.1161/JAHA.126.050792",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43218203/",
-          "score": 34,
+          "score": 32,
           "tier": "tier2",
           "primary_type": "Comparative Study"
         },
@@ -1480,7 +1865,7 @@
           "first_author": "Zhang J",
           "doi": "10.1161/JAHA.126.049658",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43196596/",
-          "score": 34,
+          "score": 32,
           "tier": "tier2",
           "primary_type": "Journal Article"
         },
@@ -1495,7 +1880,7 @@
           "first_author": "Kherallah R",
           "doi": "10.1161/JAHA.125.047011",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43196531/",
-          "score": 34,
+          "score": 32,
           "tier": "tier2",
           "primary_type": "Journal Article"
         },
@@ -1510,7 +1895,7 @@
           "first_author": "Fortin-Moore C",
           "doi": "10.1161/JAHA.126.049941",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43196514/",
-          "score": 34,
+          "score": 32,
           "tier": "tier2",
           "primary_type": "Journal Article"
         },
@@ -1526,7 +1911,7 @@
           "first_author": "Lalani C",
           "doi": "10.1161/JAHA.126.050720",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43158160/",
-          "score": 34,
+          "score": 32,
           "tier": "tier2",
           "primary_type": "Comparative Study"
         },
@@ -1541,7 +1926,7 @@
           "first_author": "Sperry A",
           "doi": "10.1161/JAHA.126.051597",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43158139/",
-          "score": 34,
+          "score": 32,
           "tier": "tier2",
           "primary_type": "Journal Article"
         },
@@ -1556,7 +1941,7 @@
           "first_author": "Li S",
           "doi": "10.1161/JAHA.125.048447",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43158121/",
-          "score": 34,
+          "score": 32,
           "tier": "tier2",
           "primary_type": "Journal Article"
         },
@@ -1571,7 +1956,7 @@
           "first_author": "Cai Y",
           "doi": "10.1161/JAHA.126.050719",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43158101/",
-          "score": 34,
+          "score": 32,
           "tier": "tier2",
           "primary_type": "Journal Article"
         },
@@ -1586,7 +1971,7 @@
           "first_author": "Chang S",
           "doi": "10.1161/JAHA.125.045176",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43018046/",
-          "score": 34,
+          "score": 32,
           "tier": "tier2",
           "primary_type": "Journal Article"
         },
@@ -1603,7 +1988,7 @@
           "first_author": "Warraich K",
           "doi": "10.1161/JAHA.126.055325",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43009457/",
-          "score": 34,
+          "score": 32,
           "tier": "tier2",
           "primary_type": "Comparative Study"
         },
@@ -1618,7 +2003,7 @@
           "first_author": "Tam V",
           "doi": "10.1161/JAHA.126.053850",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42998247/",
-          "score": 34,
+          "score": 32,
           "tier": "tier2",
           "primary_type": "Journal Article"
         },
@@ -1633,7 +2018,7 @@
           "first_author": "Li J",
           "doi": "10.1161/JAHA.126.055458",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42998096/",
-          "score": 34,
+          "score": 32,
           "tier": "tier2",
           "primary_type": "Journal Article"
         },
@@ -1648,7 +2033,7 @@
           "first_author": "Liu W",
           "doi": "10.1161/JAHA.126.055499",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42993885/",
-          "score": 34,
+          "score": 32,
           "tier": "tier2",
           "primary_type": "Journal Article"
         },
@@ -1663,7 +2048,7 @@
           "first_author": "Markiewitz N",
           "doi": "10.1161/JAHA.126.051324",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42924833/",
-          "score": 34,
+          "score": 32,
           "tier": "tier2",
           "primary_type": "Journal Article"
         },
@@ -1679,7 +2064,7 @@
           "first_author": "Giusti M",
           "doi": "10.1093/ejhf/xuag285",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42691439/",
-          "score": 33,
+          "score": 31,
           "tier": "diger",
           "primary_type": "Systematic Review"
         },
@@ -1694,7 +2079,7 @@
           "first_author": "Wilde M",
           "doi": "10.1161/JAHA.126.053670",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43218240/",
-          "score": 32,
+          "score": 30,
           "tier": "tier2",
           "primary_type": "Editorial"
         },
@@ -1709,7 +2094,7 @@
           "first_author": "Baker-Smith C",
           "doi": "10.1161/JAHA.126.057083",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43218235/",
-          "score": 32,
+          "score": 30,
           "tier": "tier2",
           "primary_type": "Editorial"
         },
@@ -1724,7 +2109,7 @@
           "first_author": "Sá M",
           "doi": "10.1161/JAHA.126.057085",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43218232/",
-          "score": 32,
+          "score": 30,
           "tier": "tier2",
           "primary_type": "Editorial"
         },
@@ -1739,7 +2124,7 @@
           "first_author": "Bettger J",
           "doi": "10.1161/JAHA.126.044077",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43218216/",
-          "score": 32,
+          "score": 30,
           "tier": "tier2",
           "primary_type": "Editorial"
         },
@@ -1755,7 +2140,7 @@
           "first_author": "Gidding S",
           "doi": "10.1161/JAHA.126.055364",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43196532/",
-          "score": 32,
+          "score": 30,
           "tier": "tier2",
           "primary_type": "Editorial"
         },
@@ -1770,7 +2155,7 @@
           "first_author": "Volovici V",
           "doi": "10.1161/JAHA.125.029893",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43196507/",
-          "score": 32,
+          "score": 30,
           "tier": "tier2",
           "primary_type": "Editorial"
         },
@@ -1786,7 +2171,7 @@
           "first_author": "Dong W",
           "doi": "10.1161/JAHA.126.055547",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43158143/",
-          "score": 32,
+          "score": 30,
           "tier": "tier2",
           "primary_type": "Editorial"
         },
@@ -1802,7 +2187,7 @@
           "first_author": "Kassab J",
           "doi": "10.1161/JAHA.126.056081",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43158118/",
-          "score": 32,
+          "score": 30,
           "tier": "tier2",
           "primary_type": "Editorial"
         },
@@ -1819,7 +2204,7 @@
           "first_author": "Shafi T",
           "doi": "10.1093/ejhf/xuag299",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42803273/",
-          "score": 32,
+          "score": 30,
           "tier": "diger",
           "primary_type": "Randomized Controlled Trial"
         },
@@ -1837,7 +2222,7 @@
           "first_author": "Ezekowitz J",
           "doi": "10.1093/ejhf/xuag294",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42706896/",
-          "score": 32,
+          "score": 30,
           "tier": "diger",
           "primary_type": "Randomized Controlled Trial"
         },
@@ -1854,7 +2239,7 @@
           "first_author": "Skaarup K",
           "doi": "10.1093/ejhf/xuag282",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42702887/",
-          "score": 32,
+          "score": 30,
           "tier": "diger",
           "primary_type": "Randomized Controlled Trial"
         },
@@ -1872,7 +2257,7 @@
           "first_author": "Mansell J",
           "doi": "10.1093/ejhf/xuag208",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42361317/",
-          "score": 32,
+          "score": 30,
           "tier": "diger",
           "primary_type": "Randomized Controlled Trial"
         },
@@ -1888,7 +2273,7 @@
           "first_author": "Sikking M",
           "doi": "10.1093/ejhf/xuag134",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42135937/",
-          "score": 32,
+          "score": 30,
           "tier": "diger",
           "primary_type": "Randomized Controlled Trial"
         },
@@ -1906,9 +2291,41 @@
           "first_author": "Masri A",
           "doi": "10.1056/NEJMoa2603021",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42663312/",
-          "score": 30,
+          "score": 28,
           "tier": "diger",
           "primary_type": "Randomized Controlled Trial"
+        },
+        {
+          "pmid": "41802848",
+          "title": "Atrial fibrillation: genetic architecture and polygenic risk prediction.",
+          "journal": "Heart (British Cardiac Society)",
+          "pub_date": "2026-12-23",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "first_author": "Yuan S",
+          "doi": "10.1136/heartjnl-2025-326870",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41802848/",
+          "score": 23,
+          "tier": "diger",
+          "primary_type": "Review"
+        },
+        {
+          "pmid": "41638893",
+          "title": "Diagnosis and management of heritable thoracic aortic diseases.",
+          "journal": "Heart (British Cardiac Society)",
+          "pub_date": "2026-12-23",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "first_author": "De Backer J",
+          "doi": "10.1136/heartjnl-2025-326230",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41638893/",
+          "score": 23,
+          "tier": "diger",
+          "primary_type": "Review"
         },
         {
           "pmid": "43132585",
@@ -1922,7 +2339,7 @@
           "first_author": "Herrmann J",
           "doi": "10.1136/heartjnl-2025-327084",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43132585/",
-          "score": 23,
+          "score": 21,
           "tier": "diger",
           "primary_type": "Review"
         },
@@ -1938,7 +2355,7 @@
           "first_author": "Dreyfus J",
           "doi": "10.1136/heartjnl-2026-328291",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43051976/",
-          "score": 23,
+          "score": 21,
           "tier": "diger",
           "primary_type": "Review"
         },
@@ -1954,7 +2371,7 @@
           "first_author": "Carr A",
           "doi": "10.1136/heartjnl-2026-329393",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43039686/",
-          "score": 23,
+          "score": 21,
           "tier": "diger",
           "primary_type": "Review"
         },
@@ -1970,7 +2387,7 @@
           "first_author": "Khan M",
           "doi": "10.1093/eurheartj/ehag827",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42946534/",
-          "score": 23,
+          "score": 21,
           "tier": "diger",
           "primary_type": "Review"
         },
@@ -1986,7 +2403,7 @@
           "first_author": "Torosyan N",
           "doi": "10.1136/heartjnl-2026-328576",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42946480/",
-          "score": 23,
+          "score": 21,
           "tier": "diger",
           "primary_type": "Review"
         },
@@ -2002,7 +2419,7 @@
           "first_author": "Inan B",
           "doi": "10.1136/heartjnl-2026-328856",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42919662/",
-          "score": 23,
+          "score": 21,
           "tier": "diger",
           "primary_type": "Review"
         },
@@ -2019,7 +2436,7 @@
           "first_author": "Rakisheva A",
           "doi": "10.1093/ejhf/xuag215",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42397084/",
-          "score": 23,
+          "score": 21,
           "tier": "diger",
           "primary_type": "Review"
         },
@@ -2035,9 +2452,56 @@
           "first_author": "D'Alto M",
           "doi": "10.1093/ejhf/xuag059",
           "url": "https://pubmed.ncbi.nlm.nih.gov/41800797/",
-          "score": 23,
+          "score": 21,
           "tier": "diger",
           "primary_type": "Review"
+        },
+        {
+          "pmid": "43234447",
+          "title": "Abbreviated dual antiplatelet therapy followed by potent PY212 inhibitor monotherapy: another piece of the jigsaw puzzle.",
+          "journal": "European heart journal",
+          "pub_date": "2026-12-24",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Kastrati A",
+          "doi": "10.1093/eurheartj/ehag601",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43234447/",
+          "score": 20,
+          "tier": "diger",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "42103457",
+          "title": "Prevalence and predictors of extra-aortic aneurysms in Marfan syndrome.",
+          "journal": "Heart (British Cardiac Society)",
+          "pub_date": "2026-12-23",
+          "pub_types": [
+            "Journal Article",
+            "Multicenter Study"
+          ],
+          "first_author": "Abdul Nabi H",
+          "doi": "10.1136/heartjnl-2025-327408",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42103457/",
+          "score": 19,
+          "tier": "diger",
+          "primary_type": "Multicenter Study"
+        },
+        {
+          "pmid": "41802850",
+          "title": "Proteomic insights into troponin elevation following COVID-19 infection.",
+          "journal": "Heart (British Cardiac Society)",
+          "pub_date": "2026-12-23",
+          "pub_types": [
+            "Journal Article",
+            "Multicenter Study"
+          ],
+          "first_author": "Kamdar A",
+          "doi": "10.1136/heartjnl-2025-326786",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41802850/",
+          "score": 19,
+          "tier": "diger",
+          "primary_type": "Multicenter Study"
         },
         {
           "pmid": "39913680",
@@ -2051,9 +2515,129 @@
           "first_author": "Arora N",
           "doi": "10.1093/eurjpc/zwaf062",
           "url": "https://pubmed.ncbi.nlm.nih.gov/39913680/",
-          "score": 21,
+          "score": 19,
           "tier": "diger",
           "primary_type": "Observational Study"
+        },
+        {
+          "pmid": "43234478",
+          "title": "Beyond septal hypertrophy: an unexpected echocardiographic finding.",
+          "journal": "Heart (British Cardiac Society)",
+          "pub_date": "2026-12-23",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Yadav S",
+          "doi": "10.1136/heartjnl-2026-328793",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43234478/",
+          "score": 18,
+          "tier": "diger",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "43231679",
+          "title": "Diabetic Microvascular Complication Burden and Coronary Vascular Function.",
+          "journal": "European journal of preventive cardiology",
+          "pub_date": "2026-12-23",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Nishi T",
+          "doi": "10.1093/eurjpc/zwag643",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43231679/",
+          "score": 18,
+          "tier": "diger",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "43231480",
+          "title": "Outpatient Oral Diuretic Intensification as an End Point in Heart Failure Clinical Trials.",
+          "journal": "JAMA cardiology",
+          "pub_date": "2026-12-23",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Chatur S",
+          "doi": "10.1001/jamacardio.2026.5858",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43231480/",
+          "score": 18,
+          "tier": "diger",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "43231475",
+          "title": "Natural History of Atrial Fibrillation After Patent Foramen Ovale Closure.",
+          "journal": "JAMA cardiology",
+          "pub_date": "2026-12-23",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Badoz M",
+          "doi": "10.1001/jamacardio.2026.5817",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43231475/",
+          "score": 18,
+          "tier": "diger",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "43231460",
+          "title": "Outpatient Oral Diuretic Intensification-Toward Capturing the Full Spectrum of Worsening Heart Failure.",
+          "journal": "JAMA cardiology",
+          "pub_date": "2026-12-23",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Fonarow G",
+          "doi": "10.1001/jamacardio.2026.5881",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43231460/",
+          "score": 18,
+          "tier": "diger",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "43231446",
+          "title": "Anemia and Timing of Complete Revascularization: A Post Hoc Analysis of the OPTION-STEMI Trial.",
+          "journal": "JAMA cardiology",
+          "pub_date": "2026-12-23",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Oh S",
+          "doi": "10.1001/jamacardio.2026.5835",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43231446/",
+          "score": 18,
+          "tier": "diger",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "43231278",
+          "title": "Artificial intelligence for diagnosing myocardial infarction: from raw data to personalized management.",
+          "journal": "Cardiovascular research",
+          "pub_date": "2026-12-23",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Wenzl F",
+          "doi": "10.1093/cvr/cvag294",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43231278/",
+          "score": 18,
+          "tier": "diger",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "43231180",
+          "title": "Polyunsaturated fatty acids and left atrial function: the Atherosclerosis Risk in Communities Study.",
+          "journal": "European journal of preventive cardiology",
+          "pub_date": "2026-12-23",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Zhang M",
+          "doi": "10.1093/eurjpc/zwag642",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43231180/",
+          "score": 18,
+          "tier": "diger",
+          "primary_type": "Journal Article"
         },
         {
           "pmid": "43230537",
@@ -2066,7 +2650,7 @@
           "first_author": "Pedicino D",
           "doi": "10.1093/eurheartj/ehag1034",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43230537/",
-          "score": 20,
+          "score": 18,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -2081,7 +2665,7 @@
           "first_author": "Agostoni P",
           "doi": "10.1093/eurjpc/zwag629",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43230501/",
-          "score": 20,
+          "score": 18,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -2096,7 +2680,7 @@
           "first_author": "Dalakoti M",
           "doi": "10.1093/eurjpc/zwag511",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43227992/",
-          "score": 20,
+          "score": 18,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -2111,7 +2695,7 @@
           "first_author": "Chenard P",
           "doi": "10.1093/eurjpc/zwag583",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43227991/",
-          "score": 20,
+          "score": 18,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -2126,7 +2710,7 @@
           "first_author": "Huang Z",
           "doi": "10.1093/eurjpc/zwag521",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42860838/",
-          "score": 20,
+          "score": 18,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -2141,7 +2725,7 @@
           "first_author": "Yi H",
           "doi": "10.1093/eurjpc/zwag518",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42837621/",
-          "score": 20,
+          "score": 18,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -2157,7 +2741,7 @@
           "first_author": "Marques-Vidal P",
           "doi": "10.1093/eurjpc/zwag331",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42329214/",
-          "score": 20,
+          "score": 18,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -2173,7 +2757,7 @@
           "first_author": "Dai J",
           "doi": "10.1093/eurjpc/zwag303",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42258634/",
-          "score": 20,
+          "score": 18,
           "tier": "diger",
           "primary_type": "Comparative Study"
         },
@@ -2188,7 +2772,7 @@
           "first_author": "Spiazzi B",
           "doi": "10.1093/eurjpc/zwag307",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42244409/",
-          "score": 20,
+          "score": 18,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -2203,7 +2787,7 @@
           "first_author": "",
           "doi": "10.1093/eurjpc/zwag286",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42228138/",
-          "score": 20,
+          "score": 18,
           "tier": "diger",
           "primary_type": "Published Erratum"
         },
@@ -2219,7 +2803,7 @@
           "first_author": "Makarem N",
           "doi": "10.1093/eurjpc/zwag252",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42089259/",
-          "score": 20,
+          "score": 18,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -2234,7 +2818,7 @@
           "first_author": "Lai T",
           "doi": "10.1093/eurjpc/zwag209",
           "url": "https://pubmed.ncbi.nlm.nih.gov/41983447/",
-          "score": 20,
+          "score": 18,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -2249,7 +2833,22 @@
           "first_author": "Koemel N",
           "doi": "10.1093/eurjpc/zwag141",
           "url": "https://pubmed.ncbi.nlm.nih.gov/41871870/",
-          "score": 20,
+          "score": 18,
+          "tier": "diger",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "41698832",
+          "title": "Assessing transcatheter tricuspid valve replacement: evidence, viability and adoption.",
+          "journal": "Heart (British Cardiac Society)",
+          "pub_date": "2026-12-23",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Lokesh N",
+          "doi": "10.1136/heartjnl-2025-327129",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41698832/",
+          "score": 18,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -2265,7 +2864,22 @@
           "first_author": "Richmond R",
           "doi": "10.1093/eurjpc/zwag064",
           "url": "https://pubmed.ncbi.nlm.nih.gov/41655593/",
-          "score": 20,
+          "score": 18,
+          "tier": "diger",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "41565460",
+          "title": "Impact and prognostic implications of aortic stenosis across the heart failure spectrum: a cohort study.",
+          "journal": "Heart (British Cardiac Society)",
+          "pub_date": "2026-12-23",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Heitzinger G",
+          "doi": "10.1136/heartjnl-2025-326808",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41565460/",
+          "score": 18,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -2281,7 +2895,7 @@
           "first_author": "Martin Z",
           "doi": "10.1093/eurjpc/zwag026",
           "url": "https://pubmed.ncbi.nlm.nih.gov/41546652/",
-          "score": 20,
+          "score": 18,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -2296,7 +2910,7 @@
           "first_author": "Han S",
           "doi": "10.1093/eurjpc/zwag028",
           "url": "https://pubmed.ncbi.nlm.nih.gov/41546650/",
-          "score": 20,
+          "score": 18,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -2311,7 +2925,22 @@
           "first_author": "Tran D",
           "doi": "10.1093/eurjpc/zwaf774",
           "url": "https://pubmed.ncbi.nlm.nih.gov/41411331/",
-          "score": 20,
+          "score": 18,
+          "tier": "diger",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "41365671",
+          "title": "Impact of cerebral oxygen saturation on mortality and rehospitalisation in patients with heart failure and the role of physical activity as a modifying factor: the HARVEST-Malmö Study.",
+          "journal": "Heart (British Cardiac Society)",
+          "pub_date": "2026-12-23",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Zaghi A",
+          "doi": "10.1136/heartjnl-2025-326503",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41365671/",
+          "score": 18,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -2326,7 +2955,7 @@
           "first_author": "Atef H",
           "doi": "10.1093/eurjpc/zwaf743",
           "url": "https://pubmed.ncbi.nlm.nih.gov/41269776/",
-          "score": 20,
+          "score": 18,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -2342,7 +2971,7 @@
           "first_author": "Chattopadhyay R",
           "doi": "10.1093/eurjpc/zwaf695",
           "url": "https://pubmed.ncbi.nlm.nih.gov/41206439/",
-          "score": 20,
+          "score": 18,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -2357,7 +2986,7 @@
           "first_author": "Zhang Q",
           "doi": "10.1093/eurjpc/zwaf604",
           "url": "https://pubmed.ncbi.nlm.nih.gov/40985280/",
-          "score": 20,
+          "score": 18,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -2372,7 +3001,7 @@
           "first_author": "Díaz-Gutiérrez J",
           "doi": "10.1093/eurjpc/zwaf377",
           "url": "https://pubmed.ncbi.nlm.nih.gov/40701788/",
-          "score": 20,
+          "score": 18,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -2387,7 +3016,7 @@
           "first_author": "Xie J",
           "doi": "10.1093/eurjpc/zwaf445",
           "url": "https://pubmed.ncbi.nlm.nih.gov/40674506/",
-          "score": 20,
+          "score": 18,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -2403,7 +3032,7 @@
           "first_author": "Park J",
           "doi": "10.1093/ejhf/xuag266",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42613020/",
-          "score": 19,
+          "score": 17,
           "tier": "diger",
           "primary_type": "Multicenter Study"
         },
@@ -2419,7 +3048,7 @@
           "first_author": "Rosch S",
           "doi": "10.1093/ejhf/xuag078",
           "url": "https://pubmed.ncbi.nlm.nih.gov/41825486/",
-          "score": 19,
+          "score": 17,
           "tier": "diger",
           "primary_type": "Multicenter Study"
         },
@@ -2436,7 +3065,7 @@
           "first_author": "Dhont S",
           "doi": "10.1093/ejhf/xuag072",
           "url": "https://pubmed.ncbi.nlm.nih.gov/41802264/",
-          "score": 19,
+          "score": 17,
           "tier": "diger",
           "primary_type": "Multicenter Study"
         },
@@ -2452,7 +3081,7 @@
           "first_author": "Núñez-Marín G",
           "doi": "10.1093/ejhf/xuag018",
           "url": "https://pubmed.ncbi.nlm.nih.gov/41771080/",
-          "score": 19,
+          "score": 17,
           "tier": "diger",
           "primary_type": "Multicenter Study"
         },
@@ -2467,7 +3096,7 @@
           "first_author": "Aggarwal R",
           "doi": "10.1038/s41569-026-01375-8",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43228892/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Published Erratum"
         },
@@ -2482,7 +3111,7 @@
           "first_author": "Li Y",
           "doi": "10.1016/j.ijcard.2026.135172",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43228003/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -2497,7 +3126,7 @@
           "first_author": "Woelders E",
           "doi": "10.1016/j.ijcard.2026.135177",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43228002/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -2512,7 +3141,7 @@
           "first_author": "Deng Q",
           "doi": "10.1016/j.ijcard.2026.135176",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43228001/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -2527,7 +3156,7 @@
           "first_author": "Stathakopoulou C",
           "doi": "10.1016/j.ijcard.2026.135173",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43228000/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -2542,7 +3171,7 @@
           "first_author": "Tang C",
           "doi": "10.1016/j.ijcard.2026.135178",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43227999/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -2557,7 +3186,7 @@
           "first_author": "Sun F",
           "doi": "10.1093/eurjpc/zwag639",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43227102/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -2572,7 +3201,7 @@
           "first_author": "Aimo A",
           "doi": "10.1093/ejhf/xuag367",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43226085/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -2587,7 +3216,7 @@
           "first_author": "Wu H",
           "doi": "10.1093/cvr/cvag290",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43226081/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -2602,7 +3231,7 @@
           "first_author": "Ciofani J",
           "doi": "10.1093/cvr/cvag298",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43226066/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -2617,7 +3246,7 @@
           "first_author": "Wang Y",
           "doi": "10.1093/eurjpc/zwag638",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43224992/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -2632,7 +3261,7 @@
           "first_author": "Crea F",
           "doi": "10.1093/eurheartj/ehag1024",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43223309/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -2647,7 +3276,7 @@
           "first_author": "Crea F",
           "doi": "10.1093/eurheartj/ehag938",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43133743/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -2662,7 +3291,7 @@
           "first_author": "Wu R",
           "doi": "10.1136/heartjnl-2026-328656",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43132584/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -2677,7 +3306,7 @@
           "first_author": "Lüscher T",
           "doi": "10.1093/eurheartj/ehag784",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43115004/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -2692,7 +3321,7 @@
           "first_author": "Amat-Santos I",
           "doi": "10.1136/heartjnl-2026-327990",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43113385/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -2707,7 +3336,7 @@
           "first_author": "Chaddad R",
           "doi": "10.1136/heartjnl-2026-328184",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43073084/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -2722,7 +3351,7 @@
           "first_author": "",
           "doi": "10.1136/heartjnl-2026-328804",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43064532/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -2737,7 +3366,7 @@
           "first_author": "Waldmann V",
           "doi": "10.1136/heartjnl-2026-328689",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43064530/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -2752,7 +3381,7 @@
           "first_author": "Dagan M",
           "doi": "10.1136/heartjnl-2026-328505",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43064529/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -2767,7 +3396,7 @@
           "first_author": "Blondeel M",
           "doi": "10.1136/heartjnl-2026-328540",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43064528/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -2782,7 +3411,7 @@
           "first_author": "Pasea L",
           "doi": "10.1136/heartjnl-2025-327620",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43057903/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -2797,7 +3426,7 @@
           "first_author": "Kobayashi T",
           "doi": "10.1136/heartjnl-2026-328824",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43051980/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -2812,7 +3441,7 @@
           "first_author": "Tsujisaka Y",
           "doi": "10.1136/heartjnl-2026-328588",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43051979/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -2827,7 +3456,7 @@
           "first_author": "Fernández-Hidalgo N",
           "doi": "10.1136/heartjnl-2026-327922",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43051978/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -2842,7 +3471,7 @@
           "first_author": "Sláma T",
           "doi": "10.1136/heartjnl-2026-328132",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43051977/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -2857,7 +3486,7 @@
           "first_author": "Venetsanos D",
           "doi": "10.1136/heartjnl-2026-329070",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43051975/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -2872,7 +3501,7 @@
           "first_author": "Bae N",
           "doi": "10.1136/heartjnl-2026-328466",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43025992/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -2887,7 +3516,7 @@
           "first_author": "Gupta A",
           "doi": "10.1136/heartjnl-2026-328325",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43020609/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -2902,7 +3531,7 @@
           "first_author": "Pancholy S",
           "doi": "10.1136/heartjnl-2026-328609",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43003677/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -2917,7 +3546,7 @@
           "first_author": "Li F",
           "doi": "10.1136/heartjnl-2026-328646",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42963127/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -2932,7 +3561,7 @@
           "first_author": "Asim M",
           "doi": "10.1136/heartjnl-2025-327603",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42963126/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -2947,7 +3576,7 @@
           "first_author": "Wang J",
           "doi": "10.1136/heartjnl-2025-327476",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42946479/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -2962,7 +3591,7 @@
           "first_author": "Gibbison B",
           "doi": "10.1136/heartjnl-2026-328810",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42914505/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -2977,7 +3606,7 @@
           "first_author": "Oliva A",
           "doi": "10.1136/heartjnl-2026-328418",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42907162/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -2992,7 +3621,7 @@
           "first_author": "Blackman J",
           "doi": "10.1136/heartjnl-2026-328239",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42901756/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -3007,7 +3636,7 @@
           "first_author": "Akhtar M",
           "doi": "10.1136/heartjnl-2026-328176",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42869635/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -3022,7 +3651,7 @@
           "first_author": "Mellis C",
           "doi": "10.1136/heartjnl-2026-328637",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42869633/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -3037,7 +3666,7 @@
           "first_author": "Donal E",
           "doi": "10.1136/heartjnl-2026-328062",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42850060/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -3052,7 +3681,7 @@
           "first_author": "Christensen M",
           "doi": "10.1136/heartjnl-2025-327578",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42850059/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -3067,7 +3696,7 @@
           "first_author": "Pedicino D",
           "doi": "10.1093/eurheartj/ehag778",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42830589/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -3082,7 +3711,7 @@
           "first_author": "",
           "doi": "10.1093/eurheartj/ehag758",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42708516/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Published Erratum"
         },
@@ -3097,7 +3726,7 @@
           "first_author": "Omodara A",
           "doi": "10.1093/ejhf/xuag263",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42704144/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -3112,7 +3741,7 @@
           "first_author": "Lam C",
           "doi": "10.1093/ejhf/xuag291",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42704092/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -3127,7 +3756,7 @@
           "first_author": "Reddy Y",
           "doi": "10.1093/ejhf/xuag289",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42702992/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -3142,7 +3771,7 @@
           "first_author": "Störk S",
           "doi": "10.1093/ejhf/xuag262",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42663431/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -3157,7 +3786,7 @@
           "first_author": "Damman K",
           "doi": "10.1093/eurheartj/ehag098",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42661426/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -3172,7 +3801,7 @@
           "first_author": "Goette A",
           "doi": "10.1093/ejhf/xuag254",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42626980/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -3187,7 +3816,7 @@
           "first_author": "Barghetti A",
           "doi": "10.1093/ejhf/xuag272",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42626947/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -3202,7 +3831,7 @@
           "first_author": "Parati G",
           "doi": "10.1093/eurheartj/ehag631",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42619324/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -3217,7 +3846,7 @@
           "first_author": "Burger D",
           "doi": "10.1093/eurheartj/ehag604",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42579298/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -3232,7 +3861,7 @@
           "first_author": "Linz D",
           "doi": "10.1093/eurheartj/ehag567",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42567845/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -3247,7 +3876,7 @@
           "first_author": "Mengozzi L",
           "doi": "10.1136/heartjnl-2026-328138",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42567694/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -3262,7 +3891,7 @@
           "first_author": "Liang S",
           "doi": "10.1093/eurheartj/ehag561",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42517592/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -3277,7 +3906,7 @@
           "first_author": "Liu X",
           "doi": "10.1093/eurheartj/ehag590",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42517498/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -3292,7 +3921,7 @@
           "first_author": "Kühne S",
           "doi": "10.1093/ejhf/xuag103",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42440136/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -3307,7 +3936,7 @@
           "first_author": "Ackmann J",
           "doi": "10.1093/ejhf/xuag169",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42429496/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -3322,7 +3951,7 @@
           "first_author": "Fan Y",
           "doi": "10.1093/eurheartj/ehag405",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42412527/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -3337,7 +3966,7 @@
           "first_author": "Bélanger N",
           "doi": "10.1093/ejhf/xuag139",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42302188/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -3352,7 +3981,7 @@
           "first_author": "Bayes-Genis A",
           "doi": "10.1093/ejhf/xuag195",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42287663/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -3368,9 +3997,39 @@
           "first_author": "Abdin A",
           "doi": "10.1093/ejhf/xuag142",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42240859/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "42230129",
+          "title": "Aortic stenosis in patients with heart failure: anything but benign.",
+          "journal": "Heart (British Cardiac Society)",
+          "pub_date": "2026-12-23",
+          "pub_types": [
+            "Editorial"
+          ],
+          "first_author": "Bernard A",
+          "doi": "10.1136/heartjnl-2025-327713",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42230129/",
+          "score": 16,
+          "tier": "diger",
+          "primary_type": "Editorial"
+        },
+        {
+          "pmid": "42191179",
+          "title": "Beyond the aorta: Marfan syndrome as a diffuse arteriopathy.",
+          "journal": "Heart (British Cardiac Society)",
+          "pub_date": "2026-12-23",
+          "pub_types": [
+            "Editorial"
+          ],
+          "first_author": "Pellenc Q",
+          "doi": "10.1136/heartjnl-2026-328301",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42191179/",
+          "score": 16,
+          "tier": "diger",
+          "primary_type": "Editorial"
         },
         {
           "pmid": "42175572",
@@ -3383,7 +4042,7 @@
           "first_author": "Mahmoud B",
           "doi": "10.1093/ejhf/xuag179",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42175572/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -3398,7 +4057,7 @@
           "first_author": "Bayes-Genis A",
           "doi": "10.1093/ejhf/xuag163",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42140695/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -3413,7 +4072,7 @@
           "first_author": "Zhao W",
           "doi": "10.1093/eurheartj/ehag330",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42129520/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -3429,7 +4088,7 @@
           "first_author": "Störk S",
           "doi": "10.1093/ejhf/xuag092",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42117557/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -3444,7 +4103,7 @@
           "first_author": "Rassaf T",
           "doi": "10.1093/ejhf/xuag067",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42107037/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -3459,7 +4118,7 @@
           "first_author": "Camilli M",
           "doi": "10.1093/ejhf/xuag061",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42107036/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -3474,7 +4133,7 @@
           "first_author": "Gavina C",
           "doi": "10.1093/ejhf/xuag154",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42106999/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -3489,7 +4148,7 @@
           "first_author": "Monzo L",
           "doi": "10.1093/ejhf/xuag146",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42104832/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -3504,7 +4163,7 @@
           "first_author": "Zuin M",
           "doi": "10.1093/ejhf/xuag150",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42087276/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -3519,7 +4178,7 @@
           "first_author": "Ferreira J",
           "doi": "10.1093/ejhf/xuag145",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42048566/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -3535,7 +4194,7 @@
           "first_author": "Zhao J",
           "doi": "10.1093/ejhf/xuag131",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42008132/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -3551,7 +4210,7 @@
           "first_author": "Störk S",
           "doi": "10.1093/ejhf/xuag130",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42008131/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -3566,7 +4225,7 @@
           "first_author": "An D",
           "doi": "10.1093/eurheartj/ehag274",
           "url": "https://pubmed.ncbi.nlm.nih.gov/41983528/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -3582,7 +4241,7 @@
           "first_author": "Wen S",
           "doi": "10.1093/ejhf/xuag125",
           "url": "https://pubmed.ncbi.nlm.nih.gov/41981980/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -3597,7 +4256,7 @@
           "first_author": "Rakisheva A",
           "doi": "10.1093/ejhf/xuag124",
           "url": "https://pubmed.ncbi.nlm.nih.gov/41964413/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -3612,7 +4271,7 @@
           "first_author": "Sundermeyer J",
           "doi": "10.1093/ejhf/xuag108",
           "url": "https://pubmed.ncbi.nlm.nih.gov/41921567/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -3627,7 +4286,7 @@
           "first_author": "Sanidas E",
           "doi": "10.1093/eurheartj/ehag235",
           "url": "https://pubmed.ncbi.nlm.nih.gov/41914180/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -3642,7 +4301,7 @@
           "first_author": "Huang J",
           "doi": "10.1093/eurheartj/ehag234",
           "url": "https://pubmed.ncbi.nlm.nih.gov/41914178/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -3658,7 +4317,7 @@
           "first_author": "Basile C",
           "doi": "10.1093/ejhf/xuag101",
           "url": "https://pubmed.ncbi.nlm.nih.gov/41895320/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -3674,7 +4333,7 @@
           "first_author": "Haaf P",
           "doi": "10.1093/ejhf/xuag093",
           "url": "https://pubmed.ncbi.nlm.nih.gov/41889337/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -3689,7 +4348,7 @@
           "first_author": "Stødkilde-Jørgensen N",
           "doi": "10.1093/ejhf/xuag098",
           "url": "https://pubmed.ncbi.nlm.nih.gov/41889326/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -3704,7 +4363,7 @@
           "first_author": "Koehler F",
           "doi": "10.1093/ejhf/xuag081",
           "url": "https://pubmed.ncbi.nlm.nih.gov/41861059/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -3720,7 +4379,7 @@
           "first_author": "Monzo L",
           "doi": "10.1093/ejhf/xuag039",
           "url": "https://pubmed.ncbi.nlm.nih.gov/41859834/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Comparative Study"
         },
@@ -3735,7 +4394,7 @@
           "first_author": "Bekfani T",
           "doi": "10.1093/ejhf/xuag082",
           "url": "https://pubmed.ncbi.nlm.nih.gov/41831305/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -3750,7 +4409,7 @@
           "first_author": "Soltani F",
           "doi": "10.1093/ejhf/xuag056",
           "url": "https://pubmed.ncbi.nlm.nih.gov/41782360/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -3765,7 +4424,7 @@
           "first_author": "Naser J",
           "doi": "10.1093/ejhf/xuag047",
           "url": "https://pubmed.ncbi.nlm.nih.gov/41771144/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -3780,7 +4439,7 @@
           "first_author": "Bayes-Genis A",
           "doi": "10.1093/ejhf/xuaf024",
           "url": "https://pubmed.ncbi.nlm.nih.gov/41771114/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -3795,7 +4454,7 @@
           "first_author": "Giannitsis E",
           "doi": "10.1093/ejhf/xuag028",
           "url": "https://pubmed.ncbi.nlm.nih.gov/41771094/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -3810,7 +4469,7 @@
           "first_author": "Sharp A",
           "doi": "10.1093/ejhf/xuaf001",
           "url": "https://pubmed.ncbi.nlm.nih.gov/41771092/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -3825,7 +4484,7 @@
           "first_author": "Spagnolin M",
           "doi": "10.1093/ejhf/xuag037",
           "url": "https://pubmed.ncbi.nlm.nih.gov/41740597/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -3840,7 +4499,7 @@
           "first_author": "Antiochos P",
           "doi": "10.1016/j.ijcard.2026.135175",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43223300/",
-          "score": 16,
+          "score": 14,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -3855,7 +4514,7 @@
           "first_author": "Babaei Khorzoughi R",
           "doi": "10.1161/CIRCRESAHA.126.329062",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43222535/",
-          "score": 16,
+          "score": 14,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -3870,7 +4529,7 @@
           "first_author": "",
           "doi": "10.1093/eurheartj/ehag1025",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43222010/",
-          "score": 16,
+          "score": 14,
           "tier": "diger",
           "primary_type": "Published Erratum"
         },
@@ -3885,7 +4544,7 @@
           "first_author": "Porsch F",
           "doi": "10.1093/cvr/cvag301",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43220466/",
-          "score": 16,
+          "score": 14,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -3900,7 +4559,7 @@
           "first_author": "Razavi A",
           "doi": "10.1093/eurheartj/ehag1011",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43219166/",
-          "score": 16,
+          "score": 14,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -3915,7 +4574,7 @@
           "first_author": "Zhang T",
           "doi": "10.1093/eurheartj/ehag1029",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43219165/",
-          "score": 16,
+          "score": 14,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -3930,7 +4589,7 @@
           "first_author": "Bakalakos A",
           "doi": "10.1093/eurheartj/ehag965",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43219163/",
-          "score": 16,
+          "score": 14,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -3946,7 +4605,7 @@
           "first_author": "Zuin M",
           "doi": "10.1093/ejhf/xuag198",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42747340/",
-          "score": 16,
+          "score": 14,
           "tier": "diger",
           "primary_type": "Editorial"
         },
@@ -3962,7 +4621,7 @@
           "first_author": "Baudry G",
           "doi": "10.1093/ejhf/xuag281",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42663032/",
-          "score": 16,
+          "score": 14,
           "tier": "diger",
           "primary_type": "Editorial"
         },
@@ -3978,7 +4637,7 @@
           "first_author": "Khan M",
           "doi": "10.1093/ejhf/xuag278",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42647379/",
-          "score": 16,
+          "score": 14,
           "tier": "diger",
           "primary_type": "Editorial"
         },
@@ -3994,7 +4653,7 @@
           "first_author": "Iaconelli A",
           "doi": "10.1093/ejhf/xuag277",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42641130/",
-          "score": 16,
+          "score": 14,
           "tier": "diger",
           "primary_type": "Editorial"
         },
@@ -4010,7 +4669,7 @@
           "first_author": "Anker M",
           "doi": "10.1093/ejhf/xuag227",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42470120/",
-          "score": 16,
+          "score": 14,
           "tier": "diger",
           "primary_type": "Editorial"
         },
@@ -4026,7 +4685,7 @@
           "first_author": "Katzmann J",
           "doi": "10.1093/ejhf/xuag185",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42446896/",
-          "score": 16,
+          "score": 14,
           "tier": "diger",
           "primary_type": "Editorial"
         },
@@ -4042,7 +4701,7 @@
           "first_author": "Razaghizad A",
           "doi": "10.1093/ejhf/xuag166",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42446892/",
-          "score": 16,
+          "score": 14,
           "tier": "diger",
           "primary_type": "Editorial"
         },
@@ -4058,7 +4717,7 @@
           "first_author": "Bekfani T",
           "doi": "10.1093/ejhf/xuag136",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42045791/",
-          "score": 16,
+          "score": 14,
           "tier": "diger",
           "primary_type": "Editorial"
         },
@@ -4074,7 +4733,7 @@
           "first_author": "Naser J",
           "doi": "10.1093/ejhf/xuag129",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42010302/",
-          "score": 16,
+          "score": 14,
           "tier": "diger",
           "primary_type": "Editorial"
         },
@@ -4089,7 +4748,7 @@
           "first_author": "Essayagh B",
           "doi": "10.1016/j.ijcard.2026.135171",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43223299/",
-          "score": 14,
+          "score": 12,
           "tier": "diger",
           "primary_type": "Editorial"
         },
@@ -4104,7 +4763,7 @@
           "first_author": "Fukushima Y",
           "doi": "10.1016/j.ijcard.2026.135168",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43218009/",
-          "score": 14,
+          "score": 11,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -4119,7 +4778,7 @@
           "first_author": "Aletras G",
           "doi": "10.1016/j.ijcard.2026.135169",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43218008/",
-          "score": 14,
+          "score": 11,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -4134,7 +4793,7 @@
           "first_author": "Thiene G",
           "doi": "10.1016/j.ijcard.2026.135163",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43218007/",
-          "score": 14,
+          "score": 11,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -4151,7 +4810,7 @@
           "first_author": "Nuche J",
           "doi": "10.1093/ejhf/xuag157",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42106950/",
-          "score": 12,
+          "score": 10,
           "tier": "diger",
           "primary_type": "Clinical Trial"
         },
@@ -4166,7 +4825,7 @@
           "first_author": "Khanna S",
           "doi": "10.1093/cvr/cvag288",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43220055/",
-          "score": 11,
+          "score": 9,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -4181,7 +4840,7 @@
           "first_author": "Ayyaz F",
           "doi": "10.1016/j.ijcard.2026.135170",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43216714/",
-          "score": 11,
+          "score": 9,
           "tier": "diger",
           "primary_type": "Letter"
         },
@@ -4196,7 +4855,7 @@
           "first_author": "Fan J",
           "doi": "10.1016/j.ijcard.2026.135165",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43216713/",
-          "score": 11,
+          "score": 9,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -4211,7 +4870,7 @@
           "first_author": "Xiao M",
           "doi": "10.1016/j.ijcard.2026.135166",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43216712/",
-          "score": 11,
+          "score": 9,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -4226,7 +4885,7 @@
           "first_author": "Amin M",
           "doi": "10.1016/j.ijcard.2026.135164",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43216711/",
-          "score": 11,
+          "score": 9,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -4241,7 +4900,7 @@
           "first_author": "Zhao Y",
           "doi": "10.1016/j.ijcard.2026.135167",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43216710/",
-          "score": 11,
+          "score": 9,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -4256,7 +4915,7 @@
           "first_author": "Picano E",
           "doi": "10.1093/eurjpc/zwag635",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43215651/",
-          "score": 11,
+          "score": 9,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -4271,25 +4930,9 @@
           "first_author": "Martín-Manzano V",
           "doi": "10.1093/eurjpc/zwag633",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43215641/",
-          "score": 11,
+          "score": 9,
           "tier": "diger",
           "primary_type": "Journal Article"
-        },
-        {
-          "pmid": "43198886",
-          "title": "Genetic counselling and testing in paediatric cardiomyopathies: an Italian perspective.",
-          "journal": "International journal of cardiology",
-          "pub_date": "2026-12-16",
-          "pub_types": [
-            "Journal Article",
-            "Review"
-          ],
-          "first_author": "Bonanni F",
-          "doi": "10.1016/j.ijcard.2026.135161",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43198886/",
-          "score": 10,
-          "tier": "diger",
-          "primary_type": "Review"
         },
         {
           "pmid": "42647736",
@@ -4303,7 +4946,7 @@
           "first_author": "Rame J",
           "doi": "10.1093/ejhf/xuag274",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42647736/",
-          "score": 10,
+          "score": 8,
           "tier": "diger",
           "primary_type": "Multicenter Study"
         },
@@ -4320,7 +4963,7 @@
           "first_author": "Docherty K",
           "doi": "10.1093/ejhf/xuag143",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42446895/",
-          "score": 10,
+          "score": 8,
           "tier": "diger",
           "primary_type": "Multicenter Study"
         },
@@ -4336,7 +4979,7 @@
           "first_author": "Fontana M",
           "doi": "10.1093/ejhf/xuag177",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42216490/",
-          "score": 10,
+          "score": 8,
           "tier": "diger",
           "primary_type": "Observational Study"
         },
@@ -4352,7 +4995,7 @@
           "first_author": "Tiron C",
           "doi": "10.1093/ejhf/xuag181",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42184351/",
-          "score": 10,
+          "score": 8,
           "tier": "diger",
           "primary_type": "Multicenter Study"
         },
@@ -4368,7 +5011,7 @@
           "first_author": "Lam C",
           "doi": "10.1093/ejhf/xuag155",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42107004/",
-          "score": 10,
+          "score": 8,
           "tier": "diger",
           "primary_type": "Multicenter Study"
         },
@@ -4383,7 +5026,7 @@
           "first_author": "Brito-Estrada O",
           "doi": "10.1038/s41569-026-01373-w",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43212290/",
-          "score": 9,
+          "score": 7,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -4398,7 +5041,7 @@
           "first_author": "Kawtharany H",
           "doi": "10.1136/heartjnl-2026-328265",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43212093/",
-          "score": 9,
+          "score": 7,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -4413,7 +5056,7 @@
           "first_author": "Zimmer C",
           "doi": "10.1016/j.ahj.2026.107693",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43211916/",
-          "score": 9,
+          "score": 7,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -4428,7 +5071,7 @@
           "first_author": "Fan C",
           "doi": "10.1016/j.ijcard.2026.135141",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43211537/",
-          "score": 9,
+          "score": 7,
           "tier": "diger",
           "primary_type": "Published Erratum"
         },
@@ -4443,7 +5086,7 @@
           "first_author": "Russo J",
           "doi": "10.1093/eurheartj/ehag835",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43209147/",
-          "score": 9,
+          "score": 7,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -4458,7 +5101,7 @@
           "first_author": "Bashai C",
           "doi": "10.1093/cvr/cvag299",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43209075/",
-          "score": 9,
+          "score": 7,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -4473,7 +5116,7 @@
           "first_author": "Hansen D",
           "doi": "10.1093/eurheartj/ehag950",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43207544/",
-          "score": 9,
+          "score": 7,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -4488,7 +5131,7 @@
           "first_author": "Dai N",
           "doi": "10.1093/eurheartj/ehag972",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43207539/",
-          "score": 9,
+          "score": 7,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -4503,7 +5146,7 @@
           "first_author": "Llamedo M",
           "doi": "10.1093/eurheartj/ehag955",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43207532/",
-          "score": 9,
+          "score": 7,
           "tier": "diger",
           "primary_type": "Conference Proceedings"
         },
@@ -4518,7 +5161,7 @@
           "first_author": "Holmes D",
           "doi": "10.1093/eurheartj/ehag978",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43207521/",
-          "score": 9,
+          "score": 7,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -4533,7 +5176,7 @@
           "first_author": "Jung C",
           "doi": "10.1093/eurheartj/ehag770",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43207512/",
-          "score": 9,
+          "score": 7,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -4548,7 +5191,7 @@
           "first_author": "",
           "doi": "10.1093/ejhf/xuag296",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42873551/",
-          "score": 9,
+          "score": 7,
           "tier": "diger",
           "primary_type": "Published Erratum"
         },
@@ -4563,7 +5206,7 @@
           "first_author": "Komori T",
           "doi": "10.1093/ejhf/xuag273",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42776589/",
-          "score": 9,
+          "score": 7,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -4578,7 +5221,7 @@
           "first_author": "Senni M",
           "doi": "10.1093/ejhf/xuag297",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42766804/",
-          "score": 9,
+          "score": 7,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -4593,7 +5236,7 @@
           "first_author": "Fioretti F",
           "doi": "10.1093/ejhf/xuag267",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42748047/",
-          "score": 9,
+          "score": 7,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -4608,7 +5251,7 @@
           "first_author": "Attanasio A",
           "doi": "10.1093/ejhf/xuag293",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42706895/",
-          "score": 9,
+          "score": 7,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -4623,7 +5266,7 @@
           "first_author": "Campbell R",
           "doi": "10.1093/ejhf/xuag287",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42706890/",
-          "score": 9,
+          "score": 7,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -4638,7 +5281,7 @@
           "first_author": "Chimura M",
           "doi": "10.1093/ejhf/xuag290",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42691461/",
-          "score": 9,
+          "score": 7,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -4653,7 +5296,7 @@
           "first_author": "Aimo A",
           "doi": "10.1093/ejhf/xuag286",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42687766/",
-          "score": 9,
+          "score": 7,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -4668,7 +5311,7 @@
           "first_author": "Majoor S",
           "doi": "10.1093/ejhf/xuag235",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42670232/",
-          "score": 9,
+          "score": 7,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -4683,7 +5326,7 @@
           "first_author": "Boettger P",
           "doi": "10.1093/ejhf/xuag270",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42667611/",
-          "score": 9,
+          "score": 7,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -4698,7 +5341,7 @@
           "first_author": "Bavendiek U",
           "doi": "10.1093/ejhf/xuag275",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42667604/",
-          "score": 9,
+          "score": 7,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -4713,7 +5356,7 @@
           "first_author": "Sato R",
           "doi": "10.1093/ejhf/xuag259",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42613025/",
-          "score": 9,
+          "score": 7,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -4728,7 +5371,7 @@
           "first_author": "Ikhlas K",
           "doi": "10.1093/ejhf/xuag252",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42598969/",
-          "score": 9,
+          "score": 7,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -4743,7 +5386,7 @@
           "first_author": "Lu F",
           "doi": "10.1093/ejhf/xuag237",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42530463/",
-          "score": 9,
+          "score": 7,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -4758,7 +5401,7 @@
           "first_author": "Saldarriaga C",
           "doi": "10.1093/ejhf/xuag229",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42470273/",
-          "score": 9,
+          "score": 7,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -4773,7 +5416,7 @@
           "first_author": "Milting H",
           "doi": "10.1093/ejhf/xuag214",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42397971/",
-          "score": 9,
+          "score": 7,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -4788,7 +5431,7 @@
           "first_author": "Peretto G",
           "doi": "10.1093/ejhf/xuag194",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42361076/",
-          "score": 9,
+          "score": 7,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -4803,7 +5446,7 @@
           "first_author": "Riehle L",
           "doi": "10.1093/ejhf/xuag203",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42311185/",
-          "score": 9,
+          "score": 7,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -4818,7 +5461,7 @@
           "first_author": "Capovilla T",
           "doi": "10.1093/ejhf/xuag197",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42308551/",
-          "score": 9,
+          "score": 7,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -4833,7 +5476,7 @@
           "first_author": "Alnuwaysir R",
           "doi": "10.1093/ejhf/xuag191",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42227190/",
-          "score": 9,
+          "score": 7,
           "tier": "diger",
           "primary_type": "Letter"
         },
@@ -4848,7 +5491,7 @@
           "first_author": "Boettger P",
           "doi": "10.1093/ejhf/xuag167",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42178507/",
-          "score": 9,
+          "score": 7,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -4864,7 +5507,7 @@
           "first_author": "Legtenberg S",
           "doi": "10.1093/ejhf/xuag180",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42175594/",
-          "score": 9,
+          "score": 7,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -4879,7 +5522,7 @@
           "first_author": "Greene S",
           "doi": "10.1093/ejhf/xuag172",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42153425/",
-          "score": 9,
+          "score": 7,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -4894,7 +5537,7 @@
           "first_author": "Coiro S",
           "doi": "10.1093/ejhf/xuag160",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42106921/",
-          "score": 9,
+          "score": 7,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -4910,7 +5553,7 @@
           "first_author": "Hohendanner F",
           "doi": "10.1093/ejhf/xuag135",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42068239/",
-          "score": 9,
+          "score": 7,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -4925,7 +5568,7 @@
           "first_author": "Dietl A",
           "doi": "10.1093/ejhf/xuag112",
           "url": "https://pubmed.ncbi.nlm.nih.gov/41968761/",
-          "score": 9,
+          "score": 7,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -4941,7 +5584,7 @@
           "first_author": "Henry T",
           "doi": "10.1093/ejhf/xuag105",
           "url": "https://pubmed.ncbi.nlm.nih.gov/41955610/",
-          "score": 9,
+          "score": 7,
           "tier": "diger",
           "primary_type": "Clinical Trial Protocol"
         },
@@ -4956,7 +5599,7 @@
           "first_author": "Vasques-Nóvoa F",
           "doi": "10.1093/ejhf/xuaf020",
           "url": "https://pubmed.ncbi.nlm.nih.gov/41771084/",
-          "score": 9,
+          "score": 7,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -4971,7 +5614,7 @@
           "first_author": "Ye B",
           "doi": "10.1093/ejhf/xuag041",
           "url": "https://pubmed.ncbi.nlm.nih.gov/41758504/",
-          "score": 9,
+          "score": 7,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -4986,7 +5629,7 @@
           "first_author": "Copeland V",
           "doi": "10.1093/eurjpc/zwag628",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43213307/",
-          "score": 7,
+          "score": 5,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -5001,7 +5644,7 @@
           "first_author": "Rossi R",
           "doi": "10.1136/heartjnl-2026-329392",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43212094/",
-          "score": 7,
+          "score": 5,
           "tier": "diger",
           "primary_type": "Editorial"
         },
@@ -5016,7 +5659,7 @@
           "first_author": "Heeger C",
           "doi": "10.1016/j.ijcard.2026.135160",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43211739/",
-          "score": 7,
+          "score": 5,
           "tier": "diger",
           "primary_type": "Editorial"
         },
@@ -5031,7 +5674,7 @@
           "first_author": "Sinagra G",
           "doi": "10.1093/ejhf/xuag260",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43207261/",
-          "score": 7,
+          "score": 5,
           "tier": "diger",
           "primary_type": "Editorial"
         },
@@ -5046,7 +5689,7 @@
           "first_author": "Ielasi A",
           "doi": "10.1016/j.ijcard.2026.135162",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43205717/",
-          "score": 7,
+          "score": 5,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -5061,7 +5704,7 @@
           "first_author": "Imazio M",
           "doi": "10.1016/j.ijcard.2026.135159",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43205716/",
-          "score": 7,
+          "score": 5,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -5076,7 +5719,7 @@
           "first_author": "Kim M",
           "doi": "10.1016/j.ahj.2026.107691",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43205560/",
-          "score": 7,
+          "score": 5,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -5091,7 +5734,7 @@
           "first_author": "Fonarow G",
           "doi": "10.1016/j.ahj.2026.107692",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43205559/",
-          "score": 7,
+          "score": 5,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -5106,7 +5749,7 @@
           "first_author": "Vest A",
           "doi": "10.1093/ejhf/xuag344",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43203123/",
-          "score": 7,
+          "score": 5,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -5121,7 +5764,7 @@
           "first_author": "Torzewski M",
           "doi": "10.1093/eurheartj/ehag874",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43200559/",
-          "score": 7,
+          "score": 5,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -5137,7 +5780,7 @@
           "first_author": "Weyrich M",
           "doi": "10.1093/ejhf/xuag219",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42456093/",
-          "score": 7,
+          "score": 5,
           "tier": "diger",
           "primary_type": "Editorial"
         },
@@ -5153,7 +5796,7 @@
           "first_author": "Allegro V",
           "doi": "10.1093/ejhf/xuag200",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42441529/",
-          "score": 7,
+          "score": 5,
           "tier": "diger",
           "primary_type": "Editorial"
         },
@@ -5169,7 +5812,7 @@
           "first_author": "Krammer T",
           "doi": "10.1093/ejhf/xuag210",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42363917/",
-          "score": 7,
+          "score": 5,
           "tier": "diger",
           "primary_type": "Editorial"
         },
@@ -5185,7 +5828,7 @@
           "first_author": "Tang Y",
           "doi": "10.1093/ejhf/xuag212",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42348924/",
-          "score": 7,
+          "score": 5,
           "tier": "diger",
           "primary_type": "Editorial"
         },
@@ -5201,7 +5844,7 @@
           "first_author": "Liu Z",
           "doi": "10.1093/ejhf/xuag190",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42227202/",
-          "score": 7,
+          "score": 5,
           "tier": "diger",
           "primary_type": "Editorial"
         },
@@ -5217,7 +5860,7 @@
           "first_author": "Weyrich M",
           "doi": "10.1093/ejhf/xuag187",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42219262/",
-          "score": 7,
+          "score": 5,
           "tier": "diger",
           "primary_type": "Editorial"
         },
@@ -5233,347 +5876,62 @@
           "first_author": "Rakisheva A",
           "doi": "10.1093/ejhf/xuag058",
           "url": "https://pubmed.ncbi.nlm.nih.gov/41818717/",
-          "score": 7,
-          "tier": "diger",
-          "primary_type": "Editorial"
-        },
-        {
-          "pmid": "43199251",
-          "title": "Hybrid occluder-patch technique for early repair of postinfarction ventricular septal rupture: a retrospective cohort study.",
-          "journal": "Heart (British Cardiac Society)",
-          "pub_date": "2026-12-16",
-          "pub_types": [
-            "Journal Article"
-          ],
-          "first_author": "Liu C",
-          "doi": "10.1136/heartjnl-2026-328497",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43199251/",
           "score": 5,
-          "tier": "diger",
-          "primary_type": "Journal Article"
-        },
-        {
-          "pmid": "43199250",
-          "title": "Thromboembolic and bleeding risk and the effect of rivaroxaban versus warfarin in the RIVER trial.",
-          "journal": "Heart (British Cardiac Society)",
-          "pub_date": "2026-12-16",
-          "pub_types": [
-            "Journal Article"
-          ],
-          "first_author": "de Barros E Silva P",
-          "doi": "10.1136/heartjnl-2025-327635",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43199250/",
-          "score": 5,
-          "tier": "diger",
-          "primary_type": "Journal Article"
-        },
-        {
-          "pmid": "43198885",
-          "title": "Clinical outcomes associated with glucagon-like peptide-1-based therapies following hospitalization for heart failure with preserved ejection fraction.",
-          "journal": "International journal of cardiology",
-          "pub_date": "2026-12-16",
-          "pub_types": [
-            "Journal Article"
-          ],
-          "first_author": "O'Leary C",
-          "doi": "10.1016/j.ijcard.2026.135150",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43198885/",
-          "score": 5,
-          "tier": "diger",
-          "primary_type": "Journal Article"
-        },
-        {
-          "pmid": "43198688",
-          "title": "Design and rationale of computed tomography to reduce invasive coronary angiography in acute coronary syndrome (CRITICAL-ACS): study design and cohort description of a prospective, multi-centre, randomised controlled trial.",
-          "journal": "American heart journal",
-          "pub_date": "2026-12-16",
-          "pub_types": [
-            "Journal Article"
-          ],
-          "first_author": "Greer C",
-          "doi": "10.1016/j.ahj.2026.107690",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43198688/",
-          "score": 5,
-          "tier": "diger",
-          "primary_type": "Journal Article"
-        },
-        {
-          "pmid": "43197919",
-          "title": "Sudden Cardiac Arrests During Italian Marathons and Half Marathons: Findings From the Nationwide ITAL-RACE Registry.",
-          "journal": "European journal of preventive cardiology",
-          "pub_date": "2026-12-16",
-          "pub_types": [
-            "Journal Article"
-          ],
-          "first_author": "Di Gioia G",
-          "doi": "10.1093/eurjpc/zwag634",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43197919/",
-          "score": 5,
-          "tier": "diger",
-          "primary_type": "Journal Article"
-        },
-        {
-          "pmid": "43197914",
-          "title": "Positive Psychological Well-Being and Cardiovascular Health: Prospective Evidence, Interventions, and Clinical Implications.",
-          "journal": "European journal of preventive cardiology",
-          "pub_date": "2026-12-16",
-          "pub_types": [
-            "Journal Article"
-          ],
-          "first_author": "Zuccarella-Hackl C",
-          "doi": "10.1093/eurjpc/zwag623",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43197914/",
-          "score": 5,
-          "tier": "diger",
-          "primary_type": "Journal Article"
-        },
-        {
-          "pmid": "43197913",
-          "title": "Pre-treatment Plasma Metabolomic Signature Predicts Atorvastatin-Associated Muscle Symptoms: An Exploratory Pharmacometabolomic Pilot Study.",
-          "journal": "European journal of preventive cardiology",
-          "pub_date": "2026-12-16",
-          "pub_types": [
-            "Journal Article"
-          ],
-          "first_author": "Al-Kaif M",
-          "doi": "10.1093/eurjpc/zwag631",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43197913/",
-          "score": 5,
-          "tier": "diger",
-          "primary_type": "Journal Article"
-        },
-        {
-          "pmid": "43197465",
-          "title": "Survival-A Key Long-Term Outcome After Coronary Bypass.",
-          "journal": "JAMA cardiology",
-          "pub_date": "2026-12-16",
-          "pub_types": [
-            "Journal Article"
-          ],
-          "first_author": "Gunga Z",
-          "doi": "10.1001/jamacardio.2026.5360",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43197465/",
-          "score": 5,
-          "tier": "diger",
-          "primary_type": "Journal Article"
-        },
-        {
-          "pmid": "43197463",
-          "title": "Catheter Ablation for Asymptomatic Atrial Fibrillation-Not Ready for Prime Time.",
-          "journal": "JAMA cardiology",
-          "pub_date": "2026-12-16",
-          "pub_types": [
-            "Journal Article"
-          ],
-          "first_author": "Ng F",
-          "doi": "10.1001/jamacardio.2026.5957",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43197463/",
-          "score": 5,
-          "tier": "diger",
-          "primary_type": "Journal Article"
-        },
-        {
-          "pmid": "43197454",
-          "title": "Translating Physical Activity Change to Cardiovascular Disease Prevention.",
-          "journal": "JAMA cardiology",
-          "pub_date": "2026-12-16",
-          "pub_types": [
-            "Journal Article"
-          ],
-          "first_author": "Baggett K",
-          "doi": "10.1001/jamacardio.2026.5960",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43197454/",
-          "score": 5,
-          "tier": "diger",
-          "primary_type": "Journal Article"
-        },
-        {
-          "pmid": "43197450",
-          "title": "Survival-A Key Long-Term Outcome After Coronary Bypass.",
-          "journal": "JAMA cardiology",
-          "pub_date": "2026-12-16",
-          "pub_types": [
-            "Journal Article"
-          ],
-          "first_author": "Nezic D",
-          "doi": "10.1001/jamacardio.2026.5366",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43197450/",
-          "score": 5,
-          "tier": "diger",
-          "primary_type": "Journal Article"
-        },
-        {
-          "pmid": "43197437",
-          "title": "Survival-A Key Long-Term Outcome After Coronary Bypass.",
-          "journal": "JAMA cardiology",
-          "pub_date": "2026-12-16",
-          "pub_types": [
-            "Journal Article"
-          ],
-          "first_author": "Hirji S",
-          "doi": "10.1001/jamacardio.2026.5363",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43197437/",
-          "score": 5,
-          "tier": "diger",
-          "primary_type": "Journal Article"
-        },
-        {
-          "pmid": "43197428",
-          "title": "Physical Activity and Cardiovascular Disease in Older Women: The WHISH Randomized Clinical Trial.",
-          "journal": "JAMA cardiology",
-          "pub_date": "2026-12-16",
-          "pub_types": [
-            "Journal Article"
-          ],
-          "first_author": "Stefanick M",
-          "doi": "10.1001/jamacardio.2026.5721",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43197428/",
-          "score": 5,
-          "tier": "diger",
-          "primary_type": "Journal Article"
-        },
-        {
-          "pmid": "43197427",
-          "title": "Survival-A Key Long-Term Outcome After Coronary Bypass-Reply.",
-          "journal": "JAMA cardiology",
-          "pub_date": "2026-12-16",
-          "pub_types": [
-            "Journal Article"
-          ],
-          "first_author": "Gaudino M",
-          "doi": "10.1001/jamacardio.2026.5369",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43197427/",
-          "score": 5,
-          "tier": "diger",
-          "primary_type": "Journal Article"
-        },
-        {
-          "pmid": "43197424",
-          "title": "Catheter Ablation for Asymptomatic Atrial Fibrillation: The ASYM Randomized Clinical Trial.",
-          "journal": "JAMA cardiology",
-          "pub_date": "2026-12-16",
-          "pub_types": [
-            "Journal Article"
-          ],
-          "first_author": "Miyamoto K",
-          "doi": "10.1001/jamacardio.2026.5737",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43197424/",
-          "score": 5,
-          "tier": "diger",
-          "primary_type": "Journal Article"
-        },
-        {
-          "pmid": "43196397",
-          "title": "Correction to: Fifth Universal Definition of Myocardial Infarction (2026): On behalf of the Joint European Society of Cardiology (ESC)/American College of Cardiology (ACC)/American Heart Association (AHA)/World Heart Federation (WHF) Task Force for the Universal Definition of Myocardial Infarction Endorsed by the European Association for Cardio-Thoracic Surgery (EACTS) and the Society of Thoracic Surgeons (STS) Affirmation of Value by the Society for Cardiovascular Angiography and Interventions (SCAI).",
-          "journal": "European heart journal",
-          "pub_date": "2026-12-16",
-          "pub_types": [
-            "Published Erratum"
-          ],
-          "first_author": "",
-          "doi": "10.1093/eurheartj/ehag1031",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43196397/",
-          "score": 5,
-          "tier": "diger",
-          "primary_type": "Published Erratum"
-        },
-        {
-          "pmid": "43196207",
-          "title": "Protective Role for K",
-          "journal": "Circulation research",
-          "pub_date": "2026-12-16",
-          "pub_types": [
-            "Journal Article"
-          ],
-          "first_author": "Niu K",
-          "doi": "10.1161/CIRCRESAHA.126.328940",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43196207/",
-          "score": 5,
-          "tier": "diger",
-          "primary_type": "Journal Article"
-        },
-        {
-          "pmid": "43196187",
-          "title": "AEOL-10150 Attenuates Ischemia-Reperfusion Injury in Murine Heart Transplantation.",
-          "journal": "Circulation research",
-          "pub_date": "2026-12-16",
-          "pub_types": [
-            "Journal Article"
-          ],
-          "first_author": "Ruiz Ballester M",
-          "doi": "10.1161/CIRCRESAHA.126.328380",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43196187/",
-          "score": 5,
-          "tier": "diger",
-          "primary_type": "Journal Article"
-        },
-        {
-          "pmid": "43194382",
-          "title": "Dynamic kidney function changes and acute kidney injury as determinants of cardiovascular mortality: a population-based data-linkage study.",
-          "journal": "Cardiovascular research",
-          "pub_date": "2026-12-16",
-          "pub_types": [
-            "Journal Article"
-          ],
-          "first_author": "Gallacher P",
-          "doi": "10.1093/cvr/cvag280",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43194382/",
-          "score": 5,
-          "tier": "diger",
-          "primary_type": "Journal Article"
-        },
-        {
-          "pmid": "43192818",
-          "title": "Reversing the Lens: A mismatch between cardiovascular risk and clinical events in adults with congenital heart disease and atherosclerosis.",
-          "journal": "International journal of cardiology",
-          "pub_date": "2026-12-16",
-          "pub_types": [
-            "Journal Article"
-          ],
-          "first_author": "von Scheidt F",
-          "doi": "10.1016/j.ijcard.2026.135148",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43192818/",
-          "score": 5,
-          "tier": "diger",
-          "primary_type": "Journal Article"
-        },
-        {
-          "pmid": "43192817",
-          "title": "Does co-reporting reflect co-exposure? Temporal support for anthracycline-PD-1 inhibitor myocarditis/pericarditis signals in FDA spontaneous reports, 2014-2026.",
-          "journal": "International journal of cardiology",
-          "pub_date": "2026-12-16",
-          "pub_types": [
-            "Journal Article"
-          ],
-          "first_author": "Bilal Y",
-          "doi": "10.1016/j.ijcard.2026.135144",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43192817/",
-          "score": 5,
-          "tier": "diger",
-          "primary_type": "Journal Article"
-        },
-        {
-          "pmid": "43199252",
-          "title": "Advancing epidemiological landscape of atrial fibrillation over three decades: trends, insights and challenges.",
-          "journal": "Heart (British Cardiac Society)",
-          "pub_date": "2026-12-16",
-          "pub_types": [
-            "Editorial"
-          ],
-          "first_author": "Mavilakandy A",
-          "doi": "10.1136/heartjnl-2026-329560",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43199252/",
-          "score": 3,
           "tier": "diger",
           "primary_type": "Editorial"
         }
       ],
-      "total_count": 360,
-      "tier1_count": 23
+      "total_count": 380,
+      "tier1_count": 47
     },
     "girisimsel": {
       "label": "Girişimsel & Koroner",
       "articles": [
+        {
+          "pmid": "43235986",
+          "title": "Short-term aggressive lipid-lowering with PCSK9 antibody on 5-year follow-up in patients with acute coronary syndrome.",
+          "journal": "Coronary artery disease",
+          "pub_date": "2026-12-24",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Sakamoto A",
+          "doi": "10.1097/MCA.0000000000001704",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43235986/",
+          "score": 20,
+          "tier": "diger",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "43235984",
+          "title": "Redefining ischemic cardiomyopathy: is the historical definition still valid in the era of contemporary coronary assessment?",
+          "journal": "Coronary artery disease",
+          "pub_date": "2026-12-24",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Velibey Y",
+          "doi": "10.1097/MCA.0000000000001705",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43235984/",
+          "score": 20,
+          "tier": "diger",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "43230671",
+          "title": "Balloon-Expandable Versus Self-Expandable Valves for Transcatheter Treatment of Severe Aortic Stenosis in a Multicenter Cohort.",
+          "journal": "Circulation. Cardiovascular interventions",
+          "pub_date": "2026-12-23",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Singh A",
+          "doi": "10.1161/CIRCINTERVENTIONS.126.017159",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43230671/",
+          "score": 18,
+          "tier": "diger",
+          "primary_type": "Journal Article"
+        },
         {
           "pmid": "43221992",
           "title": "Impact of incomplete lesion coverage and lipid-rich plaques on reference luminal dimensions in patients with acute myocardial infarction.",
@@ -5585,7 +5943,7 @@
           "first_author": "Noori M",
           "doi": "10.1097/MCA.0000000000001702",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43221992/",
-          "score": 16,
+          "score": 14,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -5600,25 +5958,9 @@
           "first_author": "Yang T",
           "doi": "10.1097/MCA.0000000000001703",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43218802/",
-          "score": 16,
+          "score": 14,
           "tier": "diger",
           "primary_type": "Journal Article"
-        },
-        {
-          "pmid": "43196185",
-          "title": "Intravascular Imaging in Acute Coronary Syndrome: An Evidence-Based Guiding Strategy.",
-          "journal": "Circulation. Cardiovascular interventions",
-          "pub_date": "2026-12-16",
-          "pub_types": [
-            "Journal Article",
-            "Review"
-          ],
-          "first_author": "Andreasen L",
-          "doi": "10.1161/CIRCINTERVENTIONS.126.016759",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43196185/",
-          "score": 10,
-          "tier": "diger",
-          "primary_type": "Review"
         },
         {
           "pmid": "43202370",
@@ -5631,7 +5973,7 @@
           "first_author": "Kanehama N",
           "doi": "10.1161/CIRCINTERVENTIONS.126.017263",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43202370/",
-          "score": 7,
+          "score": 5,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -5646,32 +5988,33 @@
           "first_author": "Shah S",
           "doi": "10.1161/CIRCINTERVENTIONS.126.016970",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43202367/",
-          "score": 7,
-          "tier": "diger",
-          "primary_type": "Journal Article"
-        },
-        {
-          "pmid": "43196194",
-          "title": "Prognostic and Diagnostic Value of Quantitative Coronary Blood Flow Responses During Low-Dose Acetylcholine Testing.",
-          "journal": "Circulation. Cardiovascular interventions",
-          "pub_date": "2026-12-16",
-          "pub_types": [
-            "Journal Article"
-          ],
-          "first_author": "Nogami K",
-          "doi": "10.1161/CIRCINTERVENTIONS.126.017284",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43196194/",
           "score": 5,
           "tier": "diger",
           "primary_type": "Journal Article"
         }
       ],
-      "total_count": 6,
+      "total_count": 7,
       "tier1_count": 0
     },
     "derlemeler": {
       "label": "Derlemeler",
       "articles": [
+        {
+          "pmid": "43234168",
+          "title": "Ventricular arrhythmias and safety outcomes with vericiguat: A systematic review and meta-analysis of randomized controlled trials.",
+          "journal": "Progress in cardiovascular diseases",
+          "pub_date": "2026-12-23",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "first_author": "Mitsuboshi S",
+          "doi": "10.1016/j.pcad.2026.12.008",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43234168/",
+          "score": 23,
+          "tier": "diger",
+          "primary_type": "Review"
+        },
         {
           "pmid": "43228120",
           "title": "Coronary Artery Disease in Master Endurance Athletes: The Exercise Paradox and the Challenge of Clinical Risk Assessment.",
@@ -5684,7 +6027,7 @@
           "first_author": "Teoh Z",
           "doi": "10.1016/j.tcm.2026.12.002",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43228120/",
-          "score": 23,
+          "score": 21,
           "tier": "diger",
           "primary_type": "Review"
         },
@@ -5700,7 +6043,7 @@
           "first_author": "Rao A",
           "doi": "10.1016/j.pcad.2026.12.009",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43223417/",
-          "score": 21,
+          "score": 19,
           "tier": "diger",
           "primary_type": "Review"
         },
@@ -5716,7 +6059,7 @@
           "first_author": "Quintana M",
           "doi": "10.1016/j.cpcardiol.2026.103537",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43211915/",
-          "score": 14,
+          "score": 12,
           "tier": "diger",
           "primary_type": "Review"
         },
@@ -5732,7 +6075,7 @@
           "first_author": "Calamita G",
           "doi": "10.1016/j.pcad.2026.12.001",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43211757/",
-          "score": 14,
+          "score": 12,
           "tier": "diger",
           "primary_type": "Review"
         },
@@ -5748,7 +6091,7 @@
           "first_author": "Nassif A",
           "doi": "10.1016/j.cpcardiol.2026.103535",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43205476/",
-          "score": 12,
+          "score": 10,
           "tier": "diger",
           "primary_type": "Review"
         },
@@ -5764,60 +6107,12 @@
           "first_author": "Castrichini M",
           "doi": "10.1007/s11886-026-02466-1",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43203371/",
-          "score": 12,
-          "tier": "diger",
-          "primary_type": "Review"
-        },
-        {
-          "pmid": "43198877",
-          "title": "Current status of renal denervation: Patient selection, procedural techniques and future directions.",
-          "journal": "Progress in cardiovascular diseases",
-          "pub_date": "2026-12-16",
-          "pub_types": [
-            "Journal Article",
-            "Review"
-          ],
-          "first_author": "Liu B",
-          "doi": "10.1016/j.pcad.2026.12.005",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43198877/",
-          "score": 10,
-          "tier": "diger",
-          "primary_type": "Review"
-        },
-        {
-          "pmid": "43198807",
-          "title": "Cardiovascular-Kidney-Metabolic Syndrome: Definition, Echocardiographic Phenotyping, Risk Stratification and Evidence-Based Pharmacotherapy.",
-          "journal": "Current problems in cardiology",
-          "pub_date": "2026-12-16",
-          "pub_types": [
-            "Journal Article",
-            "Review"
-          ],
-          "first_author": "Katogiannis K",
-          "doi": "10.1016/j.cpcardiol.2026.103536",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43198807/",
-          "score": 10,
-          "tier": "diger",
-          "primary_type": "Review"
-        },
-        {
-          "pmid": "43197339",
-          "title": "Lifetime Management of Aortic Valve Disease in a Young Aortic Stenosis Patient.",
-          "journal": "Current cardiology reports",
-          "pub_date": "2026-12-16",
-          "pub_types": [
-            "Journal Article",
-            "Review"
-          ],
-          "first_author": "Pop A",
-          "doi": "10.1007/s11886-026-02470-5",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43197339/",
           "score": 10,
           "tier": "diger",
           "primary_type": "Review"
         }
       ],
-      "total_count": 9,
+      "total_count": 7,
       "tier1_count": 0
     }
   }
