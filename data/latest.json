@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T12:46:03.238834",
+  "generated_at": "2027-01-01T13:16:15.285020",
   "window_days": 7,
   "categories": {
     "genel": {
@@ -136,7 +136,7 @@
           "first_author": "Koebbe L",
           "doi": "10.1161/CIRCULATIONAHA.126.080610",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43252438/",
-          "score": 56,
+          "score": 54,
           "tier": "tier1",
           "primary_type": "Journal Article"
         },
@@ -151,9 +151,60 @@
           "first_author": "Kadhim K",
           "doi": "10.1161/CIRCULATIONAHA.126.083631",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43252410/",
-          "score": 56,
+          "score": 54,
           "tier": "tier1",
           "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "42906822",
+          "title": "Dual antithrombic therapy with DOAC plus ticagrelor versus DOAC plus clopidogrel after PCI: results from the ReDUAL PCI real life registry-based randomized controlled trial.",
+          "journal": "International journal of cardiology",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Randomized Controlled Trial",
+            "Multicenter Study",
+            "Comparative Study"
+          ],
+          "first_author": "Janssen S",
+          "doi": "10.1016/j.ijcard.2026.135007",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42906822/",
+          "score": 43,
+          "tier": "diger",
+          "primary_type": "Randomized Controlled Trial"
+        },
+        {
+          "pmid": "42641674",
+          "title": "Health status relationship to ischemia and coronary artery disease severity in the ISCHEMIA trial.",
+          "journal": "American heart journal",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Randomized Controlled Trial",
+            "Multicenter Study"
+          ],
+          "first_author": "Phillips L",
+          "doi": "10.1016/j.ahj.2026.107586",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42641674/",
+          "score": 43,
+          "tier": "diger",
+          "primary_type": "Randomized Controlled Trial"
+        },
+        {
+          "pmid": "42567431",
+          "title": "HPS-4/TIMI 65/ORION-4: A double-blind randomized placebo-controlled trial assessing the effects of inclisiran on clinical outcomes among people with atherosclerotic cardiovascular disease: Trial design, recruitment, and baseline characteristics.",
+          "journal": "American heart journal",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Randomized Controlled Trial"
+          ],
+          "first_author": "Mafham M",
+          "doi": "10.1016/j.ahj.2026.107546",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42567431/",
+          "score": 43,
+          "tier": "diger",
+          "primary_type": "Randomized Controlled Trial"
         },
         {
           "pmid": "43001758",
@@ -168,7 +219,7 @@
           "first_author": "Malta Hansen C",
           "doi": "10.1056/NEJMoa2612757",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43001758/",
-          "score": 43,
+          "score": 41,
           "tier": "diger",
           "primary_type": "Randomized Controlled Trial"
         },
@@ -187,9 +238,139 @@
           "first_author": "Généreux P",
           "doi": "10.1056/NEJMoa2607326",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42970708/",
-          "score": 43,
+          "score": 41,
           "tier": "diger",
           "primary_type": "Randomized Controlled Trial"
+        },
+        {
+          "pmid": "42636950",
+          "title": "Mavacamten monotherapy in obstructive hypertrophic cardiomyopathy: An integrated analysis of phase 3 clinical trials.",
+          "journal": "American heart journal",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Meta-Analysis"
+          ],
+          "first_author": "Olivotto I",
+          "doi": "10.1016/j.ahj.2026.107587",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42636950/",
+          "score": 37,
+          "tier": "diger",
+          "primary_type": "Meta-Analysis"
+        },
+        {
+          "pmid": "42636951",
+          "title": "Comparative effectiveness of influenza vaccination dosing strategies for cardiovascular protection: A systematic review and network meta-analysis of randomized controlled trials.",
+          "journal": "American heart journal",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Network Meta-Analysis",
+            "Systematic Review",
+            "Comparative Study"
+          ],
+          "first_author": "Hon J",
+          "doi": "10.1016/j.ahj.2026.107591",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42636951/",
+          "score": 35,
+          "tier": "diger",
+          "primary_type": "Systematic Review"
+        },
+        {
+          "pmid": "42906823",
+          "title": "Coronary microvascular dysfunction in takotsubo syndrome: An interventional perspective on pathophysiology, diagnostic workflow and prognosis.",
+          "journal": "International journal of cardiology",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "first_author": "Damera R",
+          "doi": "10.1016/j.ijcard.2026.135011",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42906823/",
+          "score": 25,
+          "tier": "diger",
+          "primary_type": "Review"
+        },
+        {
+          "pmid": "42874788",
+          "title": "2026 update on the COVADIS diagnostic criteria of international standardization for microvascular angina.",
+          "journal": "International journal of cardiology",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Review",
+            "Journal Article"
+          ],
+          "first_author": "Ong P",
+          "doi": "10.1016/j.ijcard.2026.134993",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42874788/",
+          "score": 25,
+          "tier": "diger",
+          "primary_type": "Review"
+        },
+        {
+          "pmid": "42493558",
+          "title": "The cardiac 4D nucleome: nuclear and chromatin dynamics across development, disease and ageing.",
+          "journal": "Nature reviews. Cardiology",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "first_author": "Wang Y",
+          "doi": "10.1038/s41569-026-01322-7",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42493558/",
+          "score": 25,
+          "tier": "diger",
+          "primary_type": "Review"
+        },
+        {
+          "pmid": "42443501",
+          "title": "World Heart Federation Roadmap on cardiac rehabilitation: a pathway to lifelong cardiovascular health.",
+          "journal": "Nature reviews. Cardiology",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "first_author": "Redfern J",
+          "doi": "10.1038/s41569-026-01312-9",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42443501/",
+          "score": 25,
+          "tier": "diger",
+          "primary_type": "Review"
+        },
+        {
+          "pmid": "42414615",
+          "title": "Epidemiology and determinants of cardiovascular disease in Indigenous populations.",
+          "journal": "Nature reviews. Cardiology",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "first_author": "Brown K",
+          "doi": "10.1038/s41569-026-01314-7",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42414615/",
+          "score": 25,
+          "tier": "diger",
+          "primary_type": "Review"
+        },
+        {
+          "pmid": "42321437",
+          "title": "Epigenetic regulation in atherosclerosis and its therapeutic potential.",
+          "journal": "Nature reviews. Cardiology",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "first_author": "Santovito D",
+          "doi": "10.1038/s41569-026-01313-8",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42321437/",
+          "score": 25,
+          "tier": "diger",
+          "primary_type": "Review"
         },
         {
           "pmid": "43258103",
@@ -203,9 +384,911 @@
           "first_author": "Wang T",
           "doi": "10.1056/NEJMra2604654",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43258103/",
-          "score": 25,
+          "score": 23,
           "tier": "diger",
           "primary_type": "Review"
+        },
+        {
+          "pmid": "42946135",
+          "title": "Ultrasound-assisted catheter-directed thrombolysis versus anticoagulation alone in intermediate-high risk pulmonary embolism.",
+          "journal": "International journal of cardiology",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Comparative Study",
+            "Journal Article",
+            "Multicenter Study",
+            "Observational Study"
+          ],
+          "first_author": "Colombo C",
+          "doi": "10.1016/j.ijcard.2026.135026",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42946135/",
+          "score": 21,
+          "tier": "diger",
+          "primary_type": "Multicenter Study"
+        },
+        {
+          "pmid": "42926112",
+          "title": "Prognostic value of early post-admission pan-immune-inflammation value in Takotsubo syndrome.",
+          "journal": "International journal of cardiology",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Multicenter Study",
+            "Observational Study"
+          ],
+          "first_author": "Sans-Roselló J",
+          "doi": "10.1016/j.ijcard.2026.135025",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42926112/",
+          "score": 21,
+          "tier": "diger",
+          "primary_type": "Multicenter Study"
+        },
+        {
+          "pmid": "42901429",
+          "title": "Temporal trends and outcomes of intravascular imaging in chronic total occlusion interventions: insights from the PROGRESS-CTO registry.",
+          "journal": "International journal of cardiology",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Multicenter Study",
+            "Observational Study"
+          ],
+          "first_author": "Akyel A",
+          "doi": "10.1016/j.ijcard.2026.134997",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42901429/",
+          "score": 21,
+          "tier": "diger",
+          "primary_type": "Multicenter Study"
+        },
+        {
+          "pmid": "42892471",
+          "title": "GLP-1 receptor agonist therapy and incident atrial fibrillation in non-diabetic adults with obesity and chronic kidney disease: a propensity matched cohort study.",
+          "journal": "International journal of cardiology",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Multicenter Study",
+            "Observational Study"
+          ],
+          "first_author": "Hassan A",
+          "doi": "10.1016/j.ijcard.2026.135000",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42892471/",
+          "score": 21,
+          "tier": "diger",
+          "primary_type": "Multicenter Study"
+        },
+        {
+          "pmid": "42892470",
+          "title": "C-reactive protein-albumin-lymphocyte index and coronary microvascular dysfunction after primary percutaneous coronary intervention: The mediating role of insulin resistance.",
+          "journal": "International journal of cardiology",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Observational Study"
+          ],
+          "first_author": "Wang W",
+          "doi": "10.1016/j.ijcard.2026.135001",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42892470/",
+          "score": 21,
+          "tier": "diger",
+          "primary_type": "Observational Study"
+        },
+        {
+          "pmid": "42822816",
+          "title": "Outcomes in infants with restrictive atrial septum and pre-stage 1 palliation septal intervention.",
+          "journal": "American heart journal",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Multicenter Study"
+          ],
+          "first_author": "Lin K",
+          "doi": "10.1016/j.ahj.2026.107620",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42822816/",
+          "score": 21,
+          "tier": "diger",
+          "primary_type": "Multicenter Study"
+        },
+        {
+          "pmid": "42648609",
+          "title": "High-sensitivity HEART Pathway one-and-done troponin strategy is safe and effective.",
+          "journal": "American heart journal",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Multicenter Study"
+          ],
+          "first_author": "Ashburn N",
+          "doi": "10.1016/j.ahj.2026.107588",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42648609/",
+          "score": 21,
+          "tier": "diger",
+          "primary_type": "Multicenter Study"
+        },
+        {
+          "pmid": "43263232",
+          "title": "What cardiology can expect from the European Heart Journal.",
+          "journal": "European heart journal",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Guzik T",
+          "doi": "10.1093/eurheartj/ehag1028",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43263232/",
+          "score": 20,
+          "tier": "diger",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "43052357",
+          "title": "Putting lipids in the diabetes spotlight.",
+          "journal": "Nature reviews. Cardiology",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Dennis K",
+          "doi": "10.1038/s41569-026-01365-w",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43052357/",
+          "score": 20,
+          "tier": "diger",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "43003894",
+          "title": "A selective vasodilator targeting pericytes reverses capillary no-reflow in ischaemia-reperfusion injury.",
+          "journal": "Nature reviews. Cardiology",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Fernández-Ruiz I",
+          "doi": "10.1038/s41569-026-01364-x",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43003894/",
+          "score": 20,
+          "tier": "diger",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "42967542",
+          "title": "Positive-call rates and agreement of two artificial intelligence electrocardiogram models for hypertrophic cardiomyopathy and cardiac amyloidosis in competitive athletes.",
+          "journal": "International journal of cardiology",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "de Sousa Barzon Serra V",
+          "doi": "10.1016/j.ijcard.2026.135035",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42967542/",
+          "score": 20,
+          "tier": "diger",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "42951755",
+          "title": "Corrigendum to \"Erosion and embolization after transcatheter atrial septal defect closure: Findings from a multicenter international survey\" [Int. J. Cardiol. 2026 Sep 14:464:134746. doi:10.1016/j.ijcard.2026.134746. Online ahead of print].",
+          "journal": "International journal of cardiology",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Published Erratum"
+          ],
+          "first_author": "Pilati M",
+          "doi": "10.1016/j.ijcard.2026.135002",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42951755/",
+          "score": 20,
+          "tier": "diger",
+          "primary_type": "Published Erratum"
+        },
+        {
+          "pmid": "42951034",
+          "title": "Coronary vascular dysfunction is associated with adverse left ventricular filling in patients with angina but no obstructed coronary arteries.",
+          "journal": "International journal of cardiology",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Oneglia A",
+          "doi": "10.1016/j.ijcard.2026.135031",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42951034/",
+          "score": 20,
+          "tier": "diger",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "42951033",
+          "title": "Response to: \"Circulating MBL after acute coronary syndrome: Refining the path from biomarker to mechanism\".",
+          "journal": "International journal of cardiology",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Letter"
+          ],
+          "first_author": "Zhong B",
+          "doi": "10.1016/j.ijcard.2026.135028",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42951033/",
+          "score": 20,
+          "tier": "diger",
+          "primary_type": "Letter"
+        },
+        {
+          "pmid": "42951032",
+          "title": "Association of circumferential dissection on computed tomography angiography with preoperative rupture in type A aortic dissection.",
+          "journal": "International journal of cardiology",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Xia Y",
+          "doi": "10.1016/j.ijcard.2026.135030",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42951032/",
+          "score": 20,
+          "tier": "diger",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "42906821",
+          "title": "Multimodality imaging for predicting regional wall motion recovery after percutaneous coronary intervention for chronic total occlusion.",
+          "journal": "International journal of cardiology",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Kawai H",
+          "doi": "10.1016/j.ijcard.2026.135009",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42906821/",
+          "score": 20,
+          "tier": "diger",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "42906820",
+          "title": "The triglyceride-glucose index and intramyocardial hemorrhage identify a high-risk phenotype in STEMI.",
+          "journal": "International journal of cardiology",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Li Z",
+          "doi": "10.1016/j.ijcard.2026.135008",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42906820/",
+          "score": 20,
+          "tier": "diger",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "42906819",
+          "title": "Clinical phenotypes, outcomes, and myocardial transcriptomic signatures in inflammatory myocardial disease: A prospective cohort study.",
+          "journal": "International journal of cardiology",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Björkenstam M",
+          "doi": "10.1016/j.ijcard.2026.135012",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42906819/",
+          "score": 20,
+          "tier": "diger",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "42901430",
+          "title": "Reversible wall motion abnormalities do not predict long-term mortality if coronary flow reserve is accounted for: A 15-year contrast stress-echo study.",
+          "journal": "International journal of cardiology",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Gaibazzi N",
+          "doi": "10.1016/j.ijcard.2026.135004",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42901430/",
+          "score": 20,
+          "tier": "diger",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "42901428",
+          "title": "Advanced right heart failure stage at first documentation of severe tricuspid regurgitation: beyond the late-referral paradigm.",
+          "journal": "International journal of cardiology",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Fiore G",
+          "doi": "10.1016/j.ijcard.2026.135005",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42901428/",
+          "score": 20,
+          "tier": "diger",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "42901427",
+          "title": "Late gadolinium enhancement dispersion mapping predicts major arrhythmic events in patients with prior myocardial infarction.",
+          "journal": "International journal of cardiology",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Licordari R",
+          "doi": "10.1016/j.ijcard.2026.134972",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42901427/",
+          "score": 20,
+          "tier": "diger",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "42901426",
+          "title": "Relationship between coronary microvascular and epicardial spasm at intracoronary acetylcholine testing in patients with ANOCA.",
+          "journal": "International journal of cardiology",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Fischer A",
+          "doi": "10.1016/j.ijcard.2026.135006",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42901426/",
+          "score": 20,
+          "tier": "diger",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "42901425",
+          "title": "Pressure-volume loop reconstruction of Impella support in severe aortic regurgitation: explaining a hemodynamic paradox.",
+          "journal": "International journal of cardiology",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Takagi H",
+          "doi": "10.1016/j.ijcard.2026.135003",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42901425/",
+          "score": 20,
+          "tier": "diger",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "42892472",
+          "title": "QTc reference ranges in eastern European children aged 6 to 18 years: a large-scale population study and comparison with international normative datasets.",
+          "journal": "International journal of cardiology",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Comparative Study"
+          ],
+          "first_author": "Cismaru G",
+          "doi": "10.1016/j.ijcard.2026.134990",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42892472/",
+          "score": 20,
+          "tier": "diger",
+          "primary_type": "Comparative Study"
+        },
+        {
+          "pmid": "42892469",
+          "title": "Associations of PM",
+          "journal": "International journal of cardiology",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Rao M",
+          "doi": "10.1016/j.ijcard.2026.134999",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42892469/",
+          "score": 20,
+          "tier": "diger",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "42887825",
+          "title": "Reply to: \"Left ventricular outflow tract obstruction and myocardial edema burden in Takotsubo syndrome: acute and long-term outcomes-insights from the EVOLUTION registry\".",
+          "journal": "International journal of cardiology",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Letter"
+          ],
+          "first_author": "Cau R",
+          "doi": "10.1016/j.ijcard.2026.134994",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42887825/",
+          "score": 20,
+          "tier": "diger",
+          "primary_type": "Letter"
+        },
+        {
+          "pmid": "42887824",
+          "title": "Left atrial dimension and new-onset atrial fibrillation in chronic Chagas disease: a competing-risk analysis of the SEARCH-Rio cohort - Addendum\"-Benchimol-Barbosa PR, Benchimol-Barbosa ACL, Kantharia BK.: Response to Letter to the Editor \"Beyond Left Atrial Diameter in Chagas Disease: Interatrial Block and Competing-Risk Modelling for Atrial Fibrillation Risk\" by Ullah T and Shah MT.",
+          "journal": "International journal of cardiology",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Letter"
+          ],
+          "first_author": "Benchimol-Barbosa P",
+          "doi": "10.1016/j.ijcard.2026.134995",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42887824/",
+          "score": 20,
+          "tier": "diger",
+          "primary_type": "Letter"
+        },
+        {
+          "pmid": "42881212",
+          "title": "Duration of antibiotic treatment for infective endocarditis: should we move towards tailored therapy?",
+          "journal": "Nature reviews. Cardiology",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Philip M",
+          "doi": "10.1038/s41569-026-01360-1",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42881212/",
+          "score": 20,
+          "tier": "diger",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "42858553",
+          "title": "Corrigendum to The European Bifurcation Club randomised trial of stepwise provisional stenting versus Drug Coated Balloon therapy for non-left main true coronary bifurcations: The EBC DCB Trial American Heart Journal: Volume 300, October 2026, 107463.",
+          "journal": "American heart journal",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Published Erratum"
+          ],
+          "first_author": "Broyd C",
+          "doi": "10.1016/j.ahj.2026.107613",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42858553/",
+          "score": 20,
+          "tier": "diger",
+          "primary_type": "Published Erratum"
+        },
+        {
+          "pmid": "42830133",
+          "title": "Expression of Concern: \"Conditional knockout of TFPI-1 in VSMCs of mice accelerates atherosclerosis by enhancing AMOT/YAP pathway\".",
+          "journal": "International journal of cardiology",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Expression of Concern"
+          ],
+          "first_author": "",
+          "doi": "10.1016/j.ijcard.2026.134958",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42830133/",
+          "score": 20,
+          "tier": "diger",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "42827191",
+          "title": "Beyond glucose lowering and ketogenesis: unveiling new cardioprotective mechanisms of SGLT2 inhibitors.",
+          "journal": "Nature reviews. Cardiology",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Riccio A",
+          "doi": "10.1038/s41569-026-01357-w",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42827191/",
+          "score": 20,
+          "tier": "diger",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "42822815",
+          "title": "Rationale and design of a multicenter randomized trial of adjunctive nonpulmonary vein trigger ablation in persistent atrial fibrillation: The EXPORT trial.",
+          "journal": "American heart journal",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Clinical Trial Protocol"
+          ],
+          "first_author": "Kim D",
+          "doi": "10.1016/j.ahj.2026.107624",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42822815/",
+          "score": 20,
+          "tier": "diger",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "42800497",
+          "title": "Cardiac remodeling, prognostic markers, and cardiovascular outcomes across heart failure phenotypes in adults with congenital heart disease.",
+          "journal": "American heart journal",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Moustafa A",
+          "doi": "10.1016/j.ahj.2026.107618",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42800497/",
+          "score": 20,
+          "tier": "diger",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "42777793",
+          "title": "The evolving clinical profile of patients with repaired tetralogy of Fallot undergoing pulmonary valve replacement.",
+          "journal": "American heart journal",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Lee J",
+          "doi": "10.1016/j.ahj.2026.107614",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42777793/",
+          "score": 20,
+          "tier": "diger",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "42767543",
+          "title": "Reply to the letter to the editor regarding \"Association between atherosclerosis and atrial fibrillation progression in patients with paroxysmal atrial fibrillation: Data from the RACE V study\".",
+          "journal": "American heart journal",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Letter"
+          ],
+          "first_author": "Baron D",
+          "doi": "10.1016/j.ahj.2026.107611",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42767543/",
+          "score": 20,
+          "tier": "diger",
+          "primary_type": "Letter"
+        },
+        {
+          "pmid": "42759866",
+          "title": "Letter to the Editor regarding \"association between atherosclerosis and atrial fibrillation progression in patients with paroxysmal atrial fibrillation: Data from the RACE V study\".",
+          "journal": "American heart journal",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Letter"
+          ],
+          "first_author": "Wang H",
+          "doi": "10.1016/j.ahj.2026.107610",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42759866/",
+          "score": 20,
+          "tier": "diger",
+          "primary_type": "Letter"
+        },
+        {
+          "pmid": "42754638",
+          "title": "Beating the odds: bringing the human heart into a dish.",
+          "journal": "Nature reviews. Cardiology",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Castro-Guarda M",
+          "doi": "10.1038/s41569-026-01355-y",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42754638/",
+          "score": 20,
+          "tier": "diger",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "42754134",
+          "title": "Temporal trends and clinical characteristics of drug-coated balloon angioplasty for de novo coronary lesions: A 6-year analysis from the ORPKI registry.",
+          "journal": "American heart journal",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Rakowski T",
+          "doi": "10.1016/j.ahj.2026.107609",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42754134/",
+          "score": 20,
+          "tier": "diger",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "42745048",
+          "title": "High-altitude hypoxia and congenital heart defects.",
+          "journal": "Nature reviews. Cardiology",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Zila-Velasque J",
+          "doi": "10.1038/s41569-026-01352-1",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42745048/",
+          "score": 20,
+          "tier": "diger",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "42727843",
+          "title": "Rural-urban differences for integrated first responder and drone automated external defibrillator delivery in North Carolina.",
+          "journal": "American heart journal",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Chu J",
+          "doi": "10.1016/j.ahj.2026.107604",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42727843/",
+          "score": 20,
+          "tier": "diger",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "42727842",
+          "title": "Accuracy of indirect Fick method for systemic flow calculation in adults with a Fontan circulation.",
+          "journal": "American heart journal",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Van den Eynde J",
+          "doi": "10.1016/j.ahj.2026.107608",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42727842/",
+          "score": 20,
+          "tier": "diger",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "42727841",
+          "title": "Determinants of postdischarge LDL-C testing and target attainment after acute coronary syndrome: A 10-year population-based study.",
+          "journal": "American heart journal",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Avidan Y",
+          "doi": "10.1016/j.ahj.2026.107607",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42727841/",
+          "score": 20,
+          "tier": "diger",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "42702264",
+          "title": "Incidence, medical therapy, and outcomes in heart failure with improved ejection fraction across guideline definitions.",
+          "journal": "American heart journal",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Agharahmanian A",
+          "doi": "10.1016/j.ahj.2026.107595",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42702264/",
+          "score": 20,
+          "tier": "diger",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "42674200",
+          "title": "Clinical and economic outcomes in diagnostic-naïve Medicare fee-for-service beneficiaries managed with alert-based ambulatory cardiac monitors: The CAMELOT-ALERT study.",
+          "journal": "American heart journal",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Russo P",
+          "doi": "10.1016/j.ahj.2026.107594",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42674200/",
+          "score": 20,
+          "tier": "diger",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "42669324",
+          "title": "Clinical outcomes associated with recurrent compared to first-time myocardial infarction.",
+          "journal": "American heart journal",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Comparative Study"
+          ],
+          "first_author": "Christensen D",
+          "doi": "10.1016/j.ahj.2026.107592",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42669324/",
+          "score": 20,
+          "tier": "diger",
+          "primary_type": "Comparative Study"
+        },
+        {
+          "pmid": "42669323",
+          "title": "Age-specific coronary outcomes in subacute Kawasaki disease.",
+          "journal": "American heart journal",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Kamiya S",
+          "doi": "10.1016/j.ahj.2026.107593",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42669323/",
+          "score": 20,
+          "tier": "diger",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "42648610",
+          "title": "Cardiorespiratory fitness in children with surgically corrected congenital heart disease: Exercise testing profiles and biventricular function.",
+          "journal": "American heart journal",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Haas S",
+          "doi": "10.1016/j.ahj.2026.107590",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42648610/",
+          "score": 20,
+          "tier": "diger",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "42641673",
+          "title": "Guideline-directed medical therapy and clinical outcomes in adults with Fontan palliation and systemic ventricular systolic dysfunction.",
+          "journal": "American heart journal",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Egbe A",
+          "doi": "10.1016/j.ahj.2026.107589",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42641673/",
+          "score": 20,
+          "tier": "diger",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "42600906",
+          "title": "Cleaner air for lower cardiometabolic risk: Protocol for a double-blind, randomized, sham-controlled trial of HEPA filtration in adults with prediabetes.",
+          "journal": "American heart journal",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Clinical Trial Protocol"
+          ],
+          "first_author": "Wittkopp S",
+          "doi": "10.1016/j.ahj.2026.107573",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42600906/",
+          "score": 20,
+          "tier": "diger",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "42600905",
+          "title": "Cardiac allograft vasculopathy and secondary outcomes at 1-year in heart transplantation from circulatory death donors.",
+          "journal": "American heart journal",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Madan S",
+          "doi": "10.1016/j.ahj.2026.107574",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42600905/",
+          "score": 20,
+          "tier": "diger",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "43263356",
+          "title": "Cardiogenic shock and closure of ventricular septal perforation in takotsubo syndrome: a systematic review and pooled analysis of published cases.",
+          "journal": "International journal of cardiology",
+          "pub_date": "2026-12-31",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Mohammed B",
+          "doi": "10.1016/j.ijcard.2026.135212",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43263356/",
+          "score": 18,
+          "tier": "diger",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "43263355",
+          "title": "Systematic cardiac CT reveals a high burden of hypoattenuated leaflet thickening after transcatheter tricuspid valve replacement.",
+          "journal": "International journal of cardiology",
+          "pub_date": "2026-12-31",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Geerlings A",
+          "doi": "10.1016/j.ijcard.2026.135213",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43263355/",
+          "score": 18,
+          "tier": "diger",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "43263354",
+          "title": "Discharge timing after spontaneous coronary artery dissection: A subanalysis of the DISCO registry.",
+          "journal": "International journal of cardiology",
+          "pub_date": "2026-12-31",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Benenati S",
+          "doi": "10.1016/j.ijcard.2026.135200",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43263354/",
+          "score": 18,
+          "tier": "diger",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "43263353",
+          "title": "Right- versus left-sided left bundle branch area pacing: A propensity score-matched analysis from the C-SING study.",
+          "journal": "International journal of cardiology",
+          "pub_date": "2026-12-31",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Baroni M",
+          "doi": "10.1016/j.ijcard.2026.135206",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43263353/",
+          "score": 18,
+          "tier": "diger",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "43263352",
+          "title": "C-reactive protein-albumin-lymphocyte index and mortality across two ICU heart failure cohorts.",
+          "journal": "International journal of cardiology",
+          "pub_date": "2026-12-31",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Xu K",
+          "doi": "10.1016/j.ijcard.2026.135209",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43263352/",
+          "score": 18,
+          "tier": "diger",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "43263350",
+          "title": "Renal dysfunction predicts adverse clinical outcomes independent of arrhythmic control after VT ablation in structural heart disease.",
+          "journal": "International journal of cardiology",
+          "pub_date": "2026-12-31",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Nesapiragasan V",
+          "doi": "10.1016/j.ijcard.2026.135208",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43263350/",
+          "score": 18,
+          "tier": "diger",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "43263349",
+          "title": "Renal-metabolic burden and outcomes in heart failure: A post-hoc analysis of the BRING-UP 3 heart failure study.",
+          "journal": "International journal of cardiology",
+          "pub_date": "2026-12-31",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Fortuni F",
+          "doi": "10.1016/j.ijcard.2026.135211",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43263349/",
+          "score": 18,
+          "tier": "diger",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "43262050",
+          "title": "18F-FAPI PET/CT visualizes arrhythmogenic substrate beyond the scar in post-infarction ventricular arrhythmia.",
+          "journal": "European heart journal",
+          "pub_date": "2026-12-31",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Zheng Y",
+          "doi": "10.1093/eurheartj/ehag1020",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43262050/",
+          "score": 18,
+          "tier": "diger",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "43259608",
+          "title": "E525K β-Myosin Mutation Causes Hypocontractility Without Altering Crossbridge Cycling.",
+          "journal": "Circulation research",
+          "pub_date": "2026-12-31",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Robeson K",
+          "doi": "10.1161/CIRCRESAHA.126.329398",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43259608/",
+          "score": 18,
+          "tier": "diger",
+          "primary_type": "Journal Article"
         },
         {
           "pmid": "43259536",
@@ -218,7 +1301,7 @@
           "first_author": "Kitahara K",
           "doi": "10.1093/eurheartj/ehag1049",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43259536/",
-          "score": 20,
+          "score": 18,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -233,7 +1316,7 @@
           "first_author": "Anker M",
           "doi": "10.1093/eurheartj/ehag996",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43259353/",
-          "score": 20,
+          "score": 18,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -248,7 +1331,7 @@
           "first_author": "Sambola A",
           "doi": "10.1093/eurheartj/ehag970",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43259349/",
-          "score": 20,
+          "score": 18,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -263,7 +1346,7 @@
           "first_author": "Kerkouri F",
           "doi": "10.1093/eurheartj/ehag1004",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43258977/",
-          "score": 20,
+          "score": 18,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -279,7 +1362,7 @@
           "first_author": "Kim D",
           "doi": "10.1056/NEJMc2613881",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43258113/",
-          "score": 20,
+          "score": 18,
           "tier": "diger",
           "primary_type": "Letter"
         },
@@ -295,7 +1378,7 @@
           "first_author": "Zhang B",
           "doi": "10.1056/NEJMc2613881",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43258112/",
-          "score": 20,
+          "score": 18,
           "tier": "diger",
           "primary_type": "Letter"
         },
@@ -311,7 +1394,7 @@
           "first_author": "Muser D",
           "doi": "10.1056/NEJMc2613881",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43258111/",
-          "score": 20,
+          "score": 18,
           "tier": "diger",
           "primary_type": "Letter"
         },
@@ -327,7 +1410,7 @@
           "first_author": "Singer D",
           "doi": "10.1056/NEJMc2613881",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43258110/",
-          "score": 20,
+          "score": 18,
           "tier": "diger",
           "primary_type": "Letter"
         },
@@ -343,7 +1426,7 @@
           "first_author": "Garg J",
           "doi": "10.1056/NEJMc2613881",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43258109/",
-          "score": 20,
+          "score": 18,
           "tier": "diger",
           "primary_type": "Letter"
         },
@@ -359,41 +1442,189 @@
           "first_author": "Bergonti M",
           "doi": "10.1056/NEJMc2613881",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43258108/",
-          "score": 20,
+          "score": 18,
           "tier": "diger",
           "primary_type": "Letter"
         },
         {
-          "pmid": "43250047",
-          "title": "The heart-liver axis in cardiometabolic disease: immunometabolic crosstalk, multi-omics insights, and therapeutic frontiers.",
-          "journal": "Cardiovascular research",
-          "pub_date": "2026-12-28",
+          "pmid": "42966511",
+          "title": "Beyond the resting ECG: Towards a more personalized approach to cardiovascular screening in elite athletes.",
+          "journal": "International journal of cardiology",
+          "pub_date": "2027-01-01",
           "pub_types": [
-            "Journal Article",
-            "Review"
+            "Editorial"
           ],
-          "first_author": "Lei F",
-          "doi": "10.1093/cvr/cvag243",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43250047/",
-          "score": 19,
+          "first_author": "Palermi S",
+          "doi": "10.1016/j.ijcard.2026.135032",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42966511/",
+          "score": 18,
           "tier": "diger",
-          "primary_type": "Review"
+          "primary_type": "Editorial"
         },
         {
-          "pmid": "42963079",
-          "title": "From 3D to 4D: spatiotemporal genome architecture and functional genomics in cardiovascular disease.",
-          "journal": "Cardiovascular research",
-          "pub_date": "2026-12-28",
+          "pmid": "42946136",
+          "title": "Towards the diagnostic scores we need in ATTR-CM: Editorial for the article: Comparison of three scoring systems in the identification of transthyretin cardiac amyloidosis in a HFpEF cohort.",
+          "journal": "International journal of cardiology",
+          "pub_date": "2027-01-01",
           "pub_types": [
-            "Journal Article",
-            "Review"
+            "Editorial"
           ],
-          "first_author": "Zhou R",
-          "doi": "10.1093/cvr/cvag239",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/42963079/",
-          "score": 19,
+          "first_author": "Porcari A",
+          "doi": "10.1016/j.ijcard.2026.135027",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42946136/",
+          "score": 18,
           "tier": "diger",
-          "primary_type": "Review"
+          "primary_type": "Editorial"
+        },
+        {
+          "pmid": "42927793",
+          "title": "Democratizing AI-assisted bedside echocardiography: Why governance and workflow matter more than the machine.",
+          "journal": "International journal of cardiology",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Editorial"
+          ],
+          "first_author": "Kitano T",
+          "doi": "10.1016/j.ijcard.2026.135010",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42927793/",
+          "score": 18,
+          "tier": "diger",
+          "primary_type": "Editorial"
+        },
+        {
+          "pmid": "42926115",
+          "title": "Beyond scar burden: does myocardial scar heterogeneity refine arrhythmic risk stratification after myocardial infarction.",
+          "journal": "International journal of cardiology",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Editorial"
+          ],
+          "first_author": "Tanaka H",
+          "doi": "10.1016/j.ijcard.2026.134996",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42926115/",
+          "score": 18,
+          "tier": "diger",
+          "primary_type": "Editorial"
+        },
+        {
+          "pmid": "42926114",
+          "title": "The value of less: Rethinking heart failure therapy after effective rhythm control in AF-mediated cardiomyopathy.",
+          "journal": "International journal of cardiology",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Editorial"
+          ],
+          "first_author": "Boehmer A",
+          "doi": "10.1016/j.ijcard.2026.135024",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42926114/",
+          "score": 18,
+          "tier": "diger",
+          "primary_type": "Editorial"
+        },
+        {
+          "pmid": "42926113",
+          "title": "Left bundle branch block: A marker before, a mediator of heart failure after aortic valve replacement?",
+          "journal": "International journal of cardiology",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Editorial"
+          ],
+          "first_author": "Lee Y",
+          "doi": "10.1016/j.ijcard.2026.134998",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42926113/",
+          "score": 18,
+          "tier": "diger",
+          "primary_type": "Editorial"
+        },
+        {
+          "pmid": "42896441",
+          "title": "Persistent C-reactive protein elevation and heart failure: Risk marker, mediator, or therapeutic target?",
+          "journal": "International journal of cardiology",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Editorial"
+          ],
+          "first_author": "Iliakis P",
+          "doi": "10.1016/j.ijcard.2026.134989",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42896441/",
+          "score": 18,
+          "tier": "diger",
+          "primary_type": "Editorial"
+        },
+        {
+          "pmid": "42892468",
+          "title": "CA125 and the right ventricle in acute heart failure: A marker of dysfunction or congestion?",
+          "journal": "International journal of cardiology",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Editorial"
+          ],
+          "first_author": "Okumura T",
+          "doi": "10.1016/j.ijcard.2026.134992",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42892468/",
+          "score": 18,
+          "tier": "diger",
+          "primary_type": "Editorial"
+        },
+        {
+          "pmid": "42858809",
+          "title": "Raising diagnoses or doubts? RAISE score for transthyretin cardiac amyloidosis identification in aortic stenosis.",
+          "journal": "International journal of cardiology",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Editorial"
+          ],
+          "first_author": "Castiglione V",
+          "doi": "10.1016/j.ijcard.2026.134977",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42858809/",
+          "score": 18,
+          "tier": "diger",
+          "primary_type": "Editorial"
+        },
+        {
+          "pmid": "42772539",
+          "title": "Are target trial emulation studies a valid method of evaluating MCS devices in patients with cardiogenic shock?",
+          "journal": "American heart journal",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Editorial"
+          ],
+          "first_author": "Nichol G",
+          "doi": "10.1016/j.ahj.2026.107605",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42772539/",
+          "score": 18,
+          "tier": "diger",
+          "primary_type": "Editorial"
+        },
+        {
+          "pmid": "42754135",
+          "title": "Advancing knowledge in Critical Care Cardiology: A new partnership between journal and society.",
+          "journal": "American heart journal",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Editorial"
+          ],
+          "first_author": "Katz J",
+          "doi": "10.1016/j.ahj.2026.107612",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42754135/",
+          "score": 18,
+          "tier": "diger",
+          "primary_type": "Editorial"
+        },
+        {
+          "pmid": "43263351",
+          "title": "Frailty in acute heart failure: Implications for prognosis and treatment decisions.",
+          "journal": "International journal of cardiology",
+          "pub_date": "2026-12-31",
+          "pub_types": [
+            "Editorial"
+          ],
+          "first_author": "Wang W",
+          "doi": "10.1016/j.ijcard.2026.135201",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43263351/",
+          "score": 16,
+          "tier": "diger",
+          "primary_type": "Editorial"
         },
         {
           "pmid": "43258972",
@@ -406,7 +1637,7 @@
           "first_author": "Zhou J",
           "doi": "10.1136/heartjnl-2026-328327",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43258972/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -421,7 +1652,7 @@
           "first_author": "Nishiura N",
           "doi": "10.1016/j.ijcard.2026.135203",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43258665/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -436,7 +1667,7 @@
           "first_author": "Pompei G",
           "doi": "10.1016/j.ijcard.2026.135205",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43258664/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -451,7 +1682,7 @@
           "first_author": "da Cunha Agostini L",
           "doi": "10.1016/j.ijcard.2026.135204",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43258662/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -466,7 +1697,7 @@
           "first_author": "Alexandridis G",
           "doi": "10.1001/jamacardio.2026.6252",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43257633/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -481,7 +1712,7 @@
           "first_author": "Galea R",
           "doi": "10.1001/jamacardio.2026.5843",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43257631/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -496,7 +1727,7 @@
           "first_author": "Xiang J",
           "doi": "10.1001/jamacardio.2026.6103",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43257607/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -511,7 +1742,7 @@
           "first_author": "Zhang J",
           "doi": "10.1001/jamacardio.2026.6091",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43257598/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -526,7 +1757,7 @@
           "first_author": "Liuzzo G",
           "doi": "10.1093/eurheartj/ehag1050",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43257482/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -541,7 +1772,7 @@
           "first_author": "Liuzzo G",
           "doi": "10.1093/eurheartj/ehag1033",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43257013/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -556,7 +1787,7 @@
           "first_author": "Zhou X",
           "doi": "10.1093/eurheartj/ehag690",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43257007/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -571,7 +1802,7 @@
           "first_author": "Bruno F",
           "doi": "10.1093/eurheartj/ehag999",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43256791/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -586,7 +1817,7 @@
           "first_author": "Nicolas J",
           "doi": "10.1093/eurheartj/ehag693",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43256781/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -601,7 +1832,7 @@
           "first_author": "Bijkerk S",
           "doi": "10.1093/eurheartj/ehag868",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43256641/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -616,7 +1847,7 @@
           "first_author": "Harada T",
           "doi": "10.1093/eurheartj/ehag1045",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43255167/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -631,7 +1862,7 @@
           "first_author": "Razavi A",
           "doi": "10.1093/eurheartj/ehag1044",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43255142/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -646,9 +1877,25 @@
           "first_author": "Li J",
           "doi": "10.1093/eurheartj/ehag1042",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43254982/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "43250047",
+          "title": "The heart-liver axis in cardiometabolic disease: immunometabolic crosstalk, multi-omics insights, and therapeutic frontiers.",
+          "journal": "Cardiovascular research",
+          "pub_date": "2026-12-28",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "first_author": "Lei F",
+          "doi": "10.1093/cvr/cvag243",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43250047/",
+          "score": 16,
+          "tier": "diger",
+          "primary_type": "Review"
         },
         {
           "pmid": "42970704",
@@ -661,9 +1908,25 @@
           "first_author": "Otto C",
           "doi": "10.1056/NEJMe2613400",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42970704/",
-          "score": 18,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Editorial"
+        },
+        {
+          "pmid": "42963079",
+          "title": "From 3D to 4D: spatiotemporal genome architecture and functional genomics in cardiovascular disease.",
+          "journal": "Cardiovascular research",
+          "pub_date": "2026-12-28",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "first_author": "Zhou R",
+          "doi": "10.1093/cvr/cvag239",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42963079/",
+          "score": 16,
+          "tier": "diger",
+          "primary_type": "Review"
         },
         {
           "pmid": "43258663",
@@ -676,7 +1939,7 @@
           "first_author": "Fender A",
           "doi": "10.1016/j.ijcard.2026.135199",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43258663/",
-          "score": 16,
+          "score": 14,
           "tier": "diger",
           "primary_type": "Editorial"
         },
@@ -691,7 +1954,7 @@
           "first_author": "Apostolos A",
           "doi": "10.1136/heartjnl-2026-329221",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43254563/",
-          "score": 16,
+          "score": 14,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -706,7 +1969,7 @@
           "first_author": "Mouslmani M",
           "doi": "10.1016/j.ahj.2026.107705",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43254293/",
-          "score": 16,
+          "score": 14,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -721,7 +1984,7 @@
           "first_author": "Sgueglia G",
           "doi": "10.1016/j.ahj.2026.107706",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43254292/",
-          "score": 16,
+          "score": 14,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -736,7 +1999,7 @@
           "first_author": "Xie X",
           "doi": "10.1016/j.ijcard.2026.135193",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43254077/",
-          "score": 16,
+          "score": 14,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -751,7 +2014,7 @@
           "first_author": "Tokcan M",
           "doi": "10.1093/ejhf/xuag360",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43252724/",
-          "score": 16,
+          "score": 14,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -766,7 +2029,7 @@
           "first_author": "Gupta R",
           "doi": "10.1093/eurjpc/zwag632",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43251808/",
-          "score": 16,
+          "score": 14,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -781,7 +2044,7 @@
           "first_author": "Kataoka Y",
           "doi": "10.1093/eurjpc/zwag630",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43251801/",
-          "score": 16,
+          "score": 14,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -796,7 +2059,7 @@
           "first_author": "Joachimbauer A",
           "doi": "10.1093/cvr/cvag302",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43251701/",
-          "score": 16,
+          "score": 14,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -811,7 +2074,7 @@
           "first_author": "Kitano T",
           "doi": "10.1016/j.ijcard.2026.135198",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43254078/",
-          "score": 14,
+          "score": 12,
           "tier": "diger",
           "primary_type": "Editorial"
         },
@@ -826,7 +2089,7 @@
           "first_author": "Van den Eynde J",
           "doi": "10.1016/j.ahj.2026.107709",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43250930/",
-          "score": 14,
+          "score": 11,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -841,7 +2104,7 @@
           "first_author": "Qian X",
           "doi": "10.1016/j.ijcard.2026.135196",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43250733/",
-          "score": 14,
+          "score": 11,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -856,7 +2119,7 @@
           "first_author": "Kim J",
           "doi": "10.1016/j.ijcard.2026.135197",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43250732/",
-          "score": 14,
+          "score": 11,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -871,7 +2134,7 @@
           "first_author": "Lüscher T",
           "doi": "10.1093/cvr/cvag269",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43250048/",
-          "score": 14,
+          "score": 11,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -886,7 +2149,7 @@
           "first_author": "Rizvi S",
           "doi": "10.1161/CIRCRESAHA.126.328194",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43244671/",
-          "score": 14,
+          "score": 11,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -901,7 +2164,7 @@
           "first_author": "Zheng Z",
           "doi": "10.1093/cvr/cvag303",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43244552/",
-          "score": 14,
+          "score": 11,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -916,7 +2179,7 @@
           "first_author": "van Veldhuisen D",
           "doi": "10.1093/ejhf/xuag354",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43244524/",
-          "score": 14,
+          "score": 11,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -931,7 +2194,7 @@
           "first_author": "Schunkert H",
           "doi": "10.1093/cvr/cvag252",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43162319/",
-          "score": 14,
+          "score": 11,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -946,7 +2209,7 @@
           "first_author": "Sheikh B",
           "doi": "10.1093/cvr/cvag273",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43120698/",
-          "score": 14,
+          "score": 11,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -961,7 +2224,7 @@
           "first_author": "Wei S",
           "doi": "10.1093/cvr/cvag226",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43059410/",
-          "score": 14,
+          "score": 11,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -976,7 +2239,7 @@
           "first_author": "Ilyas I",
           "doi": "10.1093/cvr/cvag250",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42973108/",
-          "score": 14,
+          "score": 11,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -991,7 +2254,7 @@
           "first_author": "Qiu Y",
           "doi": "10.1093/cvr/cvag262",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42963870/",
-          "score": 14,
+          "score": 11,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -1006,7 +2269,7 @@
           "first_author": "Zhang Z",
           "doi": "10.1093/cvr/cvag261",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42963081/",
-          "score": 14,
+          "score": 11,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -1022,7 +2285,7 @@
           "first_author": "Li A",
           "doi": "10.1093/cvr/cvag254",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42956042/",
-          "score": 14,
+          "score": 11,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -1037,7 +2300,7 @@
           "first_author": "Pettey A",
           "doi": "10.1093/cvr/cvag260",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42946663/",
-          "score": 14,
+          "score": 11,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -1052,7 +2315,7 @@
           "first_author": "Vazquez-Padron R",
           "doi": "10.1093/cvr/cvag255",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42945468/",
-          "score": 14,
+          "score": 11,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -1067,7 +2330,7 @@
           "first_author": "Palazzo A",
           "doi": "10.1093/cvr/cvag257",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42945464/",
-          "score": 14,
+          "score": 11,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -1082,7 +2345,7 @@
           "first_author": "Velasco-Ruiz A",
           "doi": "10.1093/cvr/cvag236",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42934841/",
-          "score": 14,
+          "score": 11,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -1098,7 +2361,7 @@
           "first_author": "Huang C",
           "doi": "10.1093/cvr/cvag242",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42931737/",
-          "score": 14,
+          "score": 11,
           "tier": "diger",
           "primary_type": "Comparative Study"
         },
@@ -1113,7 +2376,7 @@
           "first_author": "Byun J",
           "doi": "10.1093/cvr/cvag253",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42929042/",
-          "score": 14,
+          "score": 11,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -1128,7 +2391,7 @@
           "first_author": "Xu S",
           "doi": "10.1093/cvr/cvag235",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42872512/",
-          "score": 14,
+          "score": 11,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -1143,7 +2406,7 @@
           "first_author": "Asadi M",
           "doi": "10.1093/cvr/cvag230",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42855910/",
-          "score": 14,
+          "score": 11,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -1158,7 +2421,7 @@
           "first_author": "Ruisanchez É",
           "doi": "10.1093/cvr/cvag227",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42855908/",
-          "score": 14,
+          "score": 11,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -1173,9 +2436,54 @@
           "first_author": "Molokotina I",
           "doi": "10.1093/cvr/cvag211",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42779093/",
-          "score": 14,
+          "score": 11,
           "tier": "diger",
           "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "43243850",
+          "title": "Effectiveness of Indoor Air Purifiers on Heart Failure Outcomes: Design and Rationale of the PURI-HF Trial.",
+          "journal": "American heart journal",
+          "pub_date": "2026-12-27",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Vedanthan R",
+          "doi": "10.1016/j.ahj.2026.107704",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43243850/",
+          "score": 9,
+          "tier": "diger",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "43243849",
+          "title": "Prognostic Reference Values for Aerobic Capacity in Adults with Congenital Heart Disease.",
+          "journal": "American heart journal",
+          "pub_date": "2026-12-27",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Ali A",
+          "doi": "10.1016/j.ahj.2026.107708",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43243849/",
+          "score": 9,
+          "tier": "diger",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "43243806",
+          "title": "Heart failure in arrhythmogenic cardiomyopathy: Toward an integrated risk framework.",
+          "journal": "International journal of cardiology",
+          "pub_date": "2026-12-27",
+          "pub_types": [
+            "Letter"
+          ],
+          "first_author": "Li X",
+          "doi": "10.1016/j.ijcard.2026.135195",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43243806/",
+          "score": 9,
+          "tier": "diger",
+          "primary_type": "Letter"
         },
         {
           "pmid": "42872519",
@@ -1189,7 +2497,7 @@
           "first_author": "Guo M",
           "doi": "10.1093/cvr/cvag229",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42872519/",
-          "score": 12,
+          "score": 9,
           "tier": "diger",
           "primary_type": "Editorial"
         },
@@ -1205,54 +2513,9 @@
           "first_author": "Sjúrðarson T",
           "doi": "10.1093/cvr/cvag228",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42856029/",
-          "score": 12,
+          "score": 9,
           "tier": "diger",
           "primary_type": "Editorial"
-        },
-        {
-          "pmid": "43243850",
-          "title": "Effectiveness of Indoor Air Purifiers on Heart Failure Outcomes: Design and Rationale of the PURI-HF Trial.",
-          "journal": "American heart journal",
-          "pub_date": "2026-12-27",
-          "pub_types": [
-            "Journal Article"
-          ],
-          "first_author": "Vedanthan R",
-          "doi": "10.1016/j.ahj.2026.107704",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43243850/",
-          "score": 11,
-          "tier": "diger",
-          "primary_type": "Journal Article"
-        },
-        {
-          "pmid": "43243849",
-          "title": "Prognostic Reference Values for Aerobic Capacity in Adults with Congenital Heart Disease.",
-          "journal": "American heart journal",
-          "pub_date": "2026-12-27",
-          "pub_types": [
-            "Journal Article"
-          ],
-          "first_author": "Ali A",
-          "doi": "10.1016/j.ahj.2026.107708",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43243849/",
-          "score": 11,
-          "tier": "diger",
-          "primary_type": "Journal Article"
-        },
-        {
-          "pmid": "43243806",
-          "title": "Heart failure in arrhythmogenic cardiomyopathy: Toward an integrated risk framework.",
-          "journal": "International journal of cardiology",
-          "pub_date": "2026-12-27",
-          "pub_types": [
-            "Letter"
-          ],
-          "first_author": "Li X",
-          "doi": "10.1016/j.ijcard.2026.135195",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43243806/",
-          "score": 11,
-          "tier": "diger",
-          "primary_type": "Letter"
         },
         {
           "pmid": "43243270",
@@ -1265,7 +2528,7 @@
           "first_author": "Namba H",
           "doi": "10.1016/j.ijcard.2026.135188",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43243270/",
-          "score": 9,
+          "score": 7,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -1280,7 +2543,7 @@
           "first_author": "Di Gioia G",
           "doi": "10.1016/j.ijcard.2026.135194",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43243269/",
-          "score": 9,
+          "score": 7,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -1295,7 +2558,7 @@
           "first_author": "Del Porto F",
           "doi": "10.1016/j.ijcard.2026.135192",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43243268/",
-          "score": 9,
+          "score": 7,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -1310,7 +2573,7 @@
           "first_author": "Minet M",
           "doi": "10.1093/eurjpc/zwag640",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43242306/",
-          "score": 9,
+          "score": 7,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -1325,7 +2588,7 @@
           "first_author": "Abdin A",
           "doi": "10.1093/ejhf/xuag364",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43242299/",
-          "score": 9,
+          "score": 7,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -1340,7 +2603,7 @@
           "first_author": "Velasquez D",
           "doi": "10.1016/j.ahj.2026.107707",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43241839/",
-          "score": 7,
+          "score": 5,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -1355,152 +2618,34 @@
           "first_author": "Fath A",
           "doi": "10.1016/j.ijcard.2026.135191",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43241859/",
-          "score": 5,
-          "tier": "diger",
-          "primary_type": "Editorial"
-        },
-        {
-          "pmid": "43241103",
-          "title": "Steatotic liver disease and clinical expression of hypertrophic cardiomyopathy: findings from a nationwide cohort and Mendelian randomisation analyses.",
-          "journal": "Heart (British Cardiac Society)",
-          "pub_date": "2026-12-24",
-          "pub_types": [
-            "Journal Article"
-          ],
-          "first_author": "Jung M",
-          "doi": "10.1136/heartjnl-2026-328513",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43241103/",
-          "score": 5,
-          "tier": "diger",
-          "primary_type": "Journal Article"
-        },
-        {
-          "pmid": "43241102",
-          "title": "Sex-specific patterns in cardiac morphology across the glycaemic spectrum: a cross-sectional cardiovascular magnetic resonance study in the UK Biobank.",
-          "journal": "Heart (British Cardiac Society)",
-          "pub_date": "2026-12-24",
-          "pub_types": [
-            "Journal Article"
-          ],
-          "first_author": "Rentsch C",
-          "doi": "10.1136/heartjnl-2026-328953",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43241102/",
-          "score": 5,
-          "tier": "diger",
-          "primary_type": "Journal Article"
-        },
-        {
-          "pmid": "43240886",
-          "title": "Digital Twins in Cardiovascular Clinical Trials - Consensus Principles for Moving from Prediction to Evidence: A CSRC Brief Communication.",
-          "journal": "American heart journal",
-          "pub_date": "2026-12-24",
-          "pub_types": [
-            "Journal Article"
-          ],
-          "first_author": "Pundi K",
-          "doi": "10.1016/j.ahj.2026.107703",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43240886/",
-          "score": 5,
-          "tier": "diger",
-          "primary_type": "Journal Article"
-        },
-        {
-          "pmid": "43240649",
-          "title": "Conservative management vs. exercise testing in patients with acute CHEST pain and non-elevated troponin: a randomized clinical trial.",
-          "journal": "International journal of cardiology",
-          "pub_date": "2026-12-24",
-          "pub_types": [
-            "Journal Article"
-          ],
-          "first_author": "Barbeito-Caamaño C",
-          "doi": "10.1016/j.ijcard.2026.135179",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43240649/",
-          "score": 5,
-          "tier": "diger",
-          "primary_type": "Journal Article"
-        },
-        {
-          "pmid": "43240647",
-          "title": "Health-economic evaluation of digitalis therapy in HFrEF in Germany: an updated analysis incorporating contemporary randomized evidence.",
-          "journal": "International journal of cardiology",
-          "pub_date": "2026-12-24",
-          "pub_types": [
-            "Journal Article"
-          ],
-          "first_author": "Estler B",
-          "doi": "10.1016/j.ijcard.2026.135190",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43240647/",
-          "score": 5,
-          "tier": "diger",
-          "primary_type": "Journal Article"
-        },
-        {
-          "pmid": "43240646",
-          "title": "Effects of electrode placement on limb‑lead QRS voltages in athletes.",
-          "journal": "International journal of cardiology",
-          "pub_date": "2026-12-24",
-          "pub_types": [
-            "Journal Article"
-          ],
-          "first_author": "Patelli A",
-          "doi": "10.1016/j.ijcard.2026.135189",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43240646/",
-          "score": 5,
-          "tier": "diger",
-          "primary_type": "Journal Article"
-        },
-        {
-          "pmid": "43234447",
-          "title": "Abbreviated dual antiplatelet therapy followed by potent PY212 inhibitor monotherapy: another piece of the jigsaw puzzle.",
-          "journal": "European heart journal",
-          "pub_date": "2026-12-24",
-          "pub_types": [
-            "Journal Article"
-          ],
-          "first_author": "Kastrati A",
-          "doi": "10.1093/eurheartj/ehag601",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43234447/",
-          "score": 5,
-          "tier": "diger",
-          "primary_type": "Journal Article"
-        },
-        {
-          "pmid": "43240648",
-          "title": "On the cusp of a decision: Transcatheter or surgical replacement for the failing heart with a bicuspid valve.",
-          "journal": "International journal of cardiology",
-          "pub_date": "2026-12-24",
-          "pub_types": [
-            "Editorial"
-          ],
-          "first_author": "Baudo M",
-          "doi": "10.1016/j.ijcard.2026.135174",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43240648/",
-          "score": 3,
-          "tier": "diger",
-          "primary_type": "Editorial"
-        },
-        {
-          "pmid": "43240645",
-          "title": "Not how much, but where: The clinical meaning of late gadolinium enhancement in dilated cardiomyopathy.",
-          "journal": "International journal of cardiology",
-          "pub_date": "2026-12-24",
-          "pub_types": [
-            "Editorial"
-          ],
-          "first_author": "Ota S",
-          "doi": "10.1016/j.ijcard.2026.135180",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43240645/",
           "score": 3,
           "tier": "diger",
           "primary_type": "Editorial"
         }
       ],
-      "total_count": 98,
+      "total_count": 171,
       "tier1_count": 10
     },
     "girisimsel": {
       "label": "Girişimsel & Koroner",
       "articles": [
+        {
+          "pmid": "42504975",
+          "title": "Intracoronary supersaturated oxygen therapy after primary percutaneous coronary intervention in ST-segment elevation myocardial infarction: a systematic review and meta-analysis.",
+          "journal": "Coronary artery disease",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Systematic Review",
+            "Meta-Analysis"
+          ],
+          "first_author": "Abouelmagd A",
+          "doi": "10.1097/MCA.0000000000001663",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42504975/",
+          "score": 37,
+          "tier": "diger",
+          "primary_type": "Meta-Analysis"
+        },
         {
           "pmid": "43251119",
           "title": "2-Year Outcomes After Transcatheter Tricuspid Valve Replacement: The TRISCEND II Trial.",
@@ -1514,9 +2659,268 @@
           "first_author": "Thourani V",
           "doi": "10.1016/j.jcin.2026.10.043",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43251119/",
-          "score": 37,
+          "score": 34,
           "tier": "diger",
           "primary_type": "Randomized Controlled Trial"
+        },
+        {
+          "pmid": "42605581",
+          "title": "Deconditioning in coronary artery disease: an underrecognized problem with contemporary clinical relevance.",
+          "journal": "Coronary artery disease",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "first_author": "Kwok C",
+          "doi": "10.1097/MCA.0000000000001667",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42605581/",
+          "score": 25,
+          "tier": "diger",
+          "primary_type": "Review"
+        },
+        {
+          "pmid": "42657582",
+          "title": "Radiation burden in chronic total occlusion percutaneous coronary intervention is driven more by lesion complexity and planned strategy than by the target vessel.",
+          "journal": "Coronary artery disease",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Multicenter Study",
+            "Observational Study"
+          ],
+          "first_author": "Sural S",
+          "doi": "10.1097/MCA.0000000000001672",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42657582/",
+          "score": 21,
+          "tier": "diger",
+          "primary_type": "Multicenter Study"
+        },
+        {
+          "pmid": "42949040",
+          "title": "Temporal changes in quantitative flow ratio according to lipid-lowering treatment in patients with acute myocardial infarction.",
+          "journal": "Coronary artery disease",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Ibrahem A",
+          "doi": "10.1097/MCA.0000000000001689",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42949040/",
+          "score": 20,
+          "tier": "diger",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "42709573",
+          "title": "Long-term outcome between two different revascularization strategies for patients with left main coronary artery disease and concomitant chronic total occlusion of right coronary artery disease.",
+          "journal": "Coronary artery disease",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Comparative Study"
+          ],
+          "first_author": "Tsai C",
+          "doi": "10.1097/MCA.0000000000001670",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42709573/",
+          "score": 20,
+          "tier": "diger",
+          "primary_type": "Comparative Study"
+        },
+        {
+          "pmid": "42657602",
+          "title": "Interpreting the interplay between lipoprotein(a) and high-density lipoprotein cholesterol on mortality: causal inference, interaction testing, and selection bias.",
+          "journal": "Coronary artery disease",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Biswas S",
+          "doi": "10.1097/MCA.0000000000001671",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42657602/",
+          "score": 20,
+          "tier": "diger",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "42615875",
+          "title": "Combined triglyceride-glucose index and systemic inflammation for long-term risk stratification in major adverse cardiovascular events: a 10-year prospective study.",
+          "journal": "Coronary artery disease",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Ma Z",
+          "doi": "10.1097/MCA.0000000000001665",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42615875/",
+          "score": 20,
+          "tier": "diger",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "42267635",
+          "title": "Percutaneous repair following massive perforation of the right coronary artery with stent deployment toward the pericardium.",
+          "journal": "Coronary artery disease",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Sghaier C",
+          "doi": "10.1097/MCA.0000000000001655",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42267635/",
+          "score": 20,
+          "tier": "diger",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "42226589",
+          "title": "Symptomatic anomalous aortic origin of the right coronary artery: multimodality imaging assessment and surgical treatment in two cases.",
+          "journal": "Coronary artery disease",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Nakamura K",
+          "doi": "10.1097/MCA.0000000000001654",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42226589/",
+          "score": 20,
+          "tier": "diger",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "42198998",
+          "title": "Inferobasal myocardial infarction.",
+          "journal": "Coronary artery disease",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Lee C",
+          "doi": "10.1097/MCA.0000000000001651",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42198998/",
+          "score": 20,
+          "tier": "diger",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "42198990",
+          "title": "IVUS-guided percutaneous coronary intervention to the extrinsic left main coronary artery compressive stenosis due to pulmonary artery dilatation in a very young pulmonary arterial hypertension patient presenting with recurrent exertional syncope.",
+          "journal": "Coronary artery disease",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Hanci K",
+          "doi": "10.1097/MCA.0000000000001650",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42198990/",
+          "score": 20,
+          "tier": "diger",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "42198988",
+          "title": "Beyond traditional risk models: an inflammatory-cardiometabolic framework for coronary artery disease in sub-Saharan Africa.",
+          "journal": "Coronary artery disease",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Vicente M",
+          "doi": "10.1097/MCA.0000000000001653",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42198988/",
+          "score": 20,
+          "tier": "diger",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "42046452",
+          "title": "Standardizing the definition of premature coronary artery disease: the case for less than or equal to 40 years.",
+          "journal": "Coronary artery disease",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Juan-Salvadores P",
+          "doi": "10.1097/MCA.0000000000001645",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42046452/",
+          "score": 20,
+          "tier": "diger",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "41934131",
+          "title": "Lipoprotein(a)-associated thrombus formation and plaque healing in acute coronary syndromes: insights from optical coherence tomography.",
+          "journal": "Coronary artery disease",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Shibata Y",
+          "doi": "10.1097/MCA.0000000000001637",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41934131/",
+          "score": 20,
+          "tier": "diger",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "43259618",
+          "title": "Response by Piedimonte et al to Letter Regarding Article, \"Minicrush or T-Stenting and Minimal Protrusion in Complex Coronary Bifurcation Lesions: The Multicenter TREX Registry\".",
+          "journal": "Circulation. Cardiovascular interventions",
+          "pub_date": "2026-12-31",
+          "pub_types": [
+            "Letter"
+          ],
+          "first_author": "Piedimonte G",
+          "doi": "10.1161/CIRCINTERVENTIONS.126.017583",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43259618/",
+          "score": 18,
+          "tier": "diger",
+          "primary_type": "Letter"
+        },
+        {
+          "pmid": "43259615",
+          "title": "Letter by Güner et al Regarding Article, \"Minicrush or T-Stenting and Minimal Protrusion in Complex Coronary Bifurcation Lesions: The Multicenter TREX Registry\".",
+          "journal": "Circulation. Cardiovascular interventions",
+          "pub_date": "2026-12-31",
+          "pub_types": [
+            "Letter"
+          ],
+          "first_author": "Güner A",
+          "doi": "10.1161/CIRCINTERVENTIONS.126.017510",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43259615/",
+          "score": 18,
+          "tier": "diger",
+          "primary_type": "Letter"
+        },
+        {
+          "pmid": "43259607",
+          "title": "Drug-Coated Balloons Versus Plain Old Balloon Angioplasty or Drug-Eluting Stents: A Systematic Review and Pairwise Meta-Analysis.",
+          "journal": "Circulation. Cardiovascular interventions",
+          "pub_date": "2026-12-31",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Madanchi M",
+          "doi": "10.1161/CIRCINTERVENTIONS.126.017415",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43259607/",
+          "score": 18,
+          "tier": "diger",
+          "primary_type": "Journal Article"
+        },
+        {
+          "pmid": "43256660",
+          "title": "Diagnostic Performance of Noninvasive Coarctation Severity Indices in Adults With Coarctation of the Aorta.",
+          "journal": "Circulation. Cardiovascular interventions",
+          "pub_date": "2026-12-30",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "first_author": "Egbe A",
+          "doi": "10.1161/CIRCINTERVENTIONS.126.017357",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43256660/",
+          "score": 16,
+          "tier": "diger",
+          "primary_type": "Journal Article"
         },
         {
           "pmid": "43251125",
@@ -1530,24 +2934,9 @@
           "first_author": "Stolz L",
           "doi": "10.1016/j.jcin.2026.10.041",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43251125/",
-          "score": 19,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Review"
-        },
-        {
-          "pmid": "43256660",
-          "title": "Diagnostic Performance of Noninvasive Coarctation Severity Indices in Adults With Coarctation of the Aorta.",
-          "journal": "Circulation. Cardiovascular interventions",
-          "pub_date": "2026-12-30",
-          "pub_types": [
-            "Journal Article"
-          ],
-          "first_author": "Egbe A",
-          "doi": "10.1161/CIRCINTERVENTIONS.126.017357",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43256660/",
-          "score": 18,
-          "tier": "diger",
-          "primary_type": "Journal Article"
         },
         {
           "pmid": "43256647",
@@ -1560,7 +2949,7 @@
           "first_author": "Landi A",
           "doi": "10.1161/CIRCINTERVENTIONS.126.017664",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43256647/",
-          "score": 16,
+          "score": 14,
           "tier": "diger",
           "primary_type": "Editorial"
         },
@@ -1575,7 +2964,7 @@
           "first_author": "Dahlgren A",
           "doi": "10.1161/CIRCINTERVENTIONS.126.017319",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43254816/",
-          "score": 16,
+          "score": 14,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -1592,7 +2981,7 @@
           "first_author": "Felbel D",
           "doi": "10.1016/j.jcin.2026.08.040",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43251122/",
-          "score": 15,
+          "score": 12,
           "tier": "diger",
           "primary_type": "Multicenter Study"
         },
@@ -1608,7 +2997,7 @@
           "first_author": "Echarte-Morales J",
           "doi": "10.1016/j.jcin.2026.10.040",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43251117/",
-          "score": 15,
+          "score": 12,
           "tier": "diger",
           "primary_type": "Multicenter Study"
         },
@@ -1626,7 +3015,7 @@
           "first_author": "Scotti A",
           "doi": "10.1016/j.jcin.2026.10.036",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43076840/",
-          "score": 15,
+          "score": 12,
           "tier": "diger",
           "primary_type": "Observational Study"
         },
@@ -1644,7 +3033,7 @@
           "first_author": "Puri R",
           "doi": "10.1016/j.jcin.2026.08.013",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43070860/",
-          "score": 15,
+          "score": 12,
           "tier": "diger",
           "primary_type": "Multicenter Study"
         },
@@ -1661,7 +3050,7 @@
           "first_author": "Biroli M",
           "doi": "10.1016/j.jcin.2026.10.010",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42965547/",
-          "score": 15,
+          "score": 12,
           "tier": "diger",
           "primary_type": "Multicenter Study"
         },
@@ -1676,7 +3065,7 @@
           "first_author": "Malarczyk A",
           "doi": "10.1016/j.jcin.2026.10.044",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43251132/",
-          "score": 14,
+          "score": 11,
           "tier": "diger",
           "primary_type": "Letter"
         },
@@ -1691,7 +3080,7 @@
           "first_author": "Van Belle E",
           "doi": "10.1016/j.jcin.2026.10.048",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43251131/",
-          "score": 14,
+          "score": 11,
           "tier": "diger",
           "primary_type": "Letter"
         },
@@ -1706,7 +3095,7 @@
           "first_author": "Centofanti P",
           "doi": "10.1016/j.jcin.2026.10.046",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43251130/",
-          "score": 14,
+          "score": 11,
           "tier": "diger",
           "primary_type": "Letter"
         },
@@ -1721,7 +3110,7 @@
           "first_author": "Hayek A",
           "doi": "10.1016/j.jcin.2026.10.045",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43251129/",
-          "score": 14,
+          "score": 11,
           "tier": "diger",
           "primary_type": "Letter"
         },
@@ -1736,7 +3125,7 @@
           "first_author": "Leurent G",
           "doi": "10.1016/j.jcin.2026.10.037",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43251128/",
-          "score": 14,
+          "score": 11,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -1751,7 +3140,7 @@
           "first_author": "Carbone M",
           "doi": "10.1016/j.jcin.2026.08.043",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43251127/",
-          "score": 14,
+          "score": 11,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -1766,7 +3155,7 @@
           "first_author": "Cao Y",
           "doi": "10.1016/j.jcin.2026.10.047",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43251126/",
-          "score": 14,
+          "score": 11,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -1781,7 +3170,7 @@
           "first_author": "Hussain K",
           "doi": "10.1016/j.jcin.2026.10.039",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43251124/",
-          "score": 14,
+          "score": 11,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -1796,7 +3185,7 @@
           "first_author": "Brunner S",
           "doi": "10.1016/j.jcin.2026.09.024",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43062400/",
-          "score": 14,
+          "score": 11,
           "tier": "diger",
           "primary_type": "Journal Article"
         },
@@ -1811,7 +3200,7 @@
           "first_author": "Latib A",
           "doi": "10.1016/j.jcin.2026.10.038",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43251123/",
-          "score": 12,
+          "score": 9,
           "tier": "diger",
           "primary_type": "Editorial"
         },
@@ -1826,7 +3215,7 @@
           "first_author": "Amat-Santos I",
           "doi": "10.1016/j.jcin.2026.11.010",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43251121/",
-          "score": 12,
+          "score": 9,
           "tier": "diger",
           "primary_type": "Editorial"
         },
@@ -1841,7 +3230,7 @@
           "first_author": "Hausleiter J",
           "doi": "10.1016/j.jcin.2026.11.016",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43251120/",
-          "score": 12,
+          "score": 9,
           "tier": "diger",
           "primary_type": "Editorial"
         },
@@ -1856,7 +3245,7 @@
           "first_author": "Angellotti D",
           "doi": "10.1016/j.jcin.2026.11.006",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43251118/",
-          "score": 12,
+          "score": 9,
           "tier": "diger",
           "primary_type": "Editorial"
         },
@@ -1871,7 +3260,7 @@
           "first_author": "Tamburino C",
           "doi": "10.1016/j.jcin.2026.09.020",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43251116/",
-          "score": 12,
+          "score": 9,
           "tier": "diger",
           "primary_type": "Editorial"
         },
@@ -1886,7 +3275,7 @@
           "first_author": "Gafoor S",
           "doi": "10.1016/j.jcin.2026.11.018",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43251115/",
-          "score": 12,
+          "score": 9,
           "tier": "diger",
           "primary_type": "Editorial"
         },
@@ -1901,65 +3290,1148 @@
           "first_author": "Akodad M",
           "doi": "10.1016/j.jcin.2026.11.017",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43251114/",
-          "score": 12,
-          "tier": "diger",
-          "primary_type": "Editorial"
-        },
-        {
-          "pmid": "43235986",
-          "title": "Short-term aggressive lipid-lowering with PCSK9 antibody on 5-year follow-up in patients with acute coronary syndrome.",
-          "journal": "Coronary artery disease",
-          "pub_date": "2026-12-24",
-          "pub_types": [
-            "Journal Article"
-          ],
-          "first_author": "Sakamoto A",
-          "doi": "10.1097/MCA.0000000000001704",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43235986/",
-          "score": 5,
-          "tier": "diger",
-          "primary_type": "Journal Article"
-        },
-        {
-          "pmid": "43235984",
-          "title": "Redefining ischemic cardiomyopathy: is the historical definition still valid in the era of contemporary coronary assessment?",
-          "journal": "Coronary artery disease",
-          "pub_date": "2026-12-24",
-          "pub_types": [
-            "Journal Article"
-          ],
-          "first_author": "Velibey Y",
-          "doi": "10.1097/MCA.0000000000001705",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43235984/",
-          "score": 5,
-          "tier": "diger",
-          "primary_type": "Journal Article"
-        },
-        {
-          "pmid": "43237126",
-          "title": "Not Alone in the Room: Early-Career Operators and the Heart Team in Transcatheter Aortic Valve Replacement.",
-          "journal": "Circulation. Cardiovascular interventions",
-          "pub_date": "2026-12-24",
-          "pub_types": [
-            "Editorial"
-          ],
-          "first_author": "Vora A",
-          "doi": "10.1161/CIRCINTERVENTIONS.126.017698",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43237126/",
-          "score": 3,
+          "score": 9,
           "tier": "diger",
           "primary_type": "Editorial"
         }
       ],
-      "total_count": 29,
+      "total_count": 43,
       "tier1_count": 0
     },
     "derlemeler": {
       "label": "Derlemeler",
       "articles": [
         {
+          "pmid": "42892351",
+          "title": "Changing global prevalence of diuretic resistance amongst patients with heart failure: a systematic review and cumulative meta-analyses.",
+          "journal": "Current problems in cardiology",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Systematic Review",
+            "Meta-Analysis"
+          ],
+          "first_author": "Danjuma M",
+          "doi": "10.1016/j.cpcardiol.2026.103487",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42892351/",
+          "score": 37,
+          "tier": "diger",
+          "primary_type": "Meta-Analysis"
+        },
+        {
+          "pmid": "42880521",
+          "title": "Machine-learning versus traditional scoring methods for prediction of atrial fibrillation recurrence after catheter ablation: A systematic review and meta-analysis.",
+          "journal": "Current problems in cardiology",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Systematic Review",
+            "Meta-Analysis"
+          ],
+          "first_author": "Koh T",
+          "doi": "10.1016/j.cpcardiol.2026.103484",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42880521/",
+          "score": 37,
+          "tier": "diger",
+          "primary_type": "Meta-Analysis"
+        },
+        {
+          "pmid": "42826772",
+          "title": "Comparing the clinical outcomes of fractional flow reserve and intravascular imaging in guiding percutaneous coronary intervention: A systematic review and meta-analysis.",
+          "journal": "Current problems in cardiology",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Systematic Review",
+            "Meta-Analysis",
+            "Comparative Study"
+          ],
+          "first_author": "Kaushik S",
+          "doi": "10.1016/j.cpcardiol.2026.103459",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42826772/",
+          "score": 37,
+          "tier": "diger",
+          "primary_type": "Meta-Analysis"
+        },
+        {
+          "pmid": "42632606",
+          "title": "Immediate versus staged complete revascularization in patients presenting with acute myocardial infarction and multivessel coronary artery disease: A meta-analysis with time-to-event analysis.",
+          "journal": "Trends in cardiovascular medicine",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Meta-Analysis",
+            "Systematic Review",
+            "Review"
+          ],
+          "first_author": "Hafez A",
+          "doi": "10.1016/j.tcm.2026.08.011",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42632606/",
+          "score": 37,
+          "tier": "diger",
+          "primary_type": "Meta-Analysis"
+        },
+        {
+          "pmid": "42887615",
+          "title": "Genetic predisposition to cardiogenic shock complicating acute myocardial infarction: a systematic review.",
+          "journal": "Current problems in cardiology",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Systematic Review"
+          ],
+          "first_author": "Rahhal A",
+          "doi": "10.1016/j.cpcardiol.2026.103483",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42887615/",
+          "score": 35,
+          "tier": "diger",
+          "primary_type": "Systematic Review"
+        },
+        {
+          "pmid": "42810474",
+          "title": "Dabigatran's anti-metastatic properties for improved long-term cancer prognosis: A critical review.",
+          "journal": "Current problems in cardiology",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Systematic Review"
+          ],
+          "first_author": "Kazin A",
+          "doi": "10.1016/j.cpcardiol.2026.103477",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42810474/",
+          "score": 35,
+          "tier": "diger",
+          "primary_type": "Systematic Review"
+        },
+        {
+          "pmid": "42744191",
+          "title": "Percutaneous left atrial appendage occlusion versus oral anticoagulation in nonvalvular atrial fibrillation.",
+          "journal": "Trends in cardiovascular medicine",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Systematic Review",
+            "Review"
+          ],
+          "first_author": "Odeh A",
+          "doi": "10.1016/j.tcm.2026.09.002",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42744191/",
+          "score": 35,
+          "tier": "diger",
+          "primary_type": "Systematic Review"
+        },
+        {
+          "pmid": "43074431",
+          "title": "Ketogenic and low-carbohydrate diets in cardiovascular prevention: can safety and efficacy coexist?",
+          "journal": "Current opinion in cardiology",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "first_author": "Parameswaran V",
+          "doi": "10.1097/HCO.0000000000001360",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43074431/",
+          "score": 25,
+          "tier": "diger",
+          "primary_type": "Review"
+        },
+        {
+          "pmid": "43039588",
+          "title": "Computational Echocardiography for Heart Failure: Bench or Bedside?",
+          "journal": "Heart failure clinics",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "first_author": "Rapiejko J",
+          "doi": "10.1016/j.hfc.2026.09.003",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43039588/",
+          "score": 25,
+          "tier": "diger",
+          "primary_type": "Review"
+        },
+        {
+          "pmid": "43039587",
+          "title": "Intracardiac Flow Dynamics: Insights from HyperDoppler.",
+          "journal": "Heart failure clinics",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "first_author": "Mele D",
+          "doi": "10.1016/j.hfc.2026.09.002",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43039587/",
+          "score": 25,
+          "tier": "diger",
+          "primary_type": "Review"
+        },
+        {
+          "pmid": "43039586",
+          "title": "Artificial Intelligence in Cardiomyopathies: From Opportunistic Detection to Decision-Critical Risk Stratification.",
+          "journal": "Heart failure clinics",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "first_author": "Bobbio E",
+          "doi": "10.1016/j.hfc.2026.09.001",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43039586/",
+          "score": 25,
+          "tier": "diger",
+          "primary_type": "Review"
+        },
+        {
+          "pmid": "43039585",
+          "title": "Advances in Artificial Intelligence-based Cardiovascular Disease Prevention and Assessment: A State-of-the-Art Review.",
+          "journal": "Heart failure clinics",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "first_author": "Pacella D",
+          "doi": "10.1016/j.hfc.2026.08.005",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43039585/",
+          "score": 25,
+          "tier": "diger",
+          "primary_type": "Review"
+        },
+        {
+          "pmid": "43039584",
+          "title": "Statistical Shape Modeling in Cardiology: Bridging Anatomy, Mechanics, and Pathophysiology.",
+          "journal": "Heart failure clinics",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "first_author": "Capuano F",
+          "doi": "10.1016/j.hfc.2026.08.004",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43039584/",
+          "score": 25,
+          "tier": "diger",
+          "primary_type": "Review"
+        },
+        {
+          "pmid": "43039583",
+          "title": "Computational Models of Cardiac Flow as a Support for Outcome Prediction.",
+          "journal": "Heart failure clinics",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "first_author": "Collia D",
+          "doi": "10.1016/j.hfc.2026.08.003",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43039583/",
+          "score": 25,
+          "tier": "diger",
+          "primary_type": "Review"
+        },
+        {
+          "pmid": "43039582",
+          "title": "Artificial Intelligence and Computational Methods in Cardiovascular Ultrasound.",
+          "journal": "Heart failure clinics",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "first_author": "Citro R",
+          "doi": "10.1016/j.hfc.2026.09.008",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43039582/",
+          "score": 25,
+          "tier": "diger",
+          "primary_type": "Review"
+        },
+        {
+          "pmid": "43039581",
+          "title": "Cardiovascular Structured Reporting: Enabling Precision Medicine Through Data Standardization.",
+          "journal": "Heart failure clinics",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "first_author": "Pergola V",
+          "doi": "10.1016/j.hfc.2026.09.007",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43039581/",
+          "score": 25,
+          "tier": "diger",
+          "primary_type": "Review"
+        },
+        {
+          "pmid": "43039580",
+          "title": "Moving Toward Clinical Cardiac Magnetic Resonance: Full Integration of Imaging Data into Patient Care Pathways.",
+          "journal": "Heart failure clinics",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "first_author": "Dellegrottaglie S",
+          "doi": "10.1016/j.hfc.2026.09.006",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43039580/",
+          "score": 25,
+          "tier": "diger",
+          "primary_type": "Review"
+        },
+        {
+          "pmid": "43039579",
+          "title": "Artificial Intelligence in Aortic Disease: From Imaging to Personalized Medicine.",
+          "journal": "Heart failure clinics",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "first_author": "Carbone A",
+          "doi": "10.1016/j.hfc.2026.08.002",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43039579/",
+          "score": 25,
+          "tier": "diger",
+          "primary_type": "Review"
+        },
+        {
+          "pmid": "43039578",
+          "title": "Total Endovascular Aortic Arch Repair: A Review of Current Technologies and Clinical Decision Frameworks.",
+          "journal": "Heart failure clinics",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "first_author": "Calanni Macchio C",
+          "doi": "10.1016/j.hfc.2026.09.005",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43039578/",
+          "score": 25,
+          "tier": "diger",
+          "primary_type": "Review"
+        },
+        {
+          "pmid": "43039577",
+          "title": "Computed Tomography-Derived Machine Learning for Risk Assessment in Aortic Dissection: A Narrative Review.",
+          "journal": "Heart failure clinics",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "first_author": "Ahmadi-Hadad A",
+          "doi": "10.1016/j.hfc.2026.09.004",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43039577/",
+          "score": 25,
+          "tier": "diger",
+          "primary_type": "Review"
+        },
+        {
+          "pmid": "43039576",
+          "title": "Computational and Artificial Intelligence-Driven Insights in Heart Failure.",
+          "journal": "Heart failure clinics",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "first_author": "Fortuni F",
+          "doi": "10.1016/j.hfc.2026.08.001",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43039576/",
+          "score": 25,
+          "tier": "diger",
+          "primary_type": "Review"
+        },
+        {
+          "pmid": "43038065",
+          "title": "Novel markers for atrial substrate characterization: implications on atrial fibrillation risk stratification.",
+          "journal": "Current opinion in cardiology",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "first_author": "Virk S",
+          "doi": "10.1097/HCO.0000000000001345",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43038065/",
+          "score": 25,
+          "tier": "diger",
+          "primary_type": "Review"
+        },
+        {
+          "pmid": "43038064",
+          "title": "Advanced coronary computed tomography angiography plaque phenotyping for precision prevention.",
+          "journal": "Current opinion in cardiology",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "first_author": "Mengesha B",
+          "doi": "10.1097/HCO.0000000000001358",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43038064/",
+          "score": 25,
+          "tier": "diger",
+          "primary_type": "Review"
+        },
+        {
+          "pmid": "43003535",
+          "title": "Evaluation of Coronary Artery Disease and Ischemia by Echocardiography: Advances in Technology and Techniques.",
+          "journal": "Interventional cardiology clinics",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "first_author": "Hussain K",
+          "doi": "10.1016/j.iccl.2026.08.004",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43003535/",
+          "score": 25,
+          "tier": "diger",
+          "primary_type": "Review"
+        },
+        {
+          "pmid": "43003534",
+          "title": "Valvular Shock in the Cardiac Intensive Care Unit: Perioperative Care for Transcatheter Valve Interventions.",
+          "journal": "Interventional cardiology clinics",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "first_author": "Prosperi-Porta G",
+          "doi": "10.1016/j.iccl.2026.08.009",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43003534/",
+          "score": 25,
+          "tier": "diger",
+          "primary_type": "Review"
+        },
+        {
+          "pmid": "43003533",
+          "title": "Electrosurgery in Structural Heart Interventions.",
+          "journal": "Interventional cardiology clinics",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "first_author": "Kattoor A",
+          "doi": "10.1016/j.iccl.2026.08.008",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43003533/",
+          "score": 25,
+          "tier": "diger",
+          "primary_type": "Review"
+        },
+        {
+          "pmid": "43003532",
+          "title": "Coronary Risk in Transcatheter Aortic Valve Replacement, Overview of Data, Challenges, and Best Practices.",
+          "journal": "Interventional cardiology clinics",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "first_author": "Dandach L",
+          "doi": "10.1016/j.iccl.2026.08.007",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43003532/",
+          "score": 25,
+          "tier": "diger",
+          "primary_type": "Review"
+        },
+        {
+          "pmid": "43003531",
+          "title": "Coronary Artery Revascularization in Patients Undergoing Transcatheter Aortic Valve Replacement.",
+          "journal": "Interventional cardiology clinics",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "first_author": "McHugh S",
+          "doi": "10.1016/j.iccl.2026.08.006",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43003531/",
+          "score": 25,
+          "tier": "diger",
+          "primary_type": "Review"
+        },
+        {
+          "pmid": "43003530",
+          "title": "Coronary Microvascular Dysfunction: Identification, Special Populations, and Management Strategies.",
+          "journal": "Interventional cardiology clinics",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "first_author": "Di Carli M",
+          "doi": "10.1016/j.iccl.2026.08.003",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43003530/",
+          "score": 25,
+          "tier": "diger",
+          "primary_type": "Review"
+        },
+        {
+          "pmid": "43003529",
+          "title": "Coronary Angiography in the Evaluation of Systolic Heart Failure.",
+          "journal": "Interventional cardiology clinics",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "first_author": "McGee K",
+          "doi": "10.1016/j.iccl.2026.08.002",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43003529/",
+          "score": 25,
+          "tier": "diger",
+          "primary_type": "Review"
+        },
+        {
+          "pmid": "43003528",
+          "title": "Coronary Artery Disease and Heart Failure: Medical Management and Future Direction.",
+          "journal": "Interventional cardiology clinics",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "first_author": "Patel P",
+          "doi": "10.1016/j.iccl.2026.08.005",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43003528/",
+          "score": 25,
+          "tier": "diger",
+          "primary_type": "Review"
+        },
+        {
+          "pmid": "43003527",
+          "title": "Percutaneous Coronary Intervention for Heart Failure due to Coronary Artery Disease.",
+          "journal": "Interventional cardiology clinics",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "first_author": "Singh A",
+          "doi": "10.1016/j.iccl.2026.08.001",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43003527/",
+          "score": 25,
+          "tier": "diger",
+          "primary_type": "Review"
+        },
+        {
+          "pmid": "42989946",
+          "title": "Multimodality imaging to enhance substrate characterization for ventricular tachycardia ablation: what's new?",
+          "journal": "Current opinion in cardiology",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "first_author": "De Silva K",
+          "doi": "10.1097/HCO.0000000000001352",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42989946/",
+          "score": 25,
+          "tier": "diger",
+          "primary_type": "Review"
+        },
+        {
+          "pmid": "42989936",
+          "title": "To jail or to extract? Management of patients with transvenous pacing leads undergoing transcatheter tricuspid valve intervention.",
+          "journal": "Current opinion in cardiology",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "first_author": "Clifford C",
+          "doi": "10.1097/HCO.0000000000001349",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42989936/",
+          "score": 25,
+          "tier": "diger",
+          "primary_type": "Review"
+        },
+        {
+          "pmid": "42989922",
+          "title": "The odyssey of inflammation: pericoronary adipose tissue attenuation as a dynamic marker of coronary-specific inflammation.",
+          "journal": "Current opinion in cardiology",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "first_author": "Avivi I",
+          "doi": "10.1097/HCO.0000000000001350",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42989922/",
+          "score": 25,
+          "tier": "diger",
+          "primary_type": "Review"
+        },
+        {
+          "pmid": "42989919",
+          "title": "HDL and apoB: physiological and pathophysiological intersections and interactions.",
+          "journal": "Current opinion in cardiology",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "first_author": "Sniderman A",
+          "doi": "10.1097/HCO.0000000000001354",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42989919/",
+          "score": 25,
+          "tier": "diger",
+          "primary_type": "Review"
+        },
+        {
+          "pmid": "42989917",
+          "title": "Cessation of oral anticoagulation after atrial fibrillation ablation: who and when?",
+          "journal": "Current opinion in cardiology",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "first_author": "Lee J",
+          "doi": "10.1097/HCO.0000000000001348",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42989917/",
+          "score": 25,
+          "tier": "diger",
+          "primary_type": "Review"
+        },
+        {
+          "pmid": "42971372",
+          "title": "Cardiac lymphatic modulation in myocardial repair: from lymphangiogenesis to microsurgical reconstructive strategies.",
+          "journal": "Trends in cardiovascular medicine",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "first_author": "Fabi A",
+          "doi": "10.1016/j.tcm.2026.10.007",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42971372/",
+          "score": 25,
+          "tier": "diger",
+          "primary_type": "Review"
+        },
+        {
+          "pmid": "42935369",
+          "title": "Cost-effectiveness of pulsed field ablation of atrial fibrillation: a primer.",
+          "journal": "Current opinion in cardiology",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "first_author": "Qeska D",
+          "doi": "10.1097/HCO.0000000000001346",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42935369/",
+          "score": 25,
+          "tier": "diger",
+          "primary_type": "Review"
+        },
+        {
+          "pmid": "42933676",
+          "title": "The myocardial footprint and the coronary culprit: What cardiac magnetic resonance can and cannot establish in MINOCA.",
+          "journal": "Trends in cardiovascular medicine",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "first_author": "Abdu F",
+          "doi": "10.1016/j.tcm.2026.10.006",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42933676/",
+          "score": 25,
+          "tier": "diger",
+          "primary_type": "Review"
+        },
+        {
+          "pmid": "42918468",
+          "title": "Prognostic value of coronary artery calcification score for long-term risk of stroke, atrial fibrillation and mortality: Analysis of real-world data.",
+          "journal": "Current problems in cardiology",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "first_author": "Elsheikh S",
+          "doi": "10.1016/j.cpcardiol.2026.103482",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42918468/",
+          "score": 25,
+          "tier": "diger",
+          "primary_type": "Review"
+        },
+        {
+          "pmid": "42880522",
+          "title": "Neuroimmune and neuroendocrine mechanisms of the brain-heart axis in cardiovascular diseases: a review.",
+          "journal": "Current problems in cardiology",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "first_author": "Tian Y",
+          "doi": "10.1016/j.cpcardiol.2026.103488",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42880522/",
+          "score": 25,
+          "tier": "diger",
+          "primary_type": "Review"
+        },
+        {
+          "pmid": "42880520",
+          "title": "Emergency vascular surgery in space, on the moon, and mars: fundamental principles, technical protocols, and hemostatic methods under different gravitational regimes (0 g, 0.16 g, 0.38 g).",
+          "journal": "Current problems in cardiology",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "first_author": "Kazantsev A",
+          "doi": "10.1016/j.cpcardiol.2026.103486",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42880520/",
+          "score": 25,
+          "tier": "diger",
+          "primary_type": "Review"
+        },
+        {
+          "pmid": "42880519",
+          "title": "Cardiovascular phenotypes in women with Sjögren disease: hormonal, immune, and clinical perspectives.",
+          "journal": "Current problems in cardiology",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "first_author": "Coppi F",
+          "doi": "10.1016/j.cpcardiol.2026.103481",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42880519/",
+          "score": 25,
+          "tier": "diger",
+          "primary_type": "Review"
+        },
+        {
+          "pmid": "42843436",
+          "title": "Pediatric acute myocarditis: current evidence and practical recommendations.",
+          "journal": "Trends in cardiovascular medicine",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "first_author": "Mori S",
+          "doi": "10.1016/j.tcm.2026.10.002",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42843436/",
+          "score": 25,
+          "tier": "diger",
+          "primary_type": "Review"
+        },
+        {
+          "pmid": "42830150",
+          "title": "A bibliometric review of bibliometric studies published in cardiology journals.",
+          "journal": "Current problems in cardiology",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "first_author": "Mohamed A",
+          "doi": "10.1016/j.cpcardiol.2026.103480",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42830150/",
+          "score": 25,
+          "tier": "diger",
+          "primary_type": "Review"
+        },
+        {
+          "pmid": "42822654",
+          "title": "Inverted Lead III (-III) at -60° as a complementary frontal lead in anterior STEMI: A vector-based approach to anterolateral and basal extension.",
+          "journal": "Current problems in cardiology",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "first_author": "McLoughlin M",
+          "doi": "10.1016/j.cpcardiol.2026.103472",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42822654/",
+          "score": 25,
+          "tier": "diger",
+          "primary_type": "Review"
+        },
+        {
+          "pmid": "42815745",
+          "title": "Targeting the NO-sGC-cGMP pathway in cancer therapy-related cardiac dysfunction: the emerging role of vericiguat.",
+          "journal": "Current problems in cardiology",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "first_author": "Pezzi L",
+          "doi": "10.1016/j.cpcardiol.2026.103473",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42815745/",
+          "score": 25,
+          "tier": "diger",
+          "primary_type": "Review"
+        },
+        {
+          "pmid": "42815744",
+          "title": "Cardiac paroxysmal orthodeoxia syndrome: A comprehensive process of this challenging disease starting from the clinical suspicion till the therapeutic procedure.",
+          "journal": "Current problems in cardiology",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Case Reports",
+            "Review"
+          ],
+          "first_author": "Youssef P",
+          "doi": "10.1016/j.cpcardiol.2026.103475",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42815744/",
+          "score": 25,
+          "tier": "diger",
+          "primary_type": "Review"
+        },
+        {
+          "pmid": "42810479",
+          "title": "Emerging therapeutics in hypertension: Evidence, clinical readiness, and implementation.",
+          "journal": "Current problems in cardiology",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "first_author": "Tavethia J",
+          "doi": "10.1016/j.cpcardiol.2026.103470",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42810479/",
+          "score": 25,
+          "tier": "diger",
+          "primary_type": "Review"
+        },
+        {
+          "pmid": "42810478",
+          "title": "The PREVENT equations evidence appraisal of validation and clinical implications.",
+          "journal": "Current problems in cardiology",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "first_author": "Mortada I",
+          "doi": "10.1016/j.cpcardiol.2026.103471",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42810478/",
+          "score": 25,
+          "tier": "diger",
+          "primary_type": "Review"
+        },
+        {
+          "pmid": "42810477",
+          "title": "Association between physical activity, depressive symptoms, and cardiometabolic risk factors in brazilian adults.",
+          "journal": "Current problems in cardiology",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "first_author": "de Victo E",
+          "doi": "10.1016/j.cpcardiol.2026.103476",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42810477/",
+          "score": 25,
+          "tier": "diger",
+          "primary_type": "Review"
+        },
+        {
+          "pmid": "42810476",
+          "title": "PERT implementation and the changing profile of patients undergoing catheter-based pulmonary embolism treatment: a retrospective cohort study.",
+          "journal": "Current problems in cardiology",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "first_author": "Damonte J",
+          "doi": "10.1016/j.cpcardiol.2026.103474",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42810476/",
+          "score": 25,
+          "tier": "diger",
+          "primary_type": "Review"
+        },
+        {
+          "pmid": "42810475",
+          "title": "Cardiovascular involvement in gram-negative bloodstream infection: Timing, phenotypes, and mechanisms.",
+          "journal": "Current problems in cardiology",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "first_author": "Tempesta A",
+          "doi": "10.1016/j.cpcardiol.2026.103479",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42810475/",
+          "score": 25,
+          "tier": "diger",
+          "primary_type": "Review"
+        },
+        {
+          "pmid": "42810473",
+          "title": "Personalized primary cardiovascular prevention: the convergences of risk scores, coronary calcium scoring and lipoprotein (a).",
+          "journal": "Current problems in cardiology",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "first_author": "Matta A",
+          "doi": "10.1016/j.cpcardiol.2026.103469",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42810473/",
+          "score": 25,
+          "tier": "diger",
+          "primary_type": "Review"
+        },
+        {
+          "pmid": "42800493",
+          "title": "Efficacy and safety of ACEi, ARB, and ARNi in cardiac amyloidosis: A retrospective propensity score-matched cohort study.",
+          "journal": "Current problems in cardiology",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "first_author": "Kawtharany H",
+          "doi": "10.1016/j.cpcardiol.2026.103458",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42800493/",
+          "score": 25,
+          "tier": "diger",
+          "primary_type": "Review"
+        },
+        {
+          "pmid": "42732799",
+          "title": "Contemporary catheter-based interventions for acute venous thromboembolism: A new frontier in cardiology.",
+          "journal": "Current problems in cardiology",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "first_author": "Diaz G",
+          "doi": "10.1016/j.cpcardiol.2026.103456",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42732799/",
+          "score": 25,
+          "tier": "diger",
+          "primary_type": "Review"
+        },
+        {
+          "pmid": "42624445",
+          "title": "Coronary artery calcification: Contemporary diagnosis from invasive imaging to percutaneous treatment.",
+          "journal": "Trends in cardiovascular medicine",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "first_author": "Mohee K",
+          "doi": "10.1016/j.tcm.2026.08.010",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42624445/",
+          "score": 25,
+          "tier": "diger",
+          "primary_type": "Review"
+        },
+        {
+          "pmid": "42586398",
+          "title": "Stereotactic body radiotherapy for cardiac arrhythmias: Current evidence and clinical boundaries.",
+          "journal": "Trends in cardiovascular medicine",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "first_author": "Li H",
+          "doi": "10.1016/j.tcm.2026.08.006",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42586398/",
+          "score": 25,
+          "tier": "diger",
+          "primary_type": "Review"
+        },
+        {
+          "pmid": "42580373",
+          "title": "Artificial intelligence in cardiovascular imaging and risk stratification: From algorithmic discovery to meaningful clinical implication.",
+          "journal": "Trends in cardiovascular medicine",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "first_author": "Xia X",
+          "doi": "10.1016/j.tcm.2026.08.005",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42580373/",
+          "score": 25,
+          "tier": "diger",
+          "primary_type": "Review"
+        },
+        {
+          "pmid": "42551499",
+          "title": "Electrocardiographic abnormalities secondary to acute central nervous system injury.",
+          "journal": "Trends in cardiovascular medicine",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "first_author": "Johner N",
+          "doi": "10.1016/j.tcm.2026.08.001",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42551499/",
+          "score": 25,
+          "tier": "diger",
+          "primary_type": "Review"
+        },
+        {
+          "pmid": "42551498",
+          "title": "Cardiac implantable electronic device infections: Emerging paradigms in precision prevention and personalized management.",
+          "journal": "Trends in cardiovascular medicine",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "first_author": "Da Costa A",
+          "doi": "10.1016/j.tcm.2026.08.002",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42551498/",
+          "score": 25,
+          "tier": "diger",
+          "primary_type": "Review"
+        },
+        {
+          "pmid": "42551497",
+          "title": "Smartwatch and wearable detection of atrial fibrillation: Current evidence and clinical implications.",
+          "journal": "Trends in cardiovascular medicine",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "first_author": "Davies M",
+          "doi": "10.1016/j.tcm.2026.08.003",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42551497/",
+          "score": 25,
+          "tier": "diger",
+          "primary_type": "Review"
+        },
+        {
+          "pmid": "42542234",
+          "title": "Racial and ethnic disparities in percutaneous coronary intervention: contemporary evidence and pathways to equity.",
+          "journal": "Trends in cardiovascular medicine",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "first_author": "Khanna S",
+          "doi": "10.1016/j.tcm.2026.07.009",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42542234/",
+          "score": 25,
+          "tier": "diger",
+          "primary_type": "Review"
+        },
+        {
+          "pmid": "42480670",
+          "title": "Long-term outcomes after transcatheter aortic valve replacement.",
+          "journal": "Trends in cardiovascular medicine",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "first_author": "Braasch M",
+          "doi": "10.1016/j.tcm.2026.07.006",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42480670/",
+          "score": 25,
+          "tier": "diger",
+          "primary_type": "Review"
+        },
+        {
+          "pmid": "42447942",
+          "title": "Arrhythmias in patients with cancer: Pathophysiology, risk stratification and clinical implications.",
+          "journal": "Trends in cardiovascular medicine",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "first_author": "Camilli M",
+          "doi": "10.1016/j.tcm.2026.07.003",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42447942/",
+          "score": 25,
+          "tier": "diger",
+          "primary_type": "Review"
+        },
+        {
+          "pmid": "42419493",
+          "title": "Usefulness of handheld echocardiography for cardiovascular diseases in preventive cardiology.",
+          "journal": "Trends in cardiovascular medicine",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "first_author": "Stefanini A",
+          "doi": "10.1016/j.tcm.2026.07.002",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42419493/",
+          "score": 25,
+          "tier": "diger",
+          "primary_type": "Review"
+        },
+        {
+          "pmid": "42413745",
+          "title": "The role of sleep in cardiovascular health and disease risk.",
+          "journal": "Trends in cardiovascular medicine",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "first_author": "Bian W",
+          "doi": "10.1016/j.tcm.2026.07.001",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42413745/",
+          "score": 25,
+          "tier": "diger",
+          "primary_type": "Review"
+        },
+        {
+          "pmid": "42398662",
+          "title": "Artificial intelligence in echocardiography for valvular heart disease.",
+          "journal": "Trends in cardiovascular medicine",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "first_author": "Ke X",
+          "doi": "10.1016/j.tcm.2026.06.006",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42398662/",
+          "score": 25,
+          "tier": "diger",
+          "primary_type": "Review"
+        },
+        {
+          "pmid": "42285269",
+          "title": "High-sensitivity C-reactive protein as a prognostic biomarker in cardiovascular diseases: implications for atherosclerosis, chronic kidney disease, and heart failure - a review.",
+          "journal": "Trends in cardiovascular medicine",
+          "pub_date": "2027-01-01",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "first_author": "Liuzzo G",
+          "doi": "10.1016/j.tcm.2026.06.001",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42285269/",
+          "score": 25,
+          "tier": "diger",
+          "primary_type": "Review"
+        },
+        {
           "pmid": "43243817",
-          "title": "Artificial Intelligence Models: A Primer and Critical Appraisal for Cardiologists.",
+          "title": "Artificial intelligence models: A primer and critical appraisal for cardiologists.",
           "journal": "Current problems in cardiology",
           "pub_date": "2026-12-28",
           "pub_types": [
@@ -1969,7 +4441,7 @@
           "first_author": "Hamza I",
           "doi": "10.1016/j.cpcardiol.2026.103539",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43243817/",
-          "score": 19,
+          "score": 16,
           "tier": "diger",
           "primary_type": "Review"
         },
@@ -1985,7 +4457,7 @@
           "first_author": "Halawi M",
           "doi": "10.1016/j.cpcardiol.2026.103538",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43243819/",
-          "score": 16,
+          "score": 14,
           "tier": "diger",
           "primary_type": "Review"
         },
@@ -2001,12 +4473,12 @@
           "first_author": "Di Marino M",
           "doi": "10.1016/j.cpcardiol.2026.103540",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43243818/",
-          "score": 16,
+          "score": 14,
           "tier": "diger",
           "primary_type": "Review"
         }
       ],
-      "total_count": 3,
+      "total_count": 73,
       "tier1_count": 0
     }
   }
